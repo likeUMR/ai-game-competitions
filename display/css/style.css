@@ -204,6 +204,7 @@ button {
 .report-number {
   color: #1e40af;
   font-weight: 750;
+  font-size: 1.08em;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
