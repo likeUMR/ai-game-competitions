@@ -2,6 +2,13 @@ name: 每日在投赛事
 on:
   schedule:
     - cron: '17 0 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/daily.yml'
+      - 'data/curated.json'
+      - 'lib/**'
+      - 'scripts/**'
   workflow_dispatch:
 
 permissions:

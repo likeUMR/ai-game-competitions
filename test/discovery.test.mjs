@@ -265,6 +265,25 @@ test("a verified new deadline is passed for a known event whose core AI requirem
   assert.ok(records[0].evidence.some(item => item.note.includes("待复核")));
 });
 
+test("official status and deadline updates supersede a missing submission widget and an older timeline", async () => {
+  const oldJam = {id: "custom-jam", url: `${itchBase}/removed-widget`};
+  const oldContest = {id: "custom-contest", url: `${kaggleBase}/revised`};
+  const {fetchImpl} = mock(url => {
+    if (url === oldJam.url) return '<h1 class="jam_title_header"><a href="/jam/removed-widget">Winter Jam</a></h1><div class="jam_content">This jam has been cancelled.</div>';
+    if (url.endsWith("/GetCompetition")) return {id: 993, competitionName: "revised", title: "Game Agents"};
+    if (url.endsWith("/ListPages")) return {pages: [
+      {isPublished: true, name: "Description", content: agentGoal},
+      {isPublished: true, name: "Timeline", content: "2026-11-01 - Final Submission Deadline."},
+      {isPublished: true, name: "Updates", content: "Final submission deadline extended to 2026-12-24T16:30:00-05:00."}
+    ]};
+  });
+  const {records} = await discover({now, previous: [oldJam, oldContest], fetchImpl});
+  assert.equal(records.find(item => item.id === oldJam.id).status, "cancelled");
+  const revised = records.find(item => item.id === oldContest.id);
+  assert.equal(revised.submissionEnd, "2026-12-24T16:30:00-05:00");
+  assert.ok(revised.evidence.some(item => item.note.includes("extended") && item.url === `${oldContest.url}/overview`));
+});
+
 test("only the host's current deadline notice refines a matching day to an exact instant", () => {
   const {end} = submissionDates([
     "Final submission deadline: Extended to 8th Feb 2026",

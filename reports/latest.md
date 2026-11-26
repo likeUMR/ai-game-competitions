@@ -1,13 +1,13 @@
 # AI × 游戏 · 在投赛事
 
-2026-11-26 · 17:46 北京时间 · 已核实 6 场可投稿
+2026-11-26 · 17:48 北京时间 · 已核实 6 场可投稿
 
 按投稿开始时间排序，未知开始时间排在末尾。带时分的时间已换算为北京时间，仅有日期的按官方日期展示。奖金沿用主办方币种和口径。
 
 | 赛事 | 投稿开始 | 投稿截止 | 最高单项奖金 |
 | --- | --- | --- | --- |
 | [“松江创世纪”2026 首届 AI 游戏创作创业大赛](<https://aiplaylab.cn/topics/songjiang-ai-genesis-2026>) | 2026-09-14 | 2026-12-06 23:59 北京时间 | 每名人民币 6,000 元税前现金（每个赛道一等奖） |
-| [魔搭 AI+∞ 开发者创作大赛第三期：AI 造游戏](<https://mseo-ai-inf.ms.show/>) | 2026-11-02 | 2026-12-01 | 人民币 15,000 元现金（综合金奖），另有硬件及积分 |
+| [魔搭 AI+∞ 开发者创作大赛第三期：AI 造游戏](<https://mseo-ai-inf.ms.show/>) | 2026-11-02 | 2026-12-01 18:00 北京时间 | 人民币 15,000 元现金（综合金奖），另有硬件及积分 |
 | [Playground Game Makers Challenge](<https://www.gamesforchange.org/professional_service/playground-game-makers-challenge/>) | 2026-11-16 | 2026-12-07 15:59 北京时间 | 每名 15,000 美元现金（大奖） |
 | [Jamference: AI Game Jam Hack 5](<https://itch.io/jam/jamference-ai-game-jam-hack-5>) | 2026-11-18 16:00 北京时间 | 2026-12-04 16:00 北京时间 | 50 美元现金（Xorin 附加奖第一名） |
 | [Generalist Gaming Agent](<https://www.kaggle.com/competitions/generalist-gaming-agent>) | 2026-11-23 | 2027-03-02 07:59 北京时间 | 16,000 美元现金（第一名） |
@@ -33,11 +33,11 @@
 
 ## [魔搭 AI+∞ 开发者创作大赛第三期：AI 造游戏](<https://mseo-ai-inf.ms.show/>)
 
-提交在魔搭创空间可试玩的原创 AI 游戏，或面向游戏开发、NPC 行为与自动试玩的 AI 工具。作品须附创作手记。12 月 1 日 12:00 截止报名，18:00 截止交作品。
+提交在魔搭创空间可试玩的原创 AI 游戏，或面向游戏开发、NPC 行为与自动试玩的 AI 工具，须附创作手记。12 月 1 日 12:00 截止报名，18:00 截止交作品。两项时刻均按中国站受众的北京时间处理，赛方日程未标时区。
 
 - 主办方　魔搭社区（ModelScope）、Qoder，本期合作方含盛趣游戏
 - 投稿开始　2026-11-02
-- 投稿截止　2026-12-01
+- 投稿截止　2026-12-01 18:00 北京时间
 - 总奖金　人民币 40,000 元现金（按本期七项现金奖加总），另有未折现的硬件、积分及周边
 - 最高单项奖金　人民币 15,000 元现金（综合金奖），另有硬件及积分
 - 主要赛道　AI 游戏作品 / AI 原生游戏工具／Agent
@@ -46,7 +46,8 @@
 
 **官方依据**
 
-- [第三期赛题和两套评审标准均以 AI 游戏为对象。赛程分别列出报名 11.02–12.01 12:00、作品提交 11.02–12.01 18:00，正文第二步再次确认交稿时刻。日程未标时区，日期字段保留到日。](<https://mseo-ai-inf.ms.show/>)
+- [第三期赛题和两套评审标准均以 AI 游戏为对象。赛程分别列出报名 11.02–12.01 12:00、作品提交 11.02–12.01 18:00，正文第二步再次确认交稿时刻。](<https://mseo-ai-inf.ms.show/>)
+- [正式投稿表调用的本期状态接口显示 submission\_open 为 true。SUBMISSION 的 end 为 2026-12-01T18:00，REGISTRATION 的 end 为 2026-12-01T12:00，两字段均未带偏移。为在 18:00 准时结束展示，按魔搭中国站赛事受众采用 Asia/Shanghai（UTC+08:00）解释原时刻。](<https://mseo-ai-inf.ms.show/api/competition/status>)
 - [赛事建设方将最终作品链接和创作手记收在独立的作品提交入口。报名帖、报名激励、云算力试用各有独立用途。](<https://mseo-ai-inf.ms.show/submit>)
 - [魔搭主站活动编号 394。金额取独立官网本期奖项明细，现金按 15,000＋8,000＋5,000＋4,000＋4,000＋2,000＋2,000 元计算。](<https://www.modelscope.cn/events/394/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D>)
 
@@ -80,7 +81,7 @@
 - 最高单项奖金　50 美元现金（Xorin 附加奖第一名）
 - 主要赛道　主题 AI Game Jam / Xorin 附加奖（限使用 Xorin 的作品）
 - 奖项设置　主 Jam 参与者互评 / Xorin 选出三件作品，现金分别为 50、30、20 美元
-- 最近核实　2026-11-26 17:46 北京时间
+- 最近核实　2026-11-26 17:48 北京时间
 
 **官方依据**
 
@@ -104,7 +105,7 @@
 - 最高单项奖金　16,000 美元现金（第一名）
 - 主要赛道　通用游戏智能体综合榜
 - 奖项设置　第 1 至第 5 名分别获 16,000、12,000、9,000、7,000、6,000 美元现金
-- 最近核实　2026-11-26 17:46 北京时间
+- 最近核实　2026-11-26 17:48 北京时间
 
 **官方依据**
 
@@ -137,7 +138,7 @@
 
 ## 本次覆盖
 
-<details><summary>查看 72 项来源检查，10 项需要重试或复核</summary>
+<details><summary>查看 72 项来源检查，0 项需要重试或复核</summary>
 
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「chess」检出 0 个待核验项目
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「game」检出 11 个待核验项目
@@ -161,12 +162,12 @@
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions/4-of-the-game-sales-competition>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - 已检查 · [itch.io](<https://itch.io/jams>)　官方列表检出 388 个新候选，另复核已知赛事
 - 已检查 · [itch.io](<https://itch.io/jams>)　正文核验 13/13 个关键词候选，轮查 12/375 个其他项目
-- 待复核 · [itch.io](<https://itch.io/jam/miwale-weekly-ai-game-jam-3>)　赛事详情读取失败（HTTP 429）
+- 已检查 · [itch.io](<https://itch.io/jam/miwale-weekly-ai-game-jam-3>)　已复核 miwale Weekly AI Game Jam \#3（upcoming）
 - 已检查 · [itch.io](<https://itch.io/jam/slapjam-ai-3>)　已复核 Slapjam \#3（upcoming）
 - 已检查 · [itch.io](<https://itch.io/jam/jamference-ai-game-jam-hack-5>)　已复核 Jamference: AI Game Jam Hack 5（open）
-- 待复核 · [itch.io](<https://itch.io/jam/cozy-ai-2d-sandbox-0-tools>)　赛事详情读取失败（HTTP 429）
-- 待复核 · [itch.io](<https://itch.io/jam/solo-ai-beginners-jam-feedback-learn>)　赛事详情读取失败（HTTP 429）
-- 待复核 · [itch.io](<https://itch.io/jam/ai-jam-6>)　赛事详情读取失败（HTTP 429）
+- 已检查 · [itch.io](<https://itch.io/jam/cozy-ai-2d-sandbox-0-tools>)　已复核 Cozy AI 2D Sandbox ($0 Tools)（upcoming）
+- 已检查 · [itch.io](<https://itch.io/jam/solo-ai-beginners-jam-feedback-learn>)　已复核 \[Registration Closed\]Solo AI Beginners Jam - Feedback & Learn（upcoming）
+- 已检查 · [itch.io](<https://itch.io/jam/ai-jam-6>)　已复核 AI Browser Game Jam 6（upcoming）
 - 已检查 · [itch.io](<https://itch.io/jam/gta-6-jam>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - 已检查 · [itch.io](<https://itch.io/jam/transmedia-jam-1>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - 已检查 · [itch.io](<https://itch.io/jam/all-tools-allowed-4>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道

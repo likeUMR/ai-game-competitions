@@ -2,7 +2,7 @@
   "version": 1,
   "checks": {
     "modelscope-ai-infinity-game-creation-2026": {
-      "signature": "492e803997836139ba7bc98dc97ccf193ebf084f7edb54060db07bfe05c8da48",
+      "signature": "04e0fa2e207c9ae5bb361f4e36ebb69f843d011228706ed35127111244febc03",
       "date": "2026-11-26",
       "status": "open",
       "reason": null
@@ -79,7 +79,7 @@
           "note": "官方奖项：USD 50,000 / 1st Place - $16,000 / 1st Place - $16,000"
         }
       ],
-      "lastVerified": "2026-11-26T09:46:08.821Z",
+      "lastVerified": "2026-11-26T09:48:21.392Z",
       "status": "open",
       "reviewReason": null
     },
@@ -113,7 +113,7 @@
           "note": "投稿截止 2026-11-29T17:00:00Z；itch.io 投稿窗口终点 2026-11-29T17:00:00Z"
         }
       ],
-      "lastVerified": "2026-11-26T09:44:09.543Z",
+      "lastVerified": "2026-11-26T09:48:21.392Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -157,7 +157,7 @@
           "note": "官方奖项：$500 USD cash prize pool / 1st place: $150 / 1st place: $150"
         }
       ],
-      "lastVerified": "2026-11-26T09:46:08.821Z",
+      "lastVerified": "2026-11-26T09:48:21.392Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -197,7 +197,7 @@
           "note": "官方奖项：Bonus prizes: $100 from Xorin"
         }
       ],
-      "lastVerified": "2026-11-26T09:46:08.821Z",
+      "lastVerified": "2026-11-26T09:48:21.392Z",
       "status": "open",
       "reviewReason": null
     },
@@ -231,7 +231,7 @@
           "note": "投稿截止 2026-12-07T19:59:00Z；itch.io 投稿窗口终点 2026-12-07T19:59:00Z"
         }
       ],
-      "lastVerified": "2026-11-26T09:44:09.543Z",
+      "lastVerified": "2026-11-26T09:48:21.392Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -263,9 +263,13 @@
         {
           "url": "https://itch.io/jam/solo-ai-beginners-jam-feedback-learn",
           "note": "投稿截止 2026-12-13T14:59:59Z；itch.io 投稿窗口终点 2026-12-13T14:59:59Z"
+        },
+        {
+          "url": "https://itch.io/jam/solo-ai-beginners-jam-feedback-learn",
+          "note": "主办方在标题中标明报名已关闭，投稿窗口按官方投稿日期显示"
         }
       ],
-      "lastVerified": "2026-11-26T09:44:09.543Z",
+      "lastVerified": "2026-11-26T09:48:21.392Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -299,7 +303,7 @@
           "note": "投稿截止 2027-01-04T04:00:00Z；itch.io 投稿窗口终点 2027-01-04T04:00:00Z"
         }
       ],
-      "lastVerified": "2026-11-26T09:44:09.543Z",
+      "lastVerified": "2026-11-26T09:48:21.392Z",
       "status": "upcoming",
       "reviewReason": null
     }
