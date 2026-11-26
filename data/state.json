@@ -2,43 +2,43 @@
   "version": 1,
   "checks": {
     "modelscope-ai-infinity-game-creation-2026": {
-      "signature": "84a4598696242dde8fad8def9e1dee8064efc1814db6bf0dfc5a5c1806d41c49",
+      "signature": "fa0e9fd61261db681dd3440a6c035053b03fb07de545303441486efb678a4437",
       "date": "2026-11-26",
       "status": "open",
       "reason": null
     },
     "jamference-ai-game-jam-hack-5": {
-      "signature": "7a1593f47f49eaae74f0a05bdf348167e5ab8cacd7e6f21b2e257ee1241769b7",
+      "signature": "663feb8cca325ea5a254612d67ef4db9fb1db1e5bc361d1074a8818fdf49469f",
       "date": "2026-11-26",
       "status": "open",
       "reason": null
     },
     "games-for-change-playground-game-makers-2026": {
-      "signature": "2d069a5d98a994489fd14ccc07994570e245863af57077329d730d9bf13ee488",
+      "signature": "0562d8675f5a6d6386105b6bb54ba4a31aa6a78ad4f682d5599f2bae375d7059",
       "date": "2026-11-26",
       "status": "open",
       "reason": null
     },
     "songjiang-ai-genesis-2026": {
-      "signature": "b4749948150fe7457c9637ce6c45c6a0eb4a33daecee9dffbe22bcd4cdee4dfe",
+      "signature": "01220b162885063303e14043f19bd74c742e98955ae039737e93402557af5ac0",
       "date": "2026-11-26",
       "status": "open",
       "reason": null
     },
     "codecup-tumbleweed-2027": {
-      "signature": "58b2ada8b6a991bd23ad0f96cfa5fd9dcf42e8db0acca3c4769ed2314640dee1",
+      "signature": "1970e311b4848c4d9b8a7a1aa31df19e87764c15f43f832eed02e7aa66408671",
       "date": "2026-11-26",
       "status": "open",
       "reason": null
     },
     "garc-generalist-gaming-agent-2026": {
-      "signature": "14d4a1c543d329ecc730bd6b3225b18b1461dceca436e91e780847654fcdb75b",
+      "signature": "91beab47d942fe3f332c1fc2b2e966fe06bf8c7e10b96c017c05bc28c676f2db",
       "date": "2026-11-26",
       "status": "open",
       "reason": null
     },
     "pokemon-tcg-ai-battle-playground-2026": {
-      "signature": "af0368ad1ea25fe2eb45c17e73b5fab0ae1bff80e6769162c8992f7f5ac2c320",
+      "signature": "e26e3a958ad928f6e65cd17fcb8c8034d019e68bcd140702af4f9b6fac6f09e6",
       "date": "2026-11-26",
       "status": "open",
       "reason": null
@@ -56,19 +56,19 @@
       "reason": null
     },
     "chroma-awards-season-2-game-division": {
-      "signature": "672641a795cc329b733c622d0cd840c1d3d83123b7e48a03001416ad7631d2b0",
+      "signature": "24f888497223d310358f45054d0ada08375d362659933b1ec1e83257eaf579bd",
       "date": "2026-11-26",
       "status": "open",
       "reason": null
     },
     "opengame-jam-1-ai-sponsor-tracks": {
-      "signature": "c01b4be32556e02296de9e8c98726bf3a0769c0fbe50feb2f221ac1b6906d05c",
+      "signature": "ff68ac688fb9216bdfda2302632cb26032f74b1f929b5fa19eebf05ade9cca5e",
       "date": "2026-11-26",
       "status": "open",
       "reason": null
     },
     "itch-laptopper-ai-game-jam-2026": {
-      "signature": "1d35634102a5af460dacb032c6c90e0fbd4108f93c701326e1419c08839bae07",
+      "signature": "faa58b824b1aa2b956b78584b258c3d5af546ff588584159296485a188d6f9b6",
       "date": "2026-11-26",
       "status": "open",
       "reason": null
@@ -115,7 +115,7 @@
           "note": "官方奖项：USD 50,000 / 1st Place - $16,000 / 1st Place - $16,000"
         }
       ],
-      "lastVerified": "2026-11-26T10:00:41.615Z",
+      "lastVerified": "2026-11-26T12:46:13.984Z",
       "status": "open",
       "reviewReason": null
     },
@@ -149,7 +149,7 @@
           "note": "投稿截止 2026-11-29T17:00:00Z；itch.io 投稿窗口终点 2026-11-29T17:00:00Z"
         }
       ],
-      "lastVerified": "2026-11-26T10:00:41.615Z",
+      "lastVerified": "2026-11-26T12:46:13.984Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -193,7 +193,7 @@
           "note": "官方奖项：$500 USD cash prize pool / 1st place: $150 / 1st place: $150"
         }
       ],
-      "lastVerified": "2026-11-26T10:00:41.615Z",
+      "lastVerified": "2026-11-26T12:46:13.984Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -233,7 +233,7 @@
           "note": "官方奖项：Bonus prizes: $100 from Xorin"
         }
       ],
-      "lastVerified": "2026-11-26T10:00:41.615Z",
+      "lastVerified": "2026-11-26T12:46:13.984Z",
       "status": "open",
       "reviewReason": null
     },
@@ -267,7 +267,7 @@
           "note": "投稿截止 2026-12-07T19:59:00Z；itch.io 投稿窗口终点 2026-12-07T19:59:00Z"
         }
       ],
-      "lastVerified": "2026-11-26T10:00:41.615Z",
+      "lastVerified": "2026-11-26T12:46:13.984Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -305,7 +305,7 @@
           "note": "主办方在标题中标明报名已关闭，投稿窗口按官方投稿日期显示"
         }
       ],
-      "lastVerified": "2026-11-26T10:00:41.615Z",
+      "lastVerified": "2026-11-26T12:46:13.984Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -339,7 +339,75 @@
           "note": "投稿截止 2027-01-04T04:00:00Z；itch.io 投稿窗口终点 2027-01-04T04:00:00Z"
         }
       ],
-      "lastVerified": "2026-11-26T10:00:41.615Z",
+      "lastVerified": "2026-11-26T12:46:13.984Z",
+      "status": "upcoming",
+      "reviewReason": null
+    },
+    {
+      "id": "itch:422670",
+      "title": "Ultimate AI-Powered Game Jam #8",
+      "url": "https://itch.io/jam/ultimate-ai-powered-game-jam-8",
+      "organizer": "michyo",
+      "summary": "# 🤖 Ultimate AI-Powered Game Jam #8 Gen-AI Usage Required: You MUST use Generative AI tools (LLMs, image generators, music/audio generation, code assistants, etc.) for at least one major component of your project.",
+      "tracks": [],
+      "awards": [],
+      "submissionStart": "2026-11-19T12:00:00Z",
+      "submissionEnd": "2026-11-30T12:01:00Z",
+      "prizePool": null,
+      "topPrize": null,
+      "evidence": [
+        {
+          "url": "https://itch.io/jam/ultimate-ai-powered-game-jam-8",
+          "note": "AI 要求：Gen-AI Usage Required: You MUST use Generative AI tools (LLMs, image generators, music/audio generation, code assistants, etc.) for at least one major component of your project."
+        },
+        {
+          "url": "https://itch.io/jam/ultimate-ai-powered-game-jam-8",
+          "note": "游戏任务：# 🤖 Ultimate AI-Powered Game Jam #8"
+        },
+        {
+          "url": "https://itch.io/jam/ultimate-ai-powered-game-jam-8",
+          "note": "投稿开始 2026-11-19T12:00:00Z；itch.io 投稿窗口起点 2026-11-19T12:00:00Z"
+        },
+        {
+          "url": "https://itch.io/jam/ultimate-ai-powered-game-jam-8",
+          "note": "投稿截止 2026-11-30T12:01:00Z；itch.io 投稿窗口终点 2026-11-30T12:01:00Z"
+        }
+      ],
+      "lastVerified": "2026-11-26T12:46:13.984Z",
+      "status": "open",
+      "reviewReason": null
+    },
+    {
+      "id": "itch:422438",
+      "title": "Games for Change Student Challenge Game Jam 2026–2027",
+      "url": "https://itch.io/jam/g4c-student-challenge-game-jam-2026-2027",
+      "organizer": "Games for Change",
+      "summary": "Step 1: Make your game here on itch.io during the jam. You’ll need to include an AI disclosure.",
+      "tracks": [],
+      "awards": [],
+      "submissionStart": "2026-11-27T18:00:00Z",
+      "submissionEnd": "2026-12-06T18:00:00Z",
+      "prizePool": null,
+      "topPrize": null,
+      "evidence": [
+        {
+          "url": "https://itch.io/jam/g4c-student-challenge-game-jam-2026-2027",
+          "note": "AI 要求：You’ll need to include an AI disclosure."
+        },
+        {
+          "url": "https://itch.io/jam/g4c-student-challenge-game-jam-2026-2027",
+          "note": "游戏任务：Step 1: Make your game here on itch.io during the jam."
+        },
+        {
+          "url": "https://itch.io/jam/g4c-student-challenge-game-jam-2026-2027",
+          "note": "投稿开始 2026-11-27T18:00:00Z；itch.io 投稿窗口起点 2026-11-27T18:00:00Z"
+        },
+        {
+          "url": "https://itch.io/jam/g4c-student-challenge-game-jam-2026-2027",
+          "note": "投稿截止 2026-12-06T18:00:00Z；itch.io 投稿窗口终点 2026-12-06T18:00:00Z"
+        }
+      ],
+      "lastVerified": "2026-11-26T12:46:13.984Z",
       "status": "upcoming",
       "reviewReason": null
     }
