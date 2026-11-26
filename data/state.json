@@ -1,0 +1,307 @@
+{
+  "version": 1,
+  "checks": {
+    "modelscope-ai-infinity-game-creation-2026": {
+      "signature": "492e803997836139ba7bc98dc97ccf193ebf084f7edb54060db07bfe05c8da48",
+      "date": "2026-11-26",
+      "status": "open",
+      "reason": null
+    },
+    "jamference-ai-game-jam-hack-5": {
+      "signature": "75f8ad3dcd7da3e3ebabaad7d53fd92541359123910a8c7b28aa902fb57a3f60",
+      "date": "2026-11-26",
+      "status": "open",
+      "reason": null
+    },
+    "games-for-change-playground-game-makers-2026": {
+      "signature": "2d069a5d98a994489fd14ccc07994570e245863af57077329d730d9bf13ee488",
+      "date": "2026-11-26",
+      "status": "open",
+      "reason": null
+    },
+    "songjiang-ai-genesis-2026": {
+      "signature": "b4749948150fe7457c9637ce6c45c6a0eb4a33daecee9dffbe22bcd4cdee4dfe",
+      "date": "2026-11-26",
+      "status": "open",
+      "reason": null
+    },
+    "codecup-tumbleweed-2027": {
+      "signature": "bb1e08702f4271045a7f41f65ae1a78af9e271d3231b17d715e353818b58354f",
+      "date": "2026-11-26",
+      "status": "open",
+      "reason": null
+    },
+    "garc-generalist-gaming-agent-2026": {
+      "signature": "f7eff4efa5346ffec3693e69a7e1a419b95018916b1e3b1589b3eb2da3c2c285",
+      "date": "2026-11-26",
+      "status": "open",
+      "reason": null
+    }
+  },
+  "discovered": [
+    {
+      "id": "kaggle:165501",
+      "title": "Generalist Gaming Agent",
+      "url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
+      "organizer": "GARC (Generalist Agent Research Collective)",
+      "summary": "In this competition, you'll build one offline agent to play 32 browser games across 10 genres, from platformers and shooters to puzzles and racing.",
+      "tracks": [],
+      "awards": [
+        "1st Place - $16,000",
+        "2nd Place - $12,000",
+        "3rd Place - $9,000",
+        "4th Place - $7,000",
+        "5th Place - $6,000"
+      ],
+      "submissionStart": "2026-11-23",
+      "submissionEnd": "2027-03-01T23:59:00Z",
+      "prizePool": "USD 50,000",
+      "topPrize": "1st Place - $16,000",
+      "evidence": [
+        {
+          "url": "https://www.kaggle.com/competitions/generalist-gaming-agent/overview",
+          "note": "AI 要求：In this competition, you'll build one offline agent to play 32 browser games across 10 genres, from platformers and shooters to puzzles and racing."
+        },
+        {
+          "url": "https://www.kaggle.com/competitions/generalist-gaming-agent/overview",
+          "note": "游戏任务：In this competition, you'll build one offline agent to play 32 browser games across 10 genres, from platformers and shooters to puzzles and racing."
+        },
+        {
+          "url": "https://www.kaggle.com/competitions/generalist-gaming-agent/overview/timeline",
+          "note": "投稿开始 2026-11-23；November 23, 2026 - Start Date."
+        },
+        {
+          "url": "https://www.kaggle.com/competitions/generalist-gaming-agent/overview/timeline",
+          "note": "投稿截止 2027-03-01T23:59:00Z；March 1, 2027 - Final Submission Deadline."
+        },
+        {
+          "url": "https://www.kaggle.com/competitions/generalist-gaming-agent/overview/prizes",
+          "note": "官方奖项：USD 50,000 / 1st Place - $16,000 / 1st Place - $16,000"
+        }
+      ],
+      "lastVerified": "2026-11-26T09:44:09.543Z",
+      "status": "open",
+      "reviewReason": null
+    },
+    {
+      "id": "itch:422571",
+      "title": "miwale Weekly AI Game Jam #3",
+      "url": "https://itch.io/jam/miwale-weekly-ai-game-jam-3",
+      "organizer": "Milchinien",
+      "summary": "Build your game. It's an AI jam, so yes, please use it somewhere.",
+      "tracks": [],
+      "awards": [],
+      "submissionStart": "2026-11-27T17:00:00Z",
+      "submissionEnd": "2026-11-29T17:00:00Z",
+      "prizePool": null,
+      "topPrize": null,
+      "evidence": [
+        {
+          "url": "https://itch.io/jam/miwale-weekly-ai-game-jam-3",
+          "note": "AI 要求：It's an AI jam, so yes, please use it somewhere."
+        },
+        {
+          "url": "https://itch.io/jam/miwale-weekly-ai-game-jam-3",
+          "note": "游戏任务：Build your game."
+        },
+        {
+          "url": "https://itch.io/jam/miwale-weekly-ai-game-jam-3",
+          "note": "投稿开始 2026-11-27T17:00:00Z；itch.io 投稿窗口起点 2026-11-27T17:00:00Z"
+        },
+        {
+          "url": "https://itch.io/jam/miwale-weekly-ai-game-jam-3",
+          "note": "投稿截止 2026-11-29T17:00:00Z；itch.io 投稿窗口终点 2026-11-29T17:00:00Z"
+        }
+      ],
+      "lastVerified": "2026-11-26T09:44:09.543Z",
+      "status": "upcoming",
+      "reviewReason": null
+    },
+    {
+      "id": "itch:422018",
+      "title": "Slapjam #3",
+      "url": "https://itch.io/jam/slapjam-ai-3",
+      "organizer": "slapjam, Arashi, tommy",
+      "summary": "For 48 hours, build a mobile-portrait browser game with AI tools, then ship it on itch.io.",
+      "tracks": [],
+      "awards": [
+        "1st place: $150",
+        "2nd place: $100",
+        "3rd place: $60",
+        "4th place: $40",
+        "5th place: $25"
+      ],
+      "submissionStart": "2026-11-28T15:00:00Z",
+      "submissionEnd": "2026-11-30T15:00:00Z",
+      "prizePool": "$500 USD cash prize pool",
+      "topPrize": "1st place: $150",
+      "evidence": [
+        {
+          "url": "https://itch.io/jam/slapjam-ai-3",
+          "note": "AI 要求：For 48 hours, build a mobile-portrait browser game with AI tools, then ship it on itch.io."
+        },
+        {
+          "url": "https://itch.io/jam/slapjam-ai-3",
+          "note": "游戏任务：For 48 hours, build a mobile-portrait browser game with AI tools, then ship it on itch.io."
+        },
+        {
+          "url": "https://itch.io/jam/slapjam-ai-3",
+          "note": "投稿开始 2026-11-28T15:00:00Z；itch.io 投稿窗口起点 2026-11-28T15:00:00Z"
+        },
+        {
+          "url": "https://itch.io/jam/slapjam-ai-3",
+          "note": "投稿截止 2026-11-30T15:00:00Z；itch.io 投稿窗口终点 2026-11-30T15:00:00Z"
+        },
+        {
+          "url": "https://itch.io/jam/slapjam-ai-3",
+          "note": "官方奖项：$500 USD cash prize pool / 1st place: $150 / 1st place: $150"
+        }
+      ],
+      "lastVerified": "2026-11-26T09:44:09.543Z",
+      "status": "upcoming",
+      "reviewReason": null
+    },
+    {
+      "id": "itch:421910",
+      "title": "Jamference: AI Game Jam Hack 5",
+      "url": "https://itch.io/jam/jamference-ai-game-jam-hack-5",
+      "organizer": "dg",
+      "summary": "Jamference is a game jam built around one idea: making games with AI, out in the open.",
+      "tracks": [],
+      "awards": [
+        "Bonus prizes: $100 from Xorin"
+      ],
+      "submissionStart": "2026-11-18T08:00:00Z",
+      "submissionEnd": "2026-12-04T08:00:00Z",
+      "prizePool": null,
+      "topPrize": null,
+      "evidence": [
+        {
+          "url": "https://itch.io/jam/jamference-ai-game-jam-hack-5",
+          "note": "AI 要求：Jamference is a game jam built around one idea: making games with AI, out in the open."
+        },
+        {
+          "url": "https://itch.io/jam/jamference-ai-game-jam-hack-5",
+          "note": "游戏任务：Jamference is a game jam built around one idea: making games with AI, out in the open."
+        },
+        {
+          "url": "https://itch.io/jam/jamference-ai-game-jam-hack-5",
+          "note": "投稿开始 2026-11-18T08:00:00Z；itch.io 投稿窗口起点 2026-11-18T08:00:00Z"
+        },
+        {
+          "url": "https://itch.io/jam/jamference-ai-game-jam-hack-5",
+          "note": "投稿截止 2026-12-04T08:00:00Z；itch.io 投稿窗口终点 2026-12-04T08:00:00Z"
+        },
+        {
+          "url": "https://itch.io/jam/jamference-ai-game-jam-hack-5",
+          "note": "官方奖项：Bonus prizes: $100 from Xorin"
+        }
+      ],
+      "lastVerified": "2026-11-26T09:44:09.543Z",
+      "status": "open",
+      "reviewReason": null
+    },
+    {
+      "id": "itch:422530",
+      "title": "Cozy AI 2D Sandbox ($0 Tools)",
+      "url": "https://itch.io/jam/cozy-ai-2d-sandbox-0-tools",
+      "organizer": "Atomic.art",
+      "summary": "• 2D & Web-Friendly: Build a 2D game (HTML5/WebGL browser builds are highly recommended so everyone can play with one click!). • Use $0 / Free AI Tools: The main spirit of this jam is co-creating with accessible, free AI assistants for coding, brainstorming, art, or audio.",
+      "tracks": [],
+      "awards": [],
+      "submissionStart": "2026-12-04T16:00:00Z",
+      "submissionEnd": "2026-12-07T19:59:00Z",
+      "prizePool": null,
+      "topPrize": null,
+      "evidence": [
+        {
+          "url": "https://itch.io/jam/cozy-ai-2d-sandbox-0-tools",
+          "note": "AI 要求：• Use $0 / Free AI Tools: The main spirit of this jam is co-creating with accessible, free AI assistants for coding, brainstorming, art, or audio."
+        },
+        {
+          "url": "https://itch.io/jam/cozy-ai-2d-sandbox-0-tools",
+          "note": "游戏任务：• 2D & Web-Friendly: Build a 2D game (HTML5/WebGL browser builds are highly recommended so everyone can play with one click!)."
+        },
+        {
+          "url": "https://itch.io/jam/cozy-ai-2d-sandbox-0-tools",
+          "note": "投稿开始 2026-12-04T16:00:00Z；itch.io 投稿窗口起点 2026-12-04T16:00:00Z"
+        },
+        {
+          "url": "https://itch.io/jam/cozy-ai-2d-sandbox-0-tools",
+          "note": "投稿截止 2026-12-07T19:59:00Z；itch.io 投稿窗口终点 2026-12-07T19:59:00Z"
+        }
+      ],
+      "lastVerified": "2026-11-26T09:44:09.543Z",
+      "status": "upcoming",
+      "reviewReason": null
+    },
+    {
+      "id": "itch:422161",
+      "title": "[Registration Closed]Solo AI Beginners Jam - Feedback & Learn",
+      "url": "https://itch.io/jam/solo-ai-beginners-jam-feedback-learn",
+      "organizer": "readmaster",
+      "summary": "This is a cozy 1-week game jam designed for solo developers, working professionals, students, seniors, and anyone taking their first steps into AI-assisted game development. AI Usage is Mandatory (No-AI Entries Not Allowed): You must use generative AI somewhere in your development process (code, art, audio, writing, g…",
+      "tracks": [],
+      "awards": [],
+      "submissionStart": "2026-12-06T15:00:00Z",
+      "submissionEnd": "2026-12-13T14:59:59Z",
+      "prizePool": null,
+      "topPrize": null,
+      "evidence": [
+        {
+          "url": "https://itch.io/jam/solo-ai-beginners-jam-feedback-learn",
+          "note": "AI 要求：AI Usage is Mandatory (No-AI Entries Not Allowed): You must use generative AI somewhere in your development process (code, art, audio, writing, game design, etc.)."
+        },
+        {
+          "url": "https://itch.io/jam/solo-ai-beginners-jam-feedback-learn",
+          "note": "游戏任务：This is a cozy 1-week game jam designed for solo developers, working professionals, students, seniors, and anyone taking their first steps into AI-assisted game development."
+        },
+        {
+          "url": "https://itch.io/jam/solo-ai-beginners-jam-feedback-learn",
+          "note": "投稿开始 2026-12-06T15:00:00Z；itch.io 投稿窗口起点 2026-12-06T15:00:00Z"
+        },
+        {
+          "url": "https://itch.io/jam/solo-ai-beginners-jam-feedback-learn",
+          "note": "投稿截止 2026-12-13T14:59:59Z；itch.io 投稿窗口终点 2026-12-13T14:59:59Z"
+        }
+      ],
+      "lastVerified": "2026-11-26T09:44:09.543Z",
+      "status": "upcoming",
+      "reviewReason": null
+    },
+    {
+      "id": "itch:422332",
+      "title": "AI Browser Game Jam 6",
+      "url": "https://itch.io/jam/ai-jam-6",
+      "organizer": "Focaccai",
+      "summary": "AI Browser Game Jam 6 Development must be heavily AI-assisted, majority of the game was AI generated.",
+      "tracks": [],
+      "awards": [],
+      "submissionStart": "2026-12-19T04:00:00Z",
+      "submissionEnd": "2027-01-04T04:00:00Z",
+      "prizePool": null,
+      "topPrize": null,
+      "evidence": [
+        {
+          "url": "https://itch.io/jam/ai-jam-6",
+          "note": "AI 要求：Development must be heavily AI-assisted, majority of the game was AI generated."
+        },
+        {
+          "url": "https://itch.io/jam/ai-jam-6",
+          "note": "游戏任务：AI Browser Game Jam 6"
+        },
+        {
+          "url": "https://itch.io/jam/ai-jam-6",
+          "note": "投稿开始 2026-12-19T04:00:00Z；itch.io 投稿窗口起点 2026-12-19T04:00:00Z"
+        },
+        {
+          "url": "https://itch.io/jam/ai-jam-6",
+          "note": "投稿截止 2027-01-04T04:00:00Z；itch.io 投稿窗口终点 2027-01-04T04:00:00Z"
+        }
+      ],
+      "lastVerified": "2026-11-26T09:44:09.543Z",
+      "status": "upcoming",
+      "reviewReason": null
+    }
+  ]
+}
