@@ -123,5 +123,131 @@
     "lastVerified": "2026-11-26",
     "status": "open",
     "verification": {"url": "https://generalistgaming.org/faq/", "requiredText": ["the final submission deadline is 1 March 2027"]}
+  },
+  {
+    "id": "pokemon-tcg-ai-battle-playground-2026",
+    "title": "The Pokémon Company · PTCG AI Battle Challenge Playground",
+    "url": "https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground",
+    "organizer": "The Pokémon Company（PTCGABC Team），Kaggle 承办",
+    "summary": "在宝可梦集换式卡牌游戏中让 AI 牌手对局，每队每天最多提交 5 个智能体。本期另设正式排名和前五名奖品。新队须在 2027 年 1 月 1 日前接受规则，1 月 8 日截止交智能体，1 月 22 日结束赛后评测。",
+    "tracks": ["宝可梦卡牌 AI 牌手模拟对战"],
+    "awards": ["第 1 至第 5 名队伍的每位队员可选择 Kaggle 周边实物，官方未标价值"],
+    "submissionStart": "2026-09-29",
+    "submissionEnd": "2027-01-08T23:59:59Z",
+    "prizePool": null,
+    "topPrize": null,
+    "evidence": [
+      {"url": "https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground/overview/timeline", "note": "Playground 本届赛程明定 9 月 29 日开始，分别标注接受规则、最终提交、赛后评测三个节点。"},
+      {"url": "https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=the-pokemon-company-ptcg-ai-battle-challenge-playground", "note": "Kaggle 公共数据确认赛事编号 168019，已有真实提交。最终提交为 2027-01-08T23:59:59Z，接受规则为 2027-01-01T23:59:59Z，奖励类型为周边。"},
+      {"url": "https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground/overview/prizes", "note": "本期奖项页逐项列出前五支队伍的奖励。原 Featured 赛的赛程与本期分别管理。"},
+      {"url": "https://www.kaggle.com/api/i/competitions.PageService/ListPages?competitionId=168019", "note": "官方赛页的公开正文数据含已发布的 Evaluation、Timeline 和 Prizes。Evaluation 说明每队的日提交额度，赛后继续对局并以锦标赛确定名次。"}
+    ],
+    "lastVerified": "2026-11-26",
+    "status": "open",
+    "verification": {"url": "https://www.kaggle.com/api/i/competitions.PageService/ListPages?competitionId=168019", "requiredText": ["Each day your team is able to submit up to 5 agents to the competition.", "January 22, 2027"]}
+  },
+  {
+    "id": "battle-training-promotedby-november-cup-2026",
+    "title": "battle.training · promotedby.ai November Cup",
+    "url": "https://battle.training/cup",
+    "organizer": "battle.training（Euler's Identity, LLC），promotedby.ai 赞助",
+    "summary": "为一对一策略模拟游戏编写机器人。每个账号以一个机器人参加 11 月杯赛，窗口内可更换版本。获奖资格要求完成至少 100 组杯赛计分对局。",
+    "tracks": ["Armor 策略模拟游戏杯赛"],
+    "awards": ["前三名依次获 150、70、30 USDC，通过 Base 网络发放"],
+    "submissionStart": "2026-11-01T00:00:00Z",
+    "submissionEnd": "2026-11-30T23:59:59Z",
+    "prizePool": "250 USDC 稳定币（加密资产奖品，以 USDC 发放）",
+    "topPrize": "150 USDC 稳定币（第一名）",
+    "evidence": [
+      {"url": "https://battle.training/cup", "note": "11 月杯规则和实时排名在同页。规则允许交稿至关赛，并在窗口内随时上传新版本，同时规定获奖对局数。"},
+      {"url": "https://api.battle.training/api/ladders/promotedby-cup-nov-2026", "note": "本届固定赛事地址列明状态 open、11 月 1 日 00:00 至 11 月 30 日 23:59:59 UTC、三档 USDC 奖及独立的杯赛报名人数。"}
+    ],
+    "lastVerified": "2026-11-26",
+    "status": "open",
+    "verification": {"url": "https://battle.training/cup", "requiredText": ["30 November 2026 23:59:59 UTC", "Entries may be submitted until the close", "Status: open"]}
+  },
+  {
+    "id": "pwr-global-build-challenge-season-1",
+    "title": "PWR Global Build Challenge · 第一季 Game Jam",
+    "url": "https://pwr.build/challenge",
+    "organizer": "PWR Build LLC",
+    "summary": "游戏的正式代码由 AI 开发智能体生成或修改，再由独立 AI 智能体测试或评审。提交可玩版本、公开代码仓库及开发记录。限规则列出的美国、英国、加拿大、澳大利亚和新西兰地区成年居民。",
+    "tracks": ["自主 AI 智能体游戏开发"],
+    "awards": ["综合冠军 1 名，1,000 美元现金。主办评审占 70%，社区票选占 30%"],
+    "submissionStart": "2026-11-16T10:00:00-05:00",
+    "submissionEnd": "2026-12-31T23:59:00-05:00",
+    "prizePool": "1,000 美元现金",
+    "topPrize": "1,000 美元现金（唯一大奖）",
+    "evidence": [
+      {"url": "https://pwr.build/challenge", "note": "主办方提供第一季交稿入口，列明交付物、参赛地区、完整日程和评审方式。"},
+      {"url": "https://pwr.build/challenge/rules", "note": "正式规则第 3 节将 11 月 16 日 10:00 ET 至 12 月 31 日 23:59 ET 列为参赛窗口，第 7、8 节要求开发与独立复核智能体及可玩游戏，第 12 节给出唯一现金奖。第 5 节列明中国大陆居民不在参赛地区内。"}
+    ],
+    "lastVerified": "2026-11-26",
+    "status": "open",
+    "verification": {"url": "https://pwr.build/challenge/rules", "requiredText": ["Submission deadline December 31, 2026, 11:59 p.m. ET", "autonomous AI game development competition"]}
+  },
+  {
+    "id": "chroma-awards-season-2-game-division",
+    "title": "The Chroma Awards Season 2 · 游戏分部",
+    "url": "https://chromaawards.com/prizes#game",
+    "organizer": "ElevenLabs（The Chroma Awards）",
+    "summary": "使用至少一种 AI 工具制作可在浏览器试玩的游戏，附游戏链接及玩法视频，在五类中择一投稿。实质使用 Meshy 的作品另有机会获年度游戏奖。",
+    "tracks": ["街机与派对", "实验与开放形式", "互动叙事", "音乐与节奏", "益智与策略"],
+    "awards": ["五类均设 2,000、1,000、500 美元名次奖，互动叙事第一名另有 Pickford 奖励", "Meshy 年度游戏奖含颁奖礼邀请、机票、住宿及一年 Meshy 服务"],
+    "submissionStart": "2026-10-19T12:00:00-07:00",
+    "submissionEnd": "2027-01-07T23:45:00-08:00",
+    "prizePool": "游戏分部官方列出奖品总值 20,500 美元，五类逐项列明的现金合计 17,500 美元，另有服务及旅行奖",
+    "topPrize": "每类第一名 2,000 美元现金，部分奖项另附未单独标价的奖品",
+    "evidence": [
+      {"url": "https://chromaawards.com/terms", "note": "正式规则第 2 节明确交稿窗口为 10 月 19 日中午 12:00 至 1 月 7 日 23:45 太平洋时间。第 3 节要求作品至少使用一种 AI 工具，并列出游戏分部五类与 Meshy 年度游戏奖。"},
+      {"url": "https://submit.chromaawards.com/", "note": "主办方第二季交稿平台有 Submit 入口并显示距截止倒计时。"},
+      {"url": "https://chromaawards.com/prizes#game", "note": "游戏分部单列 20,500 美元。五个类别的奖项页各列 3,500 美元现金。仅统计游戏分部。"},
+      {"url": "https://chromaawards.com/prizes/game-interactive-narrative-presented-by-pickford", "note": "互动叙事分类列出公开可玩、英语或英文字幕及玩法视频要求，第一名另获 Pickford 奖。"},
+      {"url": "https://chromaawards.com/prizes/game-meshy-game-of-the-year-award", "note": "年度游戏奖要求实际使用 Meshy，奖品为旅行、活动邀请与服务。"}
+    ],
+    "lastVerified": "2026-11-26",
+    "status": "open",
+    "verification": {"url": "https://chromaawards.com/terms", "requiredText": ["January 7th, 2027 (11:45 pm Pacific Time)", "Submission using at least one AI Tool"]}
+  },
+  {
+    "id": "opengame-jam-1-ai-sponsor-tracks",
+    "title": "OpenGame Game Jam #1 · 三项 AI 工具专项",
+    "url": "https://opengame.io/jam",
+    "organizer": "OpenGame（Vesper Tech, Inc.），专项由 ElevenLabs、fal、Meshy AI 提供",
+    "summary": "个人开发者提交可在浏览器运行的新游戏，并选择作品实际使用的 AI 工具专项。三个专项均按游戏对相应工具的使用评奖。",
+    "tracks": ["ElevenLabs API 游戏应用", "fal 游戏应用", "Meshy AI 游戏建模"],
+    "awards": ["ElevenLabs 第一名获 6 个月 Scale，第二、三名各获 3 个月 Pro", "fal 三名获奖者各获约 1,666 美元服务额度", "Meshy 前三名依次获 62,500、37,500、25,000 积分"],
+    "submissionStart": "2026-11-18",
+    "submissionEnd": "2026-12-18T23:59:00-08:00",
+    "prizePool": "三个 AI 专项的计划与服务额度合计价值 9,888 美元（2,388＋5,000＋2,500 美元），均为非现金",
+    "topPrize": null,
+    "evidence": [
+      {"url": "https://opengame.io/jam", "note": "参赛页把三个 AI 工具奖列为独立可选的赞助赛道，并提供交稿入口。主赛另设 100,000 美元通用现金奖池。"},
+      {"url": "https://opengame.io/rules", "note": "第 2 节规定 11 月 18 日开交、12 月 18 日 23:59 PT 截止上传，第 5 节要求选择符合条件的专项。第 10 节列专项奖励和参与者福利，按官方各专项总值计算 9,888 美元，单个最高奖的统一美元价值未公开。"}
+    ],
+    "lastVerified": "2026-11-26",
+    "status": "open",
+    "verification": {"url": "https://opengame.io/rules", "requiredText": ["Entries close 18 December 2026, 11:59 pm PT", "Select its one primary genre and any sponsor tracks it qualifies for"]}
+  },
+  {
+    "id": "itch-laptopper-ai-game-jam-2026",
+    "title": "AI Game jam 2026（LaptopperTheGOAT）",
+    "url": "https://itch.io/jam/ai-game-jam-2026-yes-sir",
+    "organizer": "LaptopperTheGOAT（itch.io 社群主办）",
+    "summary": "自选主题制作全新游戏，在代码、图形或模型中使用 AI，交付可执行游戏。赛事已有实际投稿。",
+    "tracks": ["自选主题 AI 游戏创作"],
+    "awards": ["社群排名与公开荣誉"],
+    "submissionStart": "2026-11-15T18:43:16Z",
+    "submissionEnd": "2026-12-31T18:43:39Z",
+    "prizePool": null,
+    "topPrize": null,
+    "evidence": [
+      {"url": "https://itch.io/jam/ai-game-jam-2026-yes-sir", "note": "主办条款要求实际使用 AI、制作新游戏并提交 EXE，奖项只写社群荣誉。itch.io 组件显示实际投稿起止及截止倒计时。"},
+      {"url": "https://itch.io/jams/in-progress?page=5", "note": "查验当日平台在投列表标明此 Jam 为排名赛，含已收作品数和 UTC 截止 2026-12-31T18:43:39Z。"},
+      {"url": "https://itch.io/jam/ai-game-jam-2026-yes-sir/entries", "note": "公开作品页可复查本届已提交的游戏。"}
+    ],
+    "lastVerified": "2026-11-26",
+    "status": "open",
+    "verification": {"url": "https://itch.io/jam/ai-game-jam-2026-yes-sir", "requiredText": ["Must use any amount of AI", "Submissions open from 2026-11-15 18:43:16 to 2026-12-31 18:43:39", "Submissions due in"]}
   }
 ]

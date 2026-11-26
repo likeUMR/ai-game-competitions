@@ -36,6 +36,42 @@
       "date": "2026-11-26",
       "status": "open",
       "reason": null
+    },
+    "pokemon-tcg-ai-battle-playground-2026": {
+      "signature": "48c658351b95c67fc63c8711661a6572543f5e983187d29082e555d1ba48abe6",
+      "date": "2026-11-26",
+      "status": "open",
+      "reason": null
+    },
+    "battle-training-promotedby-november-cup-2026": {
+      "signature": "659586ac647251ad87f0ccc9732c078a95b24f3afdcccd2a429cab495637757f",
+      "date": "2026-11-26",
+      "status": "open",
+      "reason": null
+    },
+    "pwr-global-build-challenge-season-1": {
+      "signature": "59bc6b01c89e1baff97bba3f54ea1a09db67e220b648eb2b5a4e74fd80ef9975",
+      "date": "2026-11-26",
+      "status": "open",
+      "reason": null
+    },
+    "chroma-awards-season-2-game-division": {
+      "signature": "d03a1658618e0de07e8ff8ecf24cb9a3351c2e1013a5abb9a3eb40b75a53db31",
+      "date": "2026-11-26",
+      "status": "open",
+      "reason": null
+    },
+    "opengame-jam-1-ai-sponsor-tracks": {
+      "signature": "c01b4be32556e02296de9e8c98726bf3a0769c0fbe50feb2f221ac1b6906d05c",
+      "date": "2026-11-26",
+      "status": "open",
+      "reason": null
+    },
+    "itch-laptopper-ai-game-jam-2026": {
+      "signature": "1d35634102a5af460dacb032c6c90e0fbd4108f93c701326e1419c08839bae07",
+      "date": "2026-11-26",
+      "status": "open",
+      "reason": null
     }
   },
   "discovered": [
@@ -79,7 +115,7 @@
           "note": "官方奖项：USD 50,000 / 1st Place - $16,000 / 1st Place - $16,000"
         }
       ],
-      "lastVerified": "2026-11-26T09:49:20.932Z",
+      "lastVerified": "2026-11-26T09:53:58.717Z",
       "status": "open",
       "reviewReason": null
     },
@@ -113,7 +149,7 @@
           "note": "投稿截止 2026-11-29T17:00:00Z；itch.io 投稿窗口终点 2026-11-29T17:00:00Z"
         }
       ],
-      "lastVerified": "2026-11-26T09:49:20.932Z",
+      "lastVerified": "2026-11-26T09:53:58.717Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -157,7 +193,7 @@
           "note": "官方奖项：$500 USD cash prize pool / 1st place: $150 / 1st place: $150"
         }
       ],
-      "lastVerified": "2026-11-26T09:49:20.932Z",
+      "lastVerified": "2026-11-26T09:53:58.717Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -197,7 +233,7 @@
           "note": "官方奖项：Bonus prizes: $100 from Xorin"
         }
       ],
-      "lastVerified": "2026-11-26T09:49:20.932Z",
+      "lastVerified": "2026-11-26T09:53:58.717Z",
       "status": "open",
       "reviewReason": null
     },
@@ -231,7 +267,7 @@
           "note": "投稿截止 2026-12-07T19:59:00Z；itch.io 投稿窗口终点 2026-12-07T19:59:00Z"
         }
       ],
-      "lastVerified": "2026-11-26T09:48:21.392Z",
+      "lastVerified": "2026-11-26T09:53:58.717Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -269,7 +305,7 @@
           "note": "主办方在标题中标明报名已关闭，投稿窗口按官方投稿日期显示"
         }
       ],
-      "lastVerified": "2026-11-26T09:49:20.932Z",
+      "lastVerified": "2026-11-26T09:53:58.717Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -303,7 +339,7 @@
           "note": "投稿截止 2027-01-04T04:00:00Z；itch.io 投稿窗口终点 2027-01-04T04:00:00Z"
         }
       ],
-      "lastVerified": "2026-11-26T09:49:20.932Z",
+      "lastVerified": "2026-11-26T09:53:58.717Z",
       "status": "upcoming",
       "reviewReason": null
     }
