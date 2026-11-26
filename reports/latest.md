@@ -1,6 +1,6 @@
 # AI × 游戏 · 在投赛事
 
-2026-11-26 · 17:44 北京时间 · 已核实 6 场可投稿
+2026-11-26 · 17:46 北京时间 · 已核实 6 场可投稿
 
 按投稿开始时间排序，未知开始时间排在末尾。带时分的时间已换算为北京时间，仅有日期的按官方日期展示。奖金沿用主办方币种和口径。
 
@@ -80,7 +80,7 @@
 - 最高单项奖金　50 美元现金（Xorin 附加奖第一名）
 - 主要赛道　主题 AI Game Jam / Xorin 附加奖（限使用 Xorin 的作品）
 - 奖项设置　主 Jam 参与者互评 / Xorin 选出三件作品，现金分别为 50、30、20 美元
-- 最近核实　2026-11-26 17:44 北京时间
+- 最近核实　2026-11-26 17:46 北京时间
 
 **官方依据**
 
@@ -104,7 +104,7 @@
 - 最高单项奖金　16,000 美元现金（第一名）
 - 主要赛道　通用游戏智能体综合榜
 - 奖项设置　第 1 至第 5 名分别获 16,000、12,000、9,000、7,000、6,000 美元现金
-- 最近核实　2026-11-26 17:44 北京时间
+- 最近核实　2026-11-26 17:46 北京时间
 
 **官方依据**
 
@@ -137,14 +137,14 @@
 
 ## 本次覆盖
 
-<details><summary>查看 72 项来源检查，1 项需要重试或复核</summary>
+<details><summary>查看 72 项来源检查，10 项需要重试或复核</summary>
 
-- 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「agents」检出 1 个待核验项目
-- 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「game」检出 11 个待核验项目
-- 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「平台精选」检出 5 个待核验项目
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「chess」检出 0 个待核验项目
-- 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　正文核验 7/7 个关键词候选，轮查 8/8 个其他项目
-- 已检查 · [Kaggle](<https://www.kaggle.com/competitions/generalist-gaming-agent>)　已发现 Generalist Gaming Agent（open）
+- 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「game」检出 11 个待核验项目
+- 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「agents」检出 1 个待核验项目
+- 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「平台精选」检出 5 个待核验项目
+- 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　正文核验 6/6 个关键词候选，轮查 8/8 个其他项目
+- 已检查 · [Kaggle](<https://www.kaggle.com/competitions/generalist-gaming-agent>)　已复核 Generalist Gaming Agent（open）
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground>)　后续 Playground 有独立页面，保留为候选，原赛按原网址复核
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions/connectx>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions/llm-classification-finetuning>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
@@ -159,44 +159,44 @@
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions/2-of-the-game-sales-competition>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions/5-of-the-game-sales-competition>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions/4-of-the-game-sales-competition>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- 已检查 · [itch.io](<https://itch.io/jams>)　官方列表检出 394 个候选
-- 已检查 · [itch.io](<https://itch.io/jams>)　正文核验 19/19 个关键词候选，轮查 12/375 个其他项目
-- 已检查 · [itch.io](<https://itch.io/jam/miwale-weekly-ai-game-jam-3>)　已发现 miwale Weekly AI Game Jam \#3（upcoming）
-- 已检查 · [itch.io](<https://itch.io/jam/slapjam-ai-3>)　已发现 Slapjam \#3（upcoming）
+- 已检查 · [itch.io](<https://itch.io/jams>)　官方列表检出 388 个新候选，另复核已知赛事
+- 已检查 · [itch.io](<https://itch.io/jams>)　正文核验 13/13 个关键词候选，轮查 12/375 个其他项目
+- 待复核 · [itch.io](<https://itch.io/jam/miwale-weekly-ai-game-jam-3>)　赛事详情读取失败（HTTP 429）
+- 已检查 · [itch.io](<https://itch.io/jam/slapjam-ai-3>)　已复核 Slapjam \#3（upcoming）
+- 已检查 · [itch.io](<https://itch.io/jam/jamference-ai-game-jam-hack-5>)　已复核 Jamference: AI Game Jam Hack 5（open）
+- 待复核 · [itch.io](<https://itch.io/jam/cozy-ai-2d-sandbox-0-tools>)　赛事详情读取失败（HTTP 429）
+- 待复核 · [itch.io](<https://itch.io/jam/solo-ai-beginners-jam-feedback-learn>)　赛事详情读取失败（HTTP 429）
+- 待复核 · [itch.io](<https://itch.io/jam/ai-jam-6>)　赛事详情读取失败（HTTP 429）
 - 已检查 · [itch.io](<https://itch.io/jam/gta-6-jam>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - 已检查 · [itch.io](<https://itch.io/jam/transmedia-jam-1>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- 已检查 · [itch.io](<https://itch.io/jam/jamference-ai-game-jam-hack-5>)　已发现 Jamference: AI Game Jam Hack 5（open）
-- 已检查 · [itch.io](<https://itch.io/jam/cozy-ai-2d-sandbox-0-tools>)　已发现 Cozy AI 2D Sandbox ($0 Tools)（upcoming）
 - 已检查 · [itch.io](<https://itch.io/jam/all-tools-allowed-4>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - 已检查 · [itch.io](<https://itch.io/jam/honest-ai-jam>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- 已检查 · [itch.io](<https://itch.io/jam/solo-ai-beginners-jam-feedback-learn>)　已发现 \[Registration Closed\]Solo AI Beginners Jam - Feedback & Learn（upcoming）
 - 已检查 · [itch.io](<https://itch.io/jam/gpr340-26>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - 已检查 · [itch.io](<https://itch.io/jam/gamejamcrisis-2026>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- 已检查 · [itch.io](<https://itch.io/jam/ai-jam-6>)　已发现 AI Browser Game Jam 6（upcoming）
 - 已检查 · [itch.io](<https://itch.io/jam/howljam>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- 已检查 · [itch.io](<https://itch.io/jam/the-travelling-agent-2>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- 待复核 · [itch.io](<https://itch.io/jam/the-travelling-agent-2>)　赛事详情读取失败（HTTP 429）
 - 已检查 · [itch.io](<https://itch.io/jam/usecases-on-artificial-intelligence>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - 已检查 · [itch.io](<https://itch.io/jam/twists-and-revelations>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - 已检查 · [itch.io](<https://itch.io/jam/the-travelling-agent-3>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - 已检查 · [itch.io](<https://itch.io/jam/the-travelling-agent-4>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- 已检查 · [itch.io](<https://itch.io/jam/the-travelling-agent-5>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- 待复核 · [itch.io](<https://itch.io/jam/the-travelling-agent-5>)　赛事详情读取失败（HTTP 429）
 - 已检查 · [itch.io](<https://itch.io/jam/accountability-jam-november-2026>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- 已检查 · [itch.io](<https://itch.io/jam/acm-winter-game-jam-2026>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- 待复核 · [itch.io](<https://itch.io/jam/acm-winter-game-jam-2026>)　赛事详情读取失败（HTTP 429）
 - 已检查 · [itch.io](<https://itch.io/jam/action-adventure-game-jam>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- 已检查 · [itch.io](<https://itch.io/jam/alchemy-jam-11>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- 待复核 · [itch.io](<https://itch.io/jam/alchemy-jam-11>)　赛事详情读取失败（HTTP 429）
 - 已检查 · [itch.io](<https://itch.io/jam/amare-games-festival-2027>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- 已检查 · [itch.io](<https://itch.io/jam/amiga-tools-jam-2026>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- 待复核 · [itch.io](<https://itch.io/jam/amiga-tools-jam-2026>)　赛事详情读取失败（HTTP 429）
 - 已检查 · [itch.io](<https://itch.io/jam/anime-game-dev-jam-3->)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - 已检查 · [itch.io](<https://itch.io/jam/antagonist-jam-1>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - 已检查 · [itch.io](<https://itch.io/jam/antsjam-40>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - 已检查 · [itch.io](<https://itch.io/jam/apex-horror-2026-game-jam>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - 已检查 · [itch.io](<https://itch.io/jam/aquesa-jam-1>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- 已检查 · [itch.io](<https://itch.io/jam/architect-8-an-iterative-development-framework>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- 待复核 · [itch.io](<https://itch.io/jam/architect-8-an-iterative-development-framework>)　赛事详情读取失败（HTTP 429）
 - 已检查 · [AIcrowd](<https://www.aicrowd.com/challenges>)　官方列表检出 9 个候选
 - 已检查 · [AIcrowd](<https://www.aicrowd.com/challenges>)　正文核验 2/2 个关键词候选，轮查 7/7 个其他项目
 - 已检查 · [AIcrowd](<https://www.aicrowd.com/challenges/global-chess-challenge-2025>)　候选缺少明确的投稿起始或截止日期
 - 已检查 · [AIcrowd](<https://www.aicrowd.com/challenges/orak-game-agent-challenge-2025>)　赛事已结束或取消（🏆 The challenge has concluded! View the final results and meet the winners here.）
-- 待复核 · [AIcrowd](<https://www.aicrowd.com/challenges/arc-white-box-estimation-challenge-2026>)　赛事详情读取失败（详情页缺少官方赛事标题或挑战正文）
+- 已检查 · [AIcrowd](<https://www.aicrowd.com/challenges/arc-white-box-estimation-challenge-2026>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - 已检查 · [AIcrowd](<https://www.aicrowd.com/challenges/commonsense-persona-grounded-dialogue-challenge-2025>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - 已检查 · [AIcrowd](<https://www.aicrowd.com/challenges/neurips-2020-procgen-competition>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - 已检查 · [AIcrowd](<https://www.aicrowd.com/challenges/amazon-kdd-cup-2024-multi-task-online-shopping-challenge-for-llms>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
