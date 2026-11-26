@@ -1,6 +1,6 @@
 {
   "date": "2026-11-26",
-  "asOf": "2026-11-26T10:00:22.393Z",
+  "asOf": "2026-11-26T10:00:41.615Z",
   "open": [
     {
       "id": "songjiang-ai-genesis-2026",
@@ -377,7 +377,7 @@
           "note": "主办方宣传页写 11 月 27 日 07:00 UTC 开始、12 月 4 日 07:00 UTC 截止，与实际入口的首日和截止时刻均有差异。两个官方页面均确认 Xorin 奖项和使用条件。"
         }
       ],
-      "lastVerified": "2026-11-26T10:00:22.393Z",
+      "lastVerified": "2026-11-26T10:00:41.615Z",
       "status": "open",
       "reviewReason": null
     },
@@ -431,7 +431,7 @@
           "note": "赛事团队 FAQ 确认 32 款游戏、Kaggle 参赛入口、50,000 美元总奖和最终交稿日期。"
         }
       ],
-      "lastVerified": "2026-11-26T10:00:22.393Z",
+      "lastVerified": "2026-11-26T10:00:41.615Z",
       "status": "open",
       "reviewReason": null
     },
@@ -477,13 +477,13 @@
     {
       "source": "Kaggle",
       "ok": true,
-      "detail": "活动列表「agents」检出 1 个待核验项目",
+      "detail": "活动列表「chess」检出 0 个待核验项目",
       "url": "https://www.kaggle.com/competitions"
     },
     {
       "source": "Kaggle",
       "ok": true,
-      "detail": "活动列表「chess」检出 0 个待核验项目",
+      "detail": "活动列表「平台精选」检出 5 个待核验项目",
       "url": "https://www.kaggle.com/competitions"
     },
     {
@@ -495,7 +495,7 @@
     {
       "source": "Kaggle",
       "ok": true,
-      "detail": "活动列表「平台精选」检出 5 个待核验项目",
+      "detail": "活动列表「agents」检出 1 个待核验项目",
       "url": "https://www.kaggle.com/competitions"
     },
     {

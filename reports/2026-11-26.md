@@ -261,10 +261,10 @@
 
 <details><summary>查看 78 项来源检查，0 项需要重试或复核</summary>
 
-- 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「agents」检出 1 个待核验项目
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「chess」检出 0 个待核验项目
-- 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「game」检出 11 个待核验项目
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「平台精选」检出 5 个待核验项目
+- 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「game」检出 11 个待核验项目
+- 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「agents」检出 1 个待核验项目
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　正文核验 6/6 个关键词候选，轮查 8/8 个其他项目
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions/generalist-gaming-agent>)　已复核 Generalist Gaming Agent（open）
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground>)　后续 Playground 有独立页面，保留为候选，原赛按原网址复核
