@@ -1,6 +1,6 @@
 # AI × 游戏 · 在投赛事
 
-2026-11-26 · 17:53 北京时间 · 已核实 12 场可投稿
+2026-11-26 · 17:55 北京时间 · 已核实 12 场可投稿
 
 按投稿开始时间排序，未知开始时间排在末尾。带时分的时间已换算为北京时间，仅有日期的按官方日期展示。奖金沿用主办方币种和口径。
 
@@ -201,7 +201,7 @@
 - 最高单项奖金　50 美元现金（Xorin 附加奖第一名）
 - 主要赛道　主题 AI Game Jam / Xorin 附加奖（限使用 Xorin 的作品）
 - 奖项设置　主 Jam 参与者互评 / Xorin 选出三件作品，现金分别为 50、30、20 美元
-- 最近核实　2026-11-26 17:53 北京时间
+- 最近核实　2026-11-26 17:55 北京时间
 
 **官方依据**
 
@@ -225,7 +225,7 @@
 - 最高单项奖金　16,000 美元现金（第一名）
 - 主要赛道　通用游戏智能体综合榜
 - 奖项设置　第 1 至第 5 名分别获 16,000、12,000、9,000、7,000、6,000 美元现金
-- 最近核实　2026-11-26 17:53 北京时间
+- 最近核实　2026-11-26 17:55 北京时间
 
 **官方依据**
 
@@ -258,12 +258,12 @@
 
 ## 本次覆盖
 
-<details><summary>查看 78 项来源检查，0 项需要重试或复核</summary>
+<details><summary>查看 78 项来源检查，1 项需要重试或复核</summary>
 
-- 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「chess」检出 0 个待核验项目
-- 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「agents」检出 1 个待核验项目
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「平台精选」检出 5 个待核验项目
+- 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「chess」检出 0 个待核验项目
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「game」检出 11 个待核验项目
+- 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「agents」检出 1 个待核验项目
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　正文核验 6/6 个关键词候选，轮查 8/8 个其他项目
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions/generalist-gaming-agent>)　已复核 Generalist Gaming Agent（open）
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground>)　后续 Playground 有独立页面，保留为候选，原赛按原网址复核
@@ -312,7 +312,7 @@
 - 已检查 · [itch.io](<https://itch.io/jam/antsjam-40>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - 已检查 · [itch.io](<https://itch.io/jam/apex-horror-2026-game-jam>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - 已检查 · [itch.io](<https://itch.io/jam/aquesa-jam-1>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- 已检查 · [itch.io](<https://itch.io/jam/architect-8-an-iterative-development-framework>)　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- 待复核 · [itch.io](<https://itch.io/jam/architect-8-an-iterative-development-framework>)　赛事详情读取失败（HTTP 429）
 - 已检查 · [AIcrowd](<https://www.aicrowd.com/challenges>)　官方列表检出 9 个候选
 - 已检查 · [AIcrowd](<https://www.aicrowd.com/challenges>)　正文核验 2/2 个关键词候选，轮查 7/7 个其他项目
 - 已检查 · [AIcrowd](<https://www.aicrowd.com/challenges/global-chess-challenge-2025>)　候选缺少明确的投稿起始或截止日期
