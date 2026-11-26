@@ -1,10 +1,10 @@
-import {mkdir, readFile, rename, writeFile} from "node:fs/promises";
-import {dirname, resolve} from "node:path";
+import {readFile} from "node:fs/promises";
+import {resolve} from "node:path";
 import {fileURLToPath} from "node:url";
 import {findAnnouncements} from "../lib/announcements.mjs";
 import {classify, cleanRecord, mergeRecords, reportDay} from "../lib/catalog.mjs";
 import {discover} from "../lib/discovery.mjs";
-import {renderHtml, renderMarkdown} from "../lib/report.mjs";
+import {publishSnapshot} from "../lib/publication.mjs";
 import {verifyCurated} from "../lib/verification.mjs";
 
 const project = fileURLToPath(new URL("../", import.meta.url));
@@ -16,13 +16,6 @@ async function readJson(path, fallback) {
     if (error.code === "ENOENT" && fallback !== undefined) return fallback;
     throw error;
   }
-}
-
-async function replace(path, text) {
-  await mkdir(dirname(path), {recursive: true});
-  const draft = `${path}.${process.pid}.tmp`;
-  await writeFile(draft, text, "utf8");
-  await rename(draft, path);
 }
 
 export async function buildSnapshot({curated, state, now, discoverImpl = discover, announcementsImpl = findAnnouncements, fetchImpl = fetch}) {
@@ -47,6 +40,7 @@ export async function buildSnapshot({curated, state, now, discoverImpl = discove
     if (!checked || checked.reviewReason || reportDay(new Date(checked.lastVerified)) !== reportDay(now)) return record;
     return {
       ...record, organizer: checked.organizer || record.organizer, summary: checked.summary || record.summary,
+      submissionNote: checked.submissionNote || record.submissionNote,
       prizePool: checked.prizePool || record.prizePool, topPrize: checked.topPrize || record.topPrize,
       tracks: checked.tracks?.length ? checked.tracks : record.tracks,
       awards: checked.awards?.length ? checked.awards : record.awards
@@ -65,26 +59,17 @@ function canonical(url) {
   return page.hostname.replace(/^www\./, "") + page.pathname.replace(/^(\/events\/\d+)\/.*$/, "$1").replace(/\/$/, "");
 }
 
-async function run() {
-  const now = new Date();
+export async function runDaily({root = project, now = new Date(), discoverImpl, announcementsImpl, fetchImpl} = {}) {
   const [curated, state] = await Promise.all([
-    readJson(resolve(project, "data/curated.json")),
-    readJson(resolve(project, "data/state.json"), {version: 1, discovered: [], checks: {}})
+    readJson(resolve(root, "data/curated.json")),
+    readJson(resolve(root, "data/state.json"), {version: 1, discovered: [], checks: {}})
   ]);
-  const result = await buildSnapshot({curated, state, now});
-  const {snapshot} = result;
-  const markdown = renderMarkdown(snapshot);
-  const json = value => `${JSON.stringify(value, null, 2)}\n`;
-  await Promise.all([
-    replace(resolve(project, "reports", `${snapshot.date}.md`), markdown),
-    replace(resolve(project, "reports/latest.md"), markdown),
-    replace(resolve(project, "index.html"), renderHtml(snapshot)),
-    replace(resolve(project, "data/latest.json"), json(snapshot))
-  ]);
-  await replace(resolve(project, "data/state.json"), json(result.state));
-  console.log(`${snapshot.date} · 可投稿 ${snapshot.open.length} 场 · 待复核 ${snapshot.review.length} 场 · 来源检查 ${snapshot.sources.filter(item => item.ok).length}/${snapshot.sources.length}`);
+  const {snapshot, state: nextState} = await buildSnapshot({curated, state, now, discoverImpl, announcementsImpl, fetchImpl});
+  await publishSnapshot({root, snapshot, state: nextState});
+  return snapshot;
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  await run();
+  const snapshot = await runDaily();
+  console.log(`${snapshot.date} · 可投稿 ${snapshot.open.length} 场 · 待复核 ${snapshot.review.length} 场 · 来源检查 ${snapshot.sources.filter(item => item.ok).length}/${snapshot.sources.length}`);
 }

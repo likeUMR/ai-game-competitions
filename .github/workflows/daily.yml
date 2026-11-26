@@ -7,6 +7,7 @@ on:
     paths:
       - '.github/workflows/daily.yml'
       - 'data/curated.json'
+      - 'package.json'
       - 'lib/**'
       - 'scripts/**'
   workflow_dispatch:
@@ -33,11 +34,11 @@ jobs:
           node-version: '24'
       - name: 检验投稿时间、字段与采集逻辑
         run: npm test
-      - name: 核实官方页面并生成日报
+      - name: 核实官方页面并更新日报和周报
         run: npm run daily
-      - name: 保存本期
+      - name: 保存刊期、快照和归档入口
         run: |
-          git add -- reports data/latest.json data/state.json index.html
+          git add -- output reports display/archive.js data/snapshots data/latest.json data/state.json
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

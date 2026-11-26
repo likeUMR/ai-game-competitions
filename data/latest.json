@@ -7,7 +7,8 @@
       "title": "“松江创世纪”2026 首届 AI 游戏创作创业大赛",
       "url": "https://aiplaylab.cn/topics/songjiang-ai-genesis-2026",
       "organizer": "上海设稷沣收科技发展有限公司、上影昊浦智慧产业社区",
-      "summary": "创作者可用已有或新作参赛，通过爱玩 AI 提交可评审的 AI 游戏。可自由选题，也可用游戏表现松江文化。每队最多 5 人，每件作品择一赛道。",
+      "summary": "新作和已有的 AI 游戏都可通过爱玩 AI 提交评审。每队最多 5 人，每件作品只选一个赛道，可自由选题，也可用游戏表现松江文化。",
+      "submissionNote": "点赞数统计至 12 月 14 日。决赛入围者可继续完善作品，修改截至 2027 年 1 月 8 日。",
       "tracks": [
         "自由创作",
         "松江印象"
@@ -39,7 +40,8 @@
       "title": "The Pokémon Company · PTCG AI Battle Challenge Playground",
       "url": "https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground",
       "organizer": "The Pokémon Company（PTCGABC Team），Kaggle 承办",
-      "summary": "在宝可梦集换式卡牌游戏中让 AI 牌手对局，每队每天最多提交 5 个智能体。本期另设正式排名和前五名奖品。接受规则的截止日为 2027 年 1 月 1 日（UTC），1 月 8 日截止交智能体，1 月 22 日结束赛后评测。",
+      "summary": "编写能在宝可梦集换式卡牌游戏中对战的 AI 牌手。每队每天最多提交 5 个智能体，最终名次由锦标赛对局决定。",
+      "submissionNote": "本届 Playground 接受规则截至 2027 年 1 月 1 日 23:59:59，提交牌手程序截至 1 月 8 日 23:59:59（均为 UTC）。赛后评测持续至 1 月 22 日。",
       "tracks": [
         "宝可梦卡牌 AI 牌手模拟对战"
       ],
@@ -78,6 +80,7 @@
       "url": "https://chromaawards.com/prizes#game",
       "organizer": "ElevenLabs（The Chroma Awards）",
       "summary": "使用至少一种 AI 工具制作可在浏览器试玩的游戏，附游戏链接及玩法视频，在五类中择一投稿。实质使用 Meshy 的作品另有机会获年度游戏奖。",
+      "submissionNote": "游戏分部的五个类别共用交稿窗口，均于太平洋时间 2027 年 1 月 7 日 23:45 截稿。",
       "tracks": [
         "街机与派对",
         "实验与开放形式",
@@ -154,7 +157,8 @@
       "title": "魔搭 AI+∞ 开发者创作大赛第三期：AI 造游戏",
       "url": "https://mseo-ai-inf.ms.show/",
       "organizer": "魔搭社区（ModelScope）、Qoder，本期合作方含盛趣游戏",
-      "summary": "提交在魔搭创空间可试玩的原创 AI 游戏，或面向游戏开发、NPC 行为与自动试玩的 AI 工具，须附创作手记。12 月 1 日 12:00 截止报名，18:00 截止交作品。两项时刻均按中国站受众的北京时间处理，赛方日程未标时区。",
+      "summary": "提交可在魔搭创空间试玩的原创 AI 游戏，或面向游戏开发、NPC 行为与自动试玩的 AI 工具，并附作品链接和创作手记。",
+      "submissionNote": "12 月 1 日 12:00 截止报名，当天 18:00 截止交作品。官方未注明时区，因赛事面向魔搭中国站用户，两处时刻均按北京时间推定。",
       "tracks": [
         "AI 游戏作品",
         "AI 原生游戏工具／Agent"
@@ -195,7 +199,8 @@
       "title": "Playground Game Makers Challenge",
       "url": "https://www.gamesforchange.org/professional_service/playground-game-makers-challenge/",
       "organizer": "Games for Change，与 Google 合作",
-      "summary": "用 Google Playground 的提示词创作工具制作原创游戏，公开可玩并完成年龄分级，再交英文参赛表。面向年满 18 岁的创作者，美国以外用户可在 12 月 3 日前申请平台访问资格。",
+      "summary": "用提示词在 Google Playground 制作原创游戏，完成年龄分级并公开供人试玩，再填写英文作品表。参赛者须年满 18 岁。",
+      "submissionNote": "兴趣表于 12 月 3 日关闭，美国以外符合参赛资格的创作者可在此之前申请 Playground 访问权限。成品交稿截至太平洋时间 12 月 6 日 23:59（北京时间 12 月 7 日 15:59）。",
       "tracks": [
         "使用 Google Playground 制作原创游戏"
       ],
@@ -232,7 +237,7 @@
       "title": "AI Game jam 2026（LaptopperTheGOAT）",
       "url": "https://itch.io/jam/ai-game-jam-2026-yes-sir",
       "organizer": "LaptopperTheGOAT（itch.io 社群主办）",
-      "summary": "自选主题制作全新游戏，在代码、图形或模型中使用 AI，交付可执行游戏。赛事已有实际投稿。",
+      "summary": "自选主题制作一款新游戏，在代码、图形或模型中使用 AI，并提交可运行的 EXE 文件。",
       "tracks": [
         "自选主题 AI 游戏创作"
       ],
@@ -296,7 +301,8 @@
       "title": "OpenGame Game Jam #1 · 三项 AI 工具专项",
       "url": "https://opengame.io/jam",
       "organizer": "OpenGame（Vesper Tech, Inc.），专项由 ElevenLabs、fal、Meshy AI 提供",
-      "summary": "个人开发者提交可在浏览器运行的新游戏，并选择作品实际使用的 AI 工具专项。三个专项均按游戏对相应工具的使用评奖。",
+      "summary": "个人开发者提交能在浏览器运行的新游戏，选一个主要类型，再勾选符合条件的 AI 工具专项。各专项按相应工具在游戏中的实际用法评奖。",
+      "submissionNote": "三个 AI 工具专项与主赛共用上传窗口，均在太平洋时间 12 月 18 日 23:59 截止。",
       "tracks": [
         "ElevenLabs API 游戏应用",
         "fal 游戏应用",
@@ -330,7 +336,8 @@
       "title": "Jamference: AI Game Jam Hack 5",
       "url": "https://itch.io/jam/jamference-ai-game-jam-hack-5",
       "organizer": "Story Machine AI（itch.io 主持人 dg）",
-      "summary": "用 AI 制作可在桌面浏览器试玩的游戏，披露使用的工具，并按本届限制将作品投至一个 OpenGame 类别。主题供创作参考。实际交稿以 itch.io 为准，使用 Xorin 并在提交页说明的作品可另争现金奖。",
+      "summary": "用 AI 制作桌面浏览器游戏，主题仅供参考。选一个 OpenGame 类别投稿，在提交页列出所用工具。主赛由参赛者互评，使用 Xorin 的作品还可参评专项。",
+      "submissionNote": "itch.io 投稿页列 11 月 18 日 08:00 至 12 月 4 日 08:00，主办方宣传页列 11 月 27 日 07:00 至 12 月 4 日 07:00（均为 UTC）。按实际投稿页，北京时间 12 月 4 日 16:00 截止。",
       "tracks": [
         "主题 AI Game Jam",
         "Xorin 附加奖（限使用 Xorin 的作品）"
@@ -386,7 +393,8 @@
       "title": "Generalist Gaming Agent",
       "url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
       "organizer": "GARC（Generalist Agent Research Collective），Kaggle 承办",
-      "summary": "提交能实时理解画面并操作陌生电子游戏的通用智能体。按在 32 款游戏中的表现评分，接受规则的截止日为 2027 年 2 月 22 日（UTC）。",
+      "summary": "提交一个能根据画面实时操作陌生游戏的离线智能体。成绩取决于它在 10 类共 32 款浏览器游戏中的表现。",
+      "submissionNote": "2027 年 2 月 22 日是接受规则和组队的截止日，智能体可提交至 3 月 1 日 23:59（均为 UTC）。",
       "tracks": [
         "通用游戏智能体综合榜"
       ],
@@ -440,7 +448,8 @@
       "title": "CodeCup 2027 · Tumbleweed",
       "url": "https://www.codecup.nl/intro.php",
       "organizer": "CodeCup Team（荷兰信息学奥林匹克竞赛团队）",
-      "summary": "为六角棋盘上的双人领地游戏 Tumbleweed 编写能执红、执白的棋手程序。注册后即可交稿或替换版本，最后通过规则检查的程序参加正式赛。",
+      "summary": "编写能执红也能执白的棋手程序，在 Tumbleweed 的六角棋盘上争夺领地。正式赛采用最后一个通过规则检查的版本。",
+      "submissionNote": "注册后即可提交或更换程序。官网列出了阶段测试赛的日程，未公布首次开放提交的日期。",
       "tracks": [
         "Tumbleweed 棋手程序对抗"
       ],

@@ -1,12 +1,20 @@
 # AI × 游戏赛事
 
-[阅读今日在投赛事](reports/latest.md) · [查看往期](reports) · [下载结构化数据](data/latest.json)
+[阅读最新日报](reports/latest.md) · [阅读本周周报](reports/weekly/latest.md) · [浏览往期](output) · [下载结构化数据](data/latest.json)
 
 [查阅赛事核实笔记](data/source-notes.md) · [查看等待官方确认的线索](data/watchlist.json)
 
-每天汇总可以提交游戏智能体、策略程序、AI 游戏作品或参加游戏 AI 专项赛道的比赛，按**投稿起始时间**排列。每场列出主办方原页、投稿窗口、总奖金、最高单项奖金、赛道和奖项。点击「官方依据」可以核对规则和金额。
+每天汇总仍可提交游戏智能体、策略程序、AI 游戏作品或参加游戏 AI 专项赛道的比赛，按**投稿开始时间**排列。点击摘要或目录中的标题即可跳到正文。每场用一段简介说明比什么，然后依次列出三个重点。
 
-每日任务在北京时间 **08:17** 触发，完成后更新本页入口。GitHub 的任务队列可能影响实际发布时间。完整网页位于 `index.html`，可以直接下载并打开。
+1. 总奖金和最高单项奖金，注明原币种，保留现金、实物及服务额度的区别。
+2. 投稿开始和截止时间。另有报名截止或时区约定时，在同一段说明。
+3. 主办方公布的具体赛道。
+
+每场正文后附官方发布页，文末可展开各奖项明细及核实依据。HTML 以加粗、放大和蓝色突出数字，Markdown 版也加粗数字。
+
+每日任务在北京时间 **08:17** 触发。周报按北京时间的周一至周日归档，每天刷新为本周最近一期仍可投稿的名单，标题下标明实际核实时间。跨周后可以继续查阅上周最后一期。
+
+下载完整仓库后，双击 `index.html` 即可切换日报、周报与刊期。单期 HTML 自带排版，`output/日期/wechat.html` 与 `output/weekly/年-W周数/weekly.html` 均可单独保存或发送。
 
 ## 收录与复核
 
@@ -17,8 +25,10 @@
 
 ## 运行
 
-安装 Node.js 22 或以上版本，然后在此目录运行 `npm test` 和 `npm run daily`。程序使用公开赛事资料，无需模型密钥。每日任务配置在 `.github/workflows/daily.yml`，也可在 GitHub Actions 页面手动运行。
+安装 Node.js 22 或以上版本，在此目录运行 `npm test` 检查，再运行 `npm run daily` 核实来源并发布。程序使用公开赛事资料，无需模型密钥。每日任务配置在 `.github/workflows/daily.yml`，也可在 GitHub Actions 页面手动运行。
 
-人工核实的赛事保存在 `data/curated.json`。`verification.requiredText` 使用规则页上可复查的投稿条件或截止时间。发现适配器位于 `lib/discovery.mjs` 和 `lib/adapters/`。每次运行保存带日期的 Markdown 报告、最新网页与 JSON，来源全部访问失败时保留上一次发布。
+人工核实的赛事保存在 `data/curated.json`。`verification.requiredText` 使用规则页上可复查的投稿条件或截止时间。发现适配器位于 `lib/discovery.mjs` 和 `lib/adapters/`。`data/snapshots/` 保存每个刊期最后一次核实的记录，`npm run render` 可以从本地记录离线重排日报、周报和归档首页的刊期列表。所有来源访问失败时保留上一次发布。
+
+日报和周报使用同一份新闻版式 `lib/news-layout.json`，其中的栏目、正文标记与内联样式取自原新闻项目的日报和周报生成器。更新版式时，可在原新闻项目运行 `npm run build`，再在本项目运行 `node scripts/sync-news-layout.mjs ../ai-game-news-daily` 和 `npm run render`。日常发布只读取本仓库文件。
 
 本项目从 `likeUMR/ai-game-news-daily` 的 `efa6a3a` 分离，单独维护、单独发布。
