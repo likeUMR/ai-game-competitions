@@ -1,6 +1,6 @@
 {
   "date": "2026-11-26",
-  "asOf": "2026-11-26T12:59:59.039Z",
+  "asOf": "2026-11-26T12:50:16.515Z",
   "open": [
     {
       "id": "songjiang-ai-genesis-2026",
@@ -480,7 +480,7 @@
           "note": "赛事团队 FAQ 确认 32 款游戏、Kaggle 参赛入口、50,000 美元总奖和最终交稿日期。"
         }
       ],
-      "lastVerified": "2026-11-26T12:59:59.039Z",
+      "lastVerified": "2026-11-26T12:50:16.515Z",
       "status": "open",
       "reviewReason": null,
       "submissionNote": "2027 年 2 月 22 日是接受规则和组队的截止日，智能体可提交至 3 月 1 日 23:59（均为 UTC）。"
@@ -534,12 +534,6 @@
     {
       "source": "Kaggle",
       "ok": true,
-      "detail": "活动列表「game」检出 11 个待核验项目",
-      "url": "https://www.kaggle.com/competitions"
-    },
-    {
-      "source": "Kaggle",
-      "ok": true,
       "detail": "活动列表「agents」检出 1 个待核验项目",
       "url": "https://www.kaggle.com/competitions"
     },
@@ -547,6 +541,12 @@
       "source": "Kaggle",
       "ok": true,
       "detail": "活动列表「平台精选」检出 5 个待核验项目",
+      "url": "https://www.kaggle.com/competitions"
+    },
+    {
+      "source": "Kaggle",
+      "ok": true,
+      "detail": "活动列表「game」检出 11 个待核验项目",
       "url": "https://www.kaggle.com/competitions"
     },
     {
@@ -647,57 +647,213 @@
     },
     {
       "source": "itch.io",
-      "ok": false,
-      "detail": "官方列表读取失败（fetch failed）",
+      "ok": true,
+      "detail": "官方列表检出 388 个新候选，另复核已知赛事",
       "url": "https://itch.io/jams"
     },
     {
       "source": "itch.io",
-      "ok": false,
-      "detail": "赛事详情读取失败（fetch failed）",
+      "ok": true,
+      "detail": "正文核验 13/13 个关键词候选，轮查 12/375 个其他项目",
+      "url": "https://itch.io/jams"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "已复核 miwale Weekly AI Game Jam #3（upcoming）",
       "url": "https://itch.io/jam/miwale-weekly-ai-game-jam-3"
     },
     {
       "source": "itch.io",
-      "ok": false,
-      "detail": "赛事详情读取失败（fetch failed）",
+      "ok": true,
+      "detail": "已复核 Slapjam #3（upcoming）",
       "url": "https://itch.io/jam/slapjam-ai-3"
     },
     {
       "source": "itch.io",
-      "ok": false,
-      "detail": "赛事详情读取失败（fetch failed）",
+      "ok": true,
+      "detail": "已复核 Jamference: AI Game Jam Hack 5（open）",
       "url": "https://itch.io/jam/jamference-ai-game-jam-hack-5"
     },
     {
       "source": "itch.io",
-      "ok": false,
-      "detail": "赛事详情读取失败（fetch failed）",
+      "ok": true,
+      "detail": "已复核 Cozy AI 2D Sandbox ($0 Tools)（upcoming）",
       "url": "https://itch.io/jam/cozy-ai-2d-sandbox-0-tools"
     },
     {
       "source": "itch.io",
-      "ok": false,
-      "detail": "赛事详情读取失败（fetch failed）",
+      "ok": true,
+      "detail": "已复核 [Registration Closed]Solo AI Beginners Jam - Feedback & Learn（upcoming）",
       "url": "https://itch.io/jam/solo-ai-beginners-jam-feedback-learn"
     },
     {
       "source": "itch.io",
-      "ok": false,
-      "detail": "赛事详情读取失败（fetch failed）",
+      "ok": true,
+      "detail": "已复核 AI Browser Game Jam 6（upcoming）",
       "url": "https://itch.io/jam/ai-jam-6"
     },
     {
       "source": "itch.io",
-      "ok": false,
-      "detail": "赛事详情读取失败（fetch failed）",
+      "ok": true,
+      "detail": "已复核 Ultimate AI-Powered Game Jam #8（open）",
       "url": "https://itch.io/jam/ultimate-ai-powered-game-jam-8"
     },
     {
       "source": "itch.io",
-      "ok": false,
-      "detail": "赛事详情读取失败（fetch failed）",
+      "ok": true,
+      "detail": "已复核 Games for Change Student Challenge Game Jam 2026–2027（upcoming）",
       "url": "https://itch.io/jam/g4c-student-challenge-game-jam-2026-2027"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/gta-6-jam"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/transmedia-jam-1"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/all-tools-allowed-4"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/honest-ai-jam"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/gpr340-26"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/gamejamcrisis-2026"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/howljam"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/the-travelling-agent-2"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/usecases-on-artificial-intelligence"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/twists-and-revelations"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/the-travelling-agent-3"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/the-travelling-agent-4"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/the-travelling-agent-5"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/accountability-jam-november-2026"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/acm-winter-game-jam-2026"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/action-adventure-game-jam"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/alchemy-jam-11"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/amare-games-festival-2027"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/amiga-tools-jam-2026"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/anime-game-dev-jam-3-"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/antagonist-jam-1"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/antsjam-40"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/apex-horror-2026-game-jam"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/aquesa-jam-1"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/architect-8-an-iterative-development-framework"
     },
     {
       "source": "AIcrowd",
@@ -774,8 +930,8 @@
     {
       "source": "Jamference: AI Game Jam Hack 5",
       "url": "https://itch.io/jam/jamference-ai-game-jam-hack-5",
-      "ok": false,
-      "detail": "暂时无法访问，保留上次核实日期（fetch failed）"
+      "ok": true,
+      "detail": "已核对官方条款"
     },
     {
       "source": "Playground Game Makers Challenge",
@@ -834,14 +990,14 @@
     {
       "source": "AI Game jam 2026（LaptopperTheGOAT）",
       "url": "https://itch.io/jam/ai-game-jam-2026-yes-sir",
-      "ok": false,
-      "detail": "暂时无法访问，保留上次核实日期（fetch failed）"
+      "ok": true,
+      "detail": "已核对官方条款"
     },
     {
       "source": "Ultimate AI-Powered Game Jam #8",
       "url": "https://itch.io/jam/ultimate-ai-powered-game-jam-8",
-      "ok": false,
-      "detail": "暂时无法访问，保留上次核实日期（fetch failed）"
+      "ok": true,
+      "detail": "已核对官方条款"
     },
     {
       "source": "魔搭社区活动目录",
@@ -852,8 +1008,8 @@
     {
       "source": "Games for Change 主办项目",
       "url": "https://www.gamesforchange.org/",
-      "ok": false,
-      "detail": "The operation was aborted due to timeout"
+      "ok": true,
+      "detail": "发现 1 条相关公告"
     }
   ]
 }
