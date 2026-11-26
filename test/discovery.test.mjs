@@ -109,6 +109,19 @@ test("dedicated tracks qualify a game jam while disjoint tracks and mere AI reso
   assert.ok(relevance(["Submit a playable game.", "You must use generative AI. Entries made without AI are not eligible."]));
 });
 
+test("an automatically discovered introduction describes the task without repeating the edition heading", async () => {
+  const title = "AI Game Jam #8";
+  const entry = slot(123, "ai-game-jam-8", title);
+  const requirement = "You must use generative AI for at least one major game component.";
+  const {fetchImpl} = mock(url => {
+    if (url.endsWith("/jams")) return calendar([entry]);
+    if (url.endsWith(entry.url)) return itchPage({id: entry.id, slug: "ai-game-jam-8", title,
+      body: `<p># 🤖 ${title}</p><p>${requirement}</p>`});
+  });
+  const {records} = await discover({now, fetchImpl});
+  assert.equal(records[0].summary, requirement);
+});
+
 test("Kaggle follows page tokens, reads published host pages and prefers the labeled final cutoff to evaluation, registration or an API end date", async () => {
   const slug = "dynamic-new-game";
   const row = {id: 222, competitionName: slug, title: "Game Agent Challenge", briefDescription: agentGoal};

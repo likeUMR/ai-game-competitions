@@ -259,5 +259,24 @@
     "lastVerified": "2026-11-26",
     "status": "open",
     "verification": {"url": "https://itch.io/jam/ai-game-jam-2026-yes-sir", "requiredText": ["Must use any amount of AI", "Submissions open from 2026-11-15 18:43:16 to 2026-12-31 18:43:39", "Submissions due in"]}
+  },
+  {
+    "id": "itch:422670",
+    "title": "Ultimate AI-Powered Game Jam #8",
+    "url": "https://itch.io/jam/ultimate-ai-powered-game-jam-8",
+    "organizer": "michyo（itch.io 社群主办）",
+    "summary": "用生成式 AI 完成游戏或互动作品的至少一个主要部分，提交可玩或可用的版本。参赛者从体验、AI 运用、制作效率与创新四方面互评。",
+    "tracks": ["统一排名，接受游戏实验原型、未曾投过其他 Jam 的旧作、工具或互动体验，以及完善中的冲刺项目。BLAZE 和 FREEZE 是可选主题，也可自由选题"],
+    "awards": ["参赛者互评排名，主办方明确无现金或实物奖品"],
+    "submissionStart": "2026-11-19T12:00:00Z",
+    "submissionEnd": "2026-11-30T12:01:00Z",
+    "prizePool": "0（无现金或实物奖品）",
+    "topPrize": "0（名次仅代表互评结果）",
+    "evidence": [
+      {"url": "https://itch.io/jam/ultimate-ai-powered-game-jam-8", "note": "主办方在投稿组件列明本届窗口。规则列出四种可交作品、两个可选主题与四项互评标准，奖项栏明确没有现金或实物奖品。"}
+    ],
+    "lastVerified": "2026-11-26",
+    "status": "open",
+    "verification": {"url": "https://itch.io/jam/ultimate-ai-powered-game-jam-8", "requiredText": ["Submissions open from 2026-11-19 12:00:00 to 2026-11-30 12:01:00", "You MUST use Generative AI tools", "Cash / Physical Prizes: **NONE.**"]}
   }
 ]

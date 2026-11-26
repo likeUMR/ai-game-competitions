@@ -1,6 +1,6 @@
 # 2026 年 11 月 26 日全球 AI 与游戏赛事核验记录
 
-按上海当地日期，主表确认 **12 场仍接受作品或参赛程序**。其中 4 场收竞技智能体或棋手程序，8 场收 AI 游戏、游戏开发工具或指定 AI 创作专项。每项赛事按一个征集窗口计数。复核依据为主办方、指定投稿平台和其公开规则。
+截至北京时间 **2026 年 11 月 26 日 20:46**，主表确认 **13 场仍接受作品或参赛程序**。其中 4 场收竞技智能体或棋手程序，9 场收 AI 游戏、游戏开发工具或指定 AI 创作专项。每项赛事按一个征集窗口计数。复核依据为主办方、指定投稿平台和其公开规则。
 
 ## 对投稿决定有影响的差异
 
@@ -13,6 +13,7 @@
 | 宝可梦卡牌 AI Battle Playground | 续赛有独立编号 168019、作品提交、决赛排名及前五名周边。接受规则截至 1 月 1 日，交牌手程序截至 1 月 8 日 23:59:59 UTC，赛后评测截至 1 月 22 日。 | [本届赛程](https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground/overview/timeline) · [本届官方数据](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=the-pokemon-company-ptcg-ai-battle-challenge-playground) · [本届奖项](https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground/overview/prizes) |
 | OpenGame Game Jam #1 | 三个 AI 工具专项合并为一条。ElevenLabs、fal、Meshy 分别公开服务和积分奖励，总值合计 9,888 美元。主赛 10 万美元通用现金与各赞助商提供给所有参赛者的体验额度另有归属。 | [分项奖](https://opengame.io/jam) · [规则第 5、10 节](https://opengame.io/rules) |
 | Chroma Awards 第二季 | 仅计 Game Division。五个类别各列 3,500 美元现金，另有年度游戏奖。分部列示奖品总值 20,500 美元。太平洋时间 2027 年 1 月 7 日 23:45 为规则列明的交稿截止。 | [正式规则](https://chromaawards.com/terms) · [游戏分部奖表](https://chromaawards.com/prizes#game) |
+| Ultimate AI-Powered Game Jam #8 | 北京时间 11 月 30 日 20:01 截稿。接受可玩或可用的作品，BLAZE 和 FREEZE 是可选主题。主办方明确仅设互评排名，无现金或实物奖品。 | [主办方规则、评审及奖项](https://itch.io/jam/ultimate-ai-powered-game-jam-8) |
 
 ## 竞技程序与地域限制
 
@@ -31,4 +32,4 @@
 | 宝可梦卡牌 AI 原 Featured 赛 | 原赛事编号 116727，最终提交为 2026 年 8 月 31 日。主表另有编号 168019 的正式续赛。 | [原赛事](https://www.kaggle.com/competitions/pokemon-tcg-ai-battle) · [原赛事平台数据](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=pokemon-tcg-ai-battle) |
 | EvoMeme Xmas Game Jam 2026 | 实际开交时刻为 11 月 26 日 16:00 UTC，换算上海日期已经是 11 月 27 日。 | [投稿组件](https://itch.io/jam/evomeme-xmas-game-jam-2026) |
 
-本次名单覆盖按公开材料核实的 12 场。登录后可见的活动和仅在社群内发布的征集，覆盖有限。主表每条记录均附可重新抓取的官方原文短句。Kaggle 的部分赛程页依赖脚本渲染，牌手续赛通过同一平台公开的正文数据复核，人工仍可通过常规赛页查阅赛程与奖项。
+本次名单覆盖按公开材料核实的 13 场。登录后可见的活动和仅在社群内发布的征集，覆盖有限。主表每条记录均附可重新抓取的官方原文短句。Kaggle 的部分赛程页依赖脚本渲染，牌手续赛通过同一平台公开的正文数据复核，人工仍可通过常规赛页查阅赛程与奖项。
