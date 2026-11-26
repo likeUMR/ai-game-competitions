@@ -1,0 +1,34 @@
+# 2026 年 11 月 26 日全球 AI 与游戏赛事核验记录
+
+按上海当地日期，主表确认 **12 场仍接受作品或参赛程序**。其中 4 场收竞技智能体或棋手程序，8 场收 AI 游戏、游戏开发工具或指定 AI 创作专项。每项赛事按一个征集窗口计数。复核依据为主办方、指定投稿平台和其公开规则。
+
+## 对投稿决定有影响的差异
+
+| 赛事 | 投稿窗口与奖金口径 | 官方依据 |
+| --- | --- | --- |
+| 魔搭第三期「AI 造游戏」 | 12 月 1 日 12:00 截止报名，18:00 截止交作品。投稿表的公开接口同时给出两扇窗口，11 月 26 日收件开关为真。两项时间均无偏移量，主表依据中国站受众采用北京时间。17:59:59 仍可投，18:00 起截止。七项现金合计人民币 4 万元，金奖 1.5 万元，另有硬件和积分。 | [赛程与奖项](https://mseo-ai-inf.ms.show/) · [投稿表状态](https://mseo-ai-inf.ms.show/api/competition/status) · [魔搭活动 394](https://www.modelscope.cn/events/394/比赛介绍) |
+| Jamference #5 | itch.io 投稿从 11 月 18 日 08:00 UTC 到 12 月 4 日 08:00 UTC，北京时间 12 月 4 日 16:00 截止。主办宣传站列 11 月 27 日 07:00 至 12 月 4 日 07:00 UTC。主表采用已开始倒计时的投稿组件。Xorin 加奖为 50、30、20 美元现金，40 美元工具额度是参赛者福利。 | [实际投稿](https://itch.io/jam/jamference-ai-game-jam-hack-5) · [主办宣传与规则](https://jamference.com/) |
+| Playground Game Makers Challenge | 报名兴趣表关表日为 12 月 3 日，成品为 12 月 6 日 23:59 太平洋时间截止，即北京时间 12 月 7 日 15:59。官网宣传总奖品价值超过 10 万美元。正式规则至多发 3 个大奖、6 个亚军和 9 个评委奖，现金上限为 93,000 美元，宣传页列 8 个评委奖和入围礼品卡。 | [主办方](https://www.gamesforchange.org/professional_service/playground-game-makers-challenge/) · [规则 PDF](https://www.gamesforchange.org/wp-content/uploads/2026/11/PlaygroundGameMakersChallenge_OfficialRules.pdf) · [作品表](https://form.jotform.com/263127566368668) |
+| 松江创世纪 | 12 月 6 日 23:59 北京时间截稿。12 月 14 日为点赞统计截止，1 月 8 日仅面向决赛入围者完善作品。两条赛道合计人民币 3 万元税前现金。 | [赛事入口](https://aiplaylab.cn/topics/songjiang-ai-genesis-2026) · [规则第二、十、十二节](https://aiplaylab.cn/topics/songjiang-ai-genesis-2026/rules) |
+| 宝可梦卡牌 AI Battle Playground | 续赛有独立编号 168019、作品提交、决赛排名及前五名周边。接受规则截至 1 月 1 日，交牌手程序截至 1 月 8 日 23:59:59 UTC，赛后评测截至 1 月 22 日。 | [本届赛程](https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground/overview/timeline) · [本届官方数据](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=the-pokemon-company-ptcg-ai-battle-challenge-playground) · [本届奖项](https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground/overview/prizes) |
+| OpenGame Game Jam #1 | 三个 AI 工具专项合并为一条。ElevenLabs、fal、Meshy 分别公开服务和积分奖励，总值合计 9,888 美元。主赛 10 万美元通用现金与各赞助商提供给所有参赛者的体验额度另有归属。 | [分项奖](https://opengame.io/jam) · [规则第 5、10 节](https://opengame.io/rules) |
+| Chroma Awards 第二季 | 仅计 Game Division。五个类别各列 3,500 美元现金，另有年度游戏奖。分部列示奖品总值 20,500 美元。太平洋时间 2027 年 1 月 7 日 23:45 为规则列明的交稿截止。 | [正式规则](https://chromaawards.com/terms) · [游戏分部奖表](https://chromaawards.com/prizes#game) |
+
+## 竞技程序与地域限制
+
+- **CodeCup 2027** 目前可交或更换 Tumbleweed 棋手程序，正式截止为 2027 年 1 月 23 日 06:00 UTC。主办方确认决赛冠军有奖，金额和首次开放提交的日期留空。[程序收件规则](https://www.codecup.nl/rules_competition.php) · [本届棋种与试赛](https://www.codecup.nl/intro.php)
+- **Generalist Gaming Agent** 分别核对了 32 款游戏的任务、实交截止和五档奖金。50,000 美元现金总额中，第一名为 16,000 美元。[主办方 FAQ](https://generalistgaming.org/faq/) · [正式奖表](https://www.kaggle.com/competitions/generalist-gaming-agent/overview/prizes)
+- **battle.training 11 月杯** 有独立报名和积分榜，允许关赛前交机器人及更新版本。250 USDC 通过 Base 网络发放，争奖需至少 100 组计分对局。[杯赛规则](https://battle.training/cup) · [本届固定记录](https://api.battle.training/api/ladders/promotedby-cup-nov-2026)
+- **PWR 第一季** 逐项列出有参赛资格的国家和地区，中国大陆在排除地区清单内。**Games for Change** 对美国以外有资格参加的创作者另设 Playground 访问申请。[PWR 正式规则第 5 节](https://pwr.build/challenge/rules) · [Playground 访问申请说明](https://www.gamesforchange.org/professional_service/playground-game-makers-challenge/)
+
+## 候选与排除记录
+
+`watchlist.json` 收录 3 个中文线索。腾讯游点灵待取得本届主办方收件说明，网易星匣待取得松江规则所指独立赛事的原始规则，爱奇艺游戏类待核对可复现的本期规则及作品窗口。[腾讯游点灵](https://craft.qq.com/chat) · [松江合作规则](https://aiplaylab.cn/topics/songjiang-ai-genesis-2026/rules) · [爱奇艺活动地址](https://aic.iqiyi.com/activity/ai-contest-2026)
+
+| 排除项目 | 核验结果 | 官方依据 |
+| --- | --- | --- |
+| 第六届国际麻将人工智能比赛 | 算法赛道 6 月结束注册，两个赛道的决赛分别在 7 月 7 日、7 月 12 日。北大 Botzone 仍提供日常对局。 | [本届中文竞赛规则](https://botzone.org.cn/static/gamecontest2026a_cn.html) · [平台实时对局](https://botzone.org.cn/globalmatchlist) |
+| 宝可梦卡牌 AI 原 Featured 赛 | 原赛事编号 116727，最终提交为 2026 年 8 月 31 日。主表另有编号 168019 的正式续赛。 | [原赛事](https://www.kaggle.com/competitions/pokemon-tcg-ai-battle) · [原赛事平台数据](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=pokemon-tcg-ai-battle) |
+| EvoMeme Xmas Game Jam 2026 | 实际开交时刻为 11 月 26 日 16:00 UTC，换算上海日期已经是 11 月 27 日。 | [投稿组件](https://itch.io/jam/evomeme-xmas-game-jam-2026) |
+
+本次名单覆盖按公开材料核实的 12 场。登录后可见的活动和仅在社群内发布的征集，覆盖有限。主表每条记录均附可重新抓取的官方原文短句。Kaggle 的部分赛程页依赖脚本渲染，牌手续赛通过同一平台公开的正文数据复核，人工仍可通过常规赛页查阅赛程与奖项。

@@ -2,13 +2,13 @@
   "version": 1,
   "checks": {
     "modelscope-ai-infinity-game-creation-2026": {
-      "signature": "04e0fa2e207c9ae5bb361f4e36ebb69f843d011228706ed35127111244febc03",
+      "signature": "84a4598696242dde8fad8def9e1dee8064efc1814db6bf0dfc5a5c1806d41c49",
       "date": "2026-11-26",
       "status": "open",
       "reason": null
     },
     "jamference-ai-game-jam-hack-5": {
-      "signature": "75f8ad3dcd7da3e3ebabaad7d53fd92541359123910a8c7b28aa902fb57a3f60",
+      "signature": "7a1593f47f49eaae74f0a05bdf348167e5ab8cacd7e6f21b2e257ee1241769b7",
       "date": "2026-11-26",
       "status": "open",
       "reason": null
@@ -26,19 +26,19 @@
       "reason": null
     },
     "codecup-tumbleweed-2027": {
-      "signature": "bb1e08702f4271045a7f41f65ae1a78af9e271d3231b17d715e353818b58354f",
+      "signature": "58b2ada8b6a991bd23ad0f96cfa5fd9dcf42e8db0acca3c4769ed2314640dee1",
       "date": "2026-11-26",
       "status": "open",
       "reason": null
     },
     "garc-generalist-gaming-agent-2026": {
-      "signature": "f7eff4efa5346ffec3693e69a7e1a419b95018916b1e3b1589b3eb2da3c2c285",
+      "signature": "14d4a1c543d329ecc730bd6b3225b18b1461dceca436e91e780847654fcdb75b",
       "date": "2026-11-26",
       "status": "open",
       "reason": null
     },
     "pokemon-tcg-ai-battle-playground-2026": {
-      "signature": "48c658351b95c67fc63c8711661a6572543f5e983187d29082e555d1ba48abe6",
+      "signature": "af0368ad1ea25fe2eb45c17e73b5fab0ae1bff80e6769162c8992f7f5ac2c320",
       "date": "2026-11-26",
       "status": "open",
       "reason": null
@@ -56,7 +56,7 @@
       "reason": null
     },
     "chroma-awards-season-2-game-division": {
-      "signature": "d03a1658618e0de07e8ff8ecf24cb9a3351c2e1013a5abb9a3eb40b75a53db31",
+      "signature": "672641a795cc329b733c622d0cd840c1d3d83123b7e48a03001416ad7631d2b0",
       "date": "2026-11-26",
       "status": "open",
       "reason": null
@@ -115,7 +115,7 @@
           "note": "官方奖项：USD 50,000 / 1st Place - $16,000 / 1st Place - $16,000"
         }
       ],
-      "lastVerified": "2026-11-26T09:59:03.692Z",
+      "lastVerified": "2026-11-26T10:00:22.393Z",
       "status": "open",
       "reviewReason": null
     },
@@ -149,7 +149,7 @@
           "note": "投稿截止 2026-11-29T17:00:00Z；itch.io 投稿窗口终点 2026-11-29T17:00:00Z"
         }
       ],
-      "lastVerified": "2026-11-26T09:59:03.692Z",
+      "lastVerified": "2026-11-26T10:00:22.393Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -193,7 +193,7 @@
           "note": "官方奖项：$500 USD cash prize pool / 1st place: $150 / 1st place: $150"
         }
       ],
-      "lastVerified": "2026-11-26T09:59:03.692Z",
+      "lastVerified": "2026-11-26T10:00:22.393Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -233,7 +233,7 @@
           "note": "官方奖项：Bonus prizes: $100 from Xorin"
         }
       ],
-      "lastVerified": "2026-11-26T09:59:03.692Z",
+      "lastVerified": "2026-11-26T10:00:22.393Z",
       "status": "open",
       "reviewReason": null
     },
@@ -267,7 +267,7 @@
           "note": "投稿截止 2026-12-07T19:59:00Z；itch.io 投稿窗口终点 2026-12-07T19:59:00Z"
         }
       ],
-      "lastVerified": "2026-11-26T09:59:03.692Z",
+      "lastVerified": "2026-11-26T10:00:22.393Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -305,7 +305,7 @@
           "note": "主办方在标题中标明报名已关闭，投稿窗口按官方投稿日期显示"
         }
       ],
-      "lastVerified": "2026-11-26T09:59:03.692Z",
+      "lastVerified": "2026-11-26T10:00:22.393Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -339,7 +339,7 @@
           "note": "投稿截止 2027-01-04T04:00:00Z；itch.io 投稿窗口终点 2027-01-04T04:00:00Z"
         }
       ],
-      "lastVerified": "2026-11-26T09:59:03.692Z",
+      "lastVerified": "2026-11-26T10:00:22.393Z",
       "status": "upcoming",
       "reviewReason": null
     }

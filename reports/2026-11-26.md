@@ -1,6 +1,6 @@
 # AI × 游戏 · 在投赛事
 
-2026-11-26 · 17:59 北京时间 · 已核实 12 场可投稿
+2026-11-26 · 18:00 北京时间 · 已核实 12 场可投稿
 
 按投稿开始时间排序，未知开始时间排在末尾。带时分的时间已换算为北京时间，仅有日期的按官方日期展示。奖金沿用主办方币种和口径。
 
@@ -8,7 +8,7 @@
 | --- | --- | --- | --- |
 | [“松江创世纪”2026 首届 AI 游戏创作创业大赛](<https://aiplaylab.cn/topics/songjiang-ai-genesis-2026>) | 2026-09-14 | 2026-12-06 23:59 北京时间 | 每名人民币 6,000 元税前现金（每个赛道一等奖） |
 | [The Pokémon Company · PTCG AI Battle Challenge Playground](<https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground>) | 2026-09-29 | 2027-01-09 07:59 北京时间 | 未公布 |
-| [The Chroma Awards Season 2 · 游戏分部](<https://chromaawards.com/prizes#game>) | 2026-10-20 03:00 北京时间 | 2027-01-08 15:45 北京时间 | 每类第一名 2,000 美元现金，部分奖项另附未单独标价的奖品 |
+| [The Chroma Awards Season 2 · 游戏分部](<https://chromaawards.com/prizes#game>) | 2026-10-20 03:00 北京时间 | 2027-01-08 15:45 北京时间 | 最高单项现金为 2,000 美元，另设 Meshy 年度游戏奖，含最高价值 3,000 美元的不可折现旅行礼包及一年 Meshy 服务 |
 | [battle.training · promotedby.ai November Cup](<https://battle.training/cup>) | 2026-11-01 08:00 北京时间 | 2026-12-01 07:59 北京时间 | 150 USDC 稳定币（第一名） |
 | [魔搭 AI+∞ 开发者创作大赛第三期：AI 造游戏](<https://mseo-ai-inf.ms.show/>) | 2026-11-02 | 2026-12-01 18:00 北京时间 | 人民币 15,000 元现金（综合金奖），另有硬件及积分 |
 | [Playground Game Makers Challenge](<https://www.gamesforchange.org/professional_service/playground-game-makers-challenge/>) | 2026-11-16 | 2026-12-07 15:59 北京时间 | 每名 15,000 美元现金（大奖） |
@@ -39,7 +39,7 @@
 
 ## [The Pokémon Company · PTCG AI Battle Challenge Playground](<https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground>)
 
-在宝可梦集换式卡牌游戏中让 AI 牌手对局，每队每天最多提交 5 个智能体。本期另设正式排名和前五名奖品。新队须在 2027 年 1 月 1 日前接受规则，1 月 8 日截止交智能体，1 月 22 日结束赛后评测。
+在宝可梦集换式卡牌游戏中让 AI 牌手对局，每队每天最多提交 5 个智能体。本期另设正式排名和前五名奖品。接受规则的截止日为 2027 年 1 月 1 日（UTC），1 月 8 日截止交智能体，1 月 22 日结束赛后评测。
 
 - 主办方　The Pokémon Company（PTCGABC Team），Kaggle 承办
 - 投稿开始　2026-09-29
@@ -65,14 +65,14 @@
 - 投稿开始　2026-10-20 03:00 北京时间
 - 投稿截止　2027-01-08 15:45 北京时间
 - 总奖金　游戏分部官方列出奖品总值 20,500 美元，五类逐项列明的现金合计 17,500 美元，另有服务及旅行奖
-- 最高单项奖金　每类第一名 2,000 美元现金，部分奖项另附未单独标价的奖品
+- 最高单项奖金　最高单项现金为 2,000 美元，另设 Meshy 年度游戏奖，含最高价值 3,000 美元的不可折现旅行礼包及一年 Meshy 服务
 - 主要赛道　街机与派对 / 实验与开放形式 / 互动叙事 / 音乐与节奏 / 益智与策略
 - 奖项设置　五类均设 2,000、1,000、500 美元名次奖，互动叙事第一名另有 Pickford 奖励 / Meshy 年度游戏奖含颁奖礼邀请、机票、住宿及一年 Meshy 服务
 - 最近核实　2026-11-26
 
 **官方依据**
 
-- [正式规则第 2 节明确交稿窗口为 10 月 19 日中午 12:00 至 1 月 7 日 23:45 太平洋时间。第 3 节要求作品至少使用一种 AI 工具，并列出游戏分部五类与 Meshy 年度游戏奖。](<https://chromaawards.com/terms>)
+- [正式规则第 2 节明确交稿窗口为 10 月 19 日中午 12:00 至 1 月 7 日 23:45 太平洋时间。第 3 节要求作品至少使用一种 AI 工具，并列出游戏分部五类与 Meshy 年度游戏奖。颁奖礼旅行礼包的成本上限为 3,000 美元。](<https://chromaawards.com/terms>)
 - [主办方第二季交稿平台有 Submit 入口并显示距截止倒计时。](<https://submit.chromaawards.com/>)
 - [游戏分部单列 20,500 美元。五个类别的奖项页各列 3,500 美元现金。仅统计游戏分部。](<https://chromaawards.com/prizes#game>)
 - [互动叙事分类列出公开可玩、英语或英文字幕及玩法视频要求，第一名另获 Pickford 奖。](<https://chromaawards.com/prizes/game-interactive-narrative-presented-by-pickford>)
@@ -192,7 +192,7 @@
 
 ## [Jamference: AI Game Jam Hack 5](<https://itch.io/jam/jamference-ai-game-jam-hack-5>)
 
-围绕指定主题用 AI 制作可玩的游戏，遵守 Open Game Rules 并披露 AI 的使用。实际交稿以 itch.io 为准。使用 Xorin 并在提交页说明的作品可另争现金奖。
+用 AI 制作可在桌面浏览器试玩的游戏，披露使用的工具，并按本届限制将作品投至一个 OpenGame 类别。主题供创作参考。实际交稿以 itch.io 为准，使用 Xorin 并在提交页说明的作品可另争现金奖。
 
 - 主办方　Story Machine AI（itch.io 主持人 dg）
 - 投稿开始　2026-11-18 16:00 北京时间
@@ -201,7 +201,7 @@
 - 最高单项奖金　50 美元现金（Xorin 附加奖第一名）
 - 主要赛道　主题 AI Game Jam / Xorin 附加奖（限使用 Xorin 的作品）
 - 奖项设置　主 Jam 参与者互评 / Xorin 选出三件作品，现金分别为 50、30、20 美元
-- 最近核实　2026-11-26 17:59 北京时间
+- 最近核实　2026-11-26 18:00 北京时间
 
 **官方依据**
 
@@ -216,7 +216,7 @@
 
 ## [Generalist Gaming Agent](<https://www.kaggle.com/competitions/generalist-gaming-agent>)
 
-提交能实时理解画面并操作陌生电子游戏的通用智能体。按在 32 款游戏中的表现评分，参赛者须在 2027 年 2 月 22 日前接受规则。
+提交能实时理解画面并操作陌生电子游戏的通用智能体。按在 32 款游戏中的表现评分，接受规则的截止日为 2027 年 2 月 22 日（UTC）。
 
 - 主办方　GARC（Generalist Agent Research Collective），Kaggle 承办
 - 投稿开始　2026-11-23
@@ -225,7 +225,7 @@
 - 最高单项奖金　16,000 美元现金（第一名）
 - 主要赛道　通用游戏智能体综合榜
 - 奖项设置　第 1 至第 5 名分别获 16,000、12,000、9,000、7,000、6,000 美元现金
-- 最近核实　2026-11-26 17:59 北京时间
+- 最近核实　2026-11-26 18:00 北京时间
 
 **官方依据**
 
@@ -255,15 +255,16 @@
 
 - [本届介绍给出已可使用的 My submissions 入口。官网列出阶段测试赛，未给出首次开放提交的确切日期。](<https://www.codecup.nl/intro.php>)
 - [注册与提交条款明确棋手程序截止时间为 2027 年 1 月 23 日 06:00 UTC。规则区分正式赛与阶段测试赛，并明确决赛冠军获奖。](<https://www.codecup.nl/rules_competition.php>)
+- [组织方自述为荷兰国家信息学奥林匹克竞赛。](<https://www.codecup.nl/contact.php>)
 
 ## 本次覆盖
 
 <details><summary>查看 78 项来源检查，0 项需要重试或复核</summary>
 
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「agents」检出 1 个待核验项目
-- 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「平台精选」检出 5 个待核验项目
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「chess」检出 0 个待核验项目
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「game」检出 11 个待核验项目
+- 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　活动列表「平台精选」检出 5 个待核验项目
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions>)　正文核验 6/6 个关键词候选，轮查 8/8 个其他项目
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions/generalist-gaming-agent>)　已复核 Generalist Gaming Agent（open）
 - 已检查 · [Kaggle](<https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground>)　后续 Playground 有独立页面，保留为候选，原赛按原网址复核
