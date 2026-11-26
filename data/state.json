@@ -72,6 +72,12 @@
       "date": "2026-11-26",
       "status": "open",
       "reason": null
+    },
+    "itch:422670": {
+      "signature": "fcb1620f4a0a7a46137e4975118b795b11dec5037348a037c16924e8420f26b3",
+      "date": "2026-11-26",
+      "status": "open",
+      "reason": null
     }
   },
   "discovered": [
@@ -115,7 +121,7 @@
           "note": "官方奖项：USD 50,000 / 1st Place - $16,000 / 1st Place - $16,000"
         }
       ],
-      "lastVerified": "2026-11-26T12:46:13.984Z",
+      "lastVerified": "2026-11-26T12:50:16.515Z",
       "status": "open",
       "reviewReason": null
     },
@@ -149,7 +155,7 @@
           "note": "投稿截止 2026-11-29T17:00:00Z；itch.io 投稿窗口终点 2026-11-29T17:00:00Z"
         }
       ],
-      "lastVerified": "2026-11-26T12:46:13.984Z",
+      "lastVerified": "2026-11-26T12:50:16.515Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -193,7 +199,7 @@
           "note": "官方奖项：$500 USD cash prize pool / 1st place: $150 / 1st place: $150"
         }
       ],
-      "lastVerified": "2026-11-26T12:46:13.984Z",
+      "lastVerified": "2026-11-26T12:50:16.515Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -233,7 +239,7 @@
           "note": "官方奖项：Bonus prizes: $100 from Xorin"
         }
       ],
-      "lastVerified": "2026-11-26T12:46:13.984Z",
+      "lastVerified": "2026-11-26T12:50:16.515Z",
       "status": "open",
       "reviewReason": null
     },
@@ -267,7 +273,7 @@
           "note": "投稿截止 2026-12-07T19:59:00Z；itch.io 投稿窗口终点 2026-12-07T19:59:00Z"
         }
       ],
-      "lastVerified": "2026-11-26T12:46:13.984Z",
+      "lastVerified": "2026-11-26T12:50:16.515Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -305,7 +311,7 @@
           "note": "主办方在标题中标明报名已关闭，投稿窗口按官方投稿日期显示"
         }
       ],
-      "lastVerified": "2026-11-26T12:46:13.984Z",
+      "lastVerified": "2026-11-26T12:50:16.515Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -314,7 +320,7 @@
       "title": "AI Browser Game Jam 6",
       "url": "https://itch.io/jam/ai-jam-6",
       "organizer": "Focaccai",
-      "summary": "AI Browser Game Jam 6 Development must be heavily AI-assisted, majority of the game was AI generated.",
+      "summary": "Development must be heavily AI-assisted, majority of the game was AI generated.",
       "tracks": [],
       "awards": [],
       "submissionStart": "2026-12-19T04:00:00Z",
@@ -339,7 +345,7 @@
           "note": "投稿截止 2027-01-04T04:00:00Z；itch.io 投稿窗口终点 2027-01-04T04:00:00Z"
         }
       ],
-      "lastVerified": "2026-11-26T12:46:13.984Z",
+      "lastVerified": "2026-11-26T12:50:16.515Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -348,7 +354,7 @@
       "title": "Ultimate AI-Powered Game Jam #8",
       "url": "https://itch.io/jam/ultimate-ai-powered-game-jam-8",
       "organizer": "michyo",
-      "summary": "# 🤖 Ultimate AI-Powered Game Jam #8 Gen-AI Usage Required: You MUST use Generative AI tools (LLMs, image generators, music/audio generation, code assistants, etc.) for at least one major component of your project.",
+      "summary": "Gen-AI Usage Required: You MUST use Generative AI tools (LLMs, image generators, music/audio generation, code assistants, etc.) for at least one major component of your project.",
       "tracks": [],
       "awards": [],
       "submissionStart": "2026-11-19T12:00:00Z",
@@ -373,7 +379,7 @@
           "note": "投稿截止 2026-11-30T12:01:00Z；itch.io 投稿窗口终点 2026-11-30T12:01:00Z"
         }
       ],
-      "lastVerified": "2026-11-26T12:46:13.984Z",
+      "lastVerified": "2026-11-26T12:50:16.515Z",
       "status": "open",
       "reviewReason": null
     },
@@ -407,7 +413,7 @@
           "note": "投稿截止 2026-12-06T18:00:00Z；itch.io 投稿窗口终点 2026-12-06T18:00:00Z"
         }
       ],
-      "lastVerified": "2026-11-26T12:46:13.984Z",
+      "lastVerified": "2026-11-26T12:50:16.515Z",
       "status": "upcoming",
       "reviewReason": null
     }
