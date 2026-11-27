@@ -1,6 +1,6 @@
 # 智游镜 \| 每日AI游戏赛事速递 <strong>20261127</strong>
 
-<strong>2026-11-27</strong> <strong>11:07</strong> 北京时间 · 已核实 <strong>19</strong> 场可投稿
+<strong>2026-11-27</strong> <strong>16:39</strong> 北京时间 · 已核实 <strong>19</strong> 场可投稿
 
 ## Summary
 
@@ -373,13 +373,13 @@
   - [实际投稿组件的 UTC 窗口为 <strong>11</strong> 月 <strong>18</strong> 日 <strong>08:00</strong> 至 <strong>12</strong> 月 <strong>4</strong> 日 <strong>08:00，11</strong> 月 <strong>26</strong> 日已显示投稿倒计时。赞助奖按 <strong>50</strong>、<strong>30</strong>、<strong>20</strong> 美元发放，每位参赛者可领的 <strong>40</strong> 美元 Xorin 使用额度另计。](<https://itch.io/jam/jamference-ai-game-jam-hack-5>)
   - [<strong>11</strong> 月 <strong>26</strong> 日 itch.io 正在进行的 Game Jam 列表可查到本届赛事。列表随时间翻页，日常复核使用固定赛事页。](<https://itch.io/jams/in-progress?page=3>)
   - [主办方宣传页写 <strong>11</strong> 月 <strong>27</strong> 日 <strong>07:00</strong> UTC 开始、<strong>12</strong> 月 <strong>4</strong> 日 <strong>07:00</strong> UTC 截止，与实际入口的首日和截止时刻均有差异。<strong>两</strong>个官方页面均确认 Xorin 奖项和使用条件。](<https://jamference.com/>)
-- [Ultimate AI-Powered Game Jam \#<strong>8</strong>](<https://itch.io/jam/ultimate-ai-powered-game-jam-8>)　核实于 <strong>2026-11-27</strong> <strong>11:07:02</strong> 北京时间。参赛者互评排名，主办方明确无现金或实物奖品
+- [Ultimate AI-Powered Game Jam \#<strong>8</strong>](<https://itch.io/jam/ultimate-ai-powered-game-jam-8>)　核实于 <strong>2026-11-27</strong> <strong>16:39:36</strong> 北京时间。参赛者互评排名，主办方明确无现金或实物奖品
   - [AI 要求：Gen-AI Usage Required: You MUST use Generative AI tools (LLMs, image generators, music/audio generation, code assistants, etc.) for at least one major component of your project.](<https://itch.io/jam/ultimate-ai-powered-game-jam-8>)
   - [游戏任务：\# 🤖 Ultimate AI-Powered Game Jam \#<strong>8</strong>](<https://itch.io/jam/ultimate-ai-powered-game-jam-8>)
   - [投稿开始 <strong>2026-11-19</strong>T<strong>12:00:00</strong>Z；itch.io 投稿窗口起点 <strong>2026-11-19</strong>T<strong>12:00:00</strong>Z](<https://itch.io/jam/ultimate-ai-powered-game-jam-8>)
   - [投稿截止 <strong>2026-11-30</strong>T<strong>12:01:00</strong>Z；itch.io 投稿窗口终点 <strong>2026-11-30</strong>T<strong>12:01:00</strong>Z](<https://itch.io/jam/ultimate-ai-powered-game-jam-8>)
   - [主办方在投稿组件列明本届窗口。规则列出<strong>四</strong>种可交作品、<strong>两</strong>个可选主题与<strong>四</strong>项互评标准，奖项栏明确没有现金或实物奖品。](<https://itch.io/jam/ultimate-ai-powered-game-jam-8>)
-- [Generalist Gaming Agent](<https://www.kaggle.com/competitions/generalist-gaming-agent>)　核实于 <strong>2026-11-27</strong> <strong>11:07:02</strong> 北京时间。第 <strong>1</strong> 至第 <strong>5</strong> 名分别获 <strong>16,000</strong>、<strong>12,000</strong>、<strong>9,000</strong>、<strong>7,000</strong>、<strong>6,000</strong> 美元现金
+- [Generalist Gaming Agent](<https://www.kaggle.com/competitions/generalist-gaming-agent>)　核实于 <strong>2026-11-27</strong> <strong>16:39:36</strong> 北京时间。第 <strong>1</strong> 至第 <strong>5</strong> 名分别获 <strong>16,000</strong>、<strong>12,000</strong>、<strong>9,000</strong>、<strong>7,000</strong>、<strong>6,000</strong> 美元现金
   - [AI 要求：In this competition, you'll build one offline agent to play <strong>32</strong> browser games across <strong>10</strong> genres, from platformers and shooters to puzzles and racing.](<https://www.kaggle.com/competitions/generalist-gaming-agent/overview>)
   - [游戏任务：In this competition, you'll build one offline agent to play <strong>32</strong> browser games across <strong>10</strong> genres, from platformers and shooters to puzzles and racing.](<https://www.kaggle.com/competitions/generalist-gaming-agent/overview>)
   - [投稿开始 <strong>2026-11-23</strong>；November <strong>23</strong>, <strong>2026</strong> - Start Date.](<https://www.kaggle.com/competitions/generalist-gaming-agent/overview/timeline>)
@@ -417,17 +417,17 @@
 
 <details><summary>待核赛事线索 · <strong>1</strong> 条</summary>
 
-- [网易星匣 AI 游戏独立赛事（松江合作规则所指，待核）](<https://aiplaylab.cn/topics/songjiang-ai-genesis-2026/rules>)　松江赛事规则提到获奖者可另行报名星匣赛事，并写明独立奖金池。待星匣赛事方确认对应届次、作品收件入口及开放窗口。 已检查线索出处，待取得本届主办方的投稿规则或作品表。 最近检查于 <strong>2026-11-27</strong> <strong>11:07:02</strong> 北京时间。
+- [网易星匣 AI 游戏独立赛事（松江合作规则所指，待核）](<https://aiplaylab.cn/topics/songjiang-ai-genesis-2026/rules>)　松江赛事规则提到获奖者可另行报名星匣赛事，并写明独立奖金池。待星匣赛事方确认对应届次、作品收件入口及开放窗口。 已检查线索出处，待取得本届主办方的投稿规则或作品表。 最近检查于 <strong>2026-11-27</strong> <strong>16:39:36</strong> 北京时间。
   - [第<strong>十二</strong>节给出合作赛事奖金池人民币 <strong>10</strong> <strong>万</strong>元，并指明报名、评审、发奖独立，具体参加条件和时间以星匣正式规则为准。](<https://aiplaylab.cn/topics/songjiang-ai-genesis-2026/rules>)
 
 </details>
 
-<details><summary>来源检查 · <strong>95</strong> 项，<strong>5</strong> 项待复核</summary>
+<details><summary>来源检查 · <strong>96</strong> 项，<strong>3</strong> 项待复核</summary>
 
 - [Kaggle](<https://www.kaggle.com/competitions>)　已检查　活动列表「平台精选」检出 <strong>5</strong> 个待核验项目
+- [Kaggle](<https://www.kaggle.com/competitions>)　已检查　活动列表「game」检出 <strong>11</strong> 个待核验项目
 - [Kaggle](<https://www.kaggle.com/competitions>)　已检查　活动列表「agents」检出 <strong>1</strong> 个待核验项目
 - [Kaggle](<https://www.kaggle.com/competitions>)　已检查　活动列表「chess」检出 <strong>0</strong> 个待核验项目
-- [Kaggle](<https://www.kaggle.com/competitions>)　已检查　活动列表「game」检出 <strong>11</strong> 个待核验项目
 - [Kaggle](<https://www.kaggle.com/competitions>)　已检查　正文核验 <strong>5/5</strong> 个关键词候选，轮查 <strong>8/8</strong> 个其他项目
 - [Kaggle](<https://www.kaggle.com/competitions/generalist-gaming-agent>)　已检查　已复核 Generalist Gaming Agent（open）
 - [Kaggle](<https://www.kaggle.com/competitions/marl-1d-arena-ai>)　已检查　候选缺少明确的投稿起始或截止日期
@@ -445,11 +445,11 @@
 - [Kaggle](<https://www.kaggle.com/competitions/5-of-the-game-sales-competition>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - [Kaggle](<https://www.kaggle.com/competitions/4-of-the-game-sales-competition>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - [itch.io](<https://itch.io/jams>)　已检查　官方列表检出 <strong>388</strong> 个新候选，另复核已知赛事
-- [itch.io](<https://itch.io/jams>)　已检查　正文核验 <strong>13/13</strong> 个关键词候选，轮查 <strong>12/375</strong> 个其他项目
+- [itch.io](<https://itch.io/jams>)　已检查　正文核验 <strong>14/14</strong> 个关键词候选，轮查 <strong>12/374</strong> 个其他项目
 - [itch.io](<https://itch.io/jam/miwale-weekly-ai-game-jam-3>)　已检查　已复核 miwale Weekly AI Game Jam \#<strong>3</strong>（upcoming）
 - [itch.io](<https://itch.io/jam/slapjam-ai-3>)　已检查　已复核 Slapjam \#<strong>3</strong>（upcoming）
-- [itch.io](<https://itch.io/jam/jamference-ai-game-jam-hack-5>)　已检查　已复核 Jamference: AI Game Jam Hack <strong>5</strong>（open）
-- [itch.io](<https://itch.io/jam/cozy-ai-2d-sandbox-0-tools>)　待复核　赛事详情读取失败（HTTP <strong>429</strong>）
+- [itch.io](<https://itch.io/jam/jamference-ai-game-jam-hack-5>)　待复核　赛事详情读取失败（HTTP <strong>429</strong>）
+- [itch.io](<https://itch.io/jam/cozy-ai-2d-sandbox-0-tools>)　已检查　已复核 Cozy AI <strong>2</strong>D Sandbox ($<strong>0</strong> Tools)（upcoming）
 - [itch.io](<https://itch.io/jam/solo-ai-beginners-jam-feedback-learn>)　已检查　已复核 \[Registration Closed\]Solo AI Beginners Jam - Feedback &amp; Learn（upcoming）
 - [itch.io](<https://itch.io/jam/ai-jam-6>)　已检查　已复核 AI Browser Game Jam <strong>6</strong>（upcoming）
 - [itch.io](<https://itch.io/jam/ultimate-ai-powered-game-jam-8>)　已检查　已复核 Ultimate AI-Powered Game Jam \#<strong>8</strong>（open）
@@ -460,25 +460,26 @@
 - [itch.io](<https://itch.io/jam/honest-ai-jam>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - [itch.io](<https://itch.io/jam/gpr340-26>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - [itch.io](<https://itch.io/jam/gamejamcrisis-2026>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/ultimate-ai-powered-game-jam-9>)　已检查　已发现 Ultimate AI-Powered Game Jam \#<strong>9</strong>（upcoming）
 - [itch.io](<https://itch.io/jam/howljam>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/the-travelling-agent-2>)　待复核　赛事详情读取失败（HTTP <strong>429</strong>）
+- [itch.io](<https://itch.io/jam/the-travelling-agent-2>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - [itch.io](<https://itch.io/jam/usecases-on-artificial-intelligence>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - [itch.io](<https://itch.io/jam/twists-and-revelations>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - [itch.io](<https://itch.io/jam/the-travelling-agent-3>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - [itch.io](<https://itch.io/jam/the-travelling-agent-4>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - [itch.io](<https://itch.io/jam/the-travelling-agent-5>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/audiobook-jam>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/australia-jam>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/axmeds-winter-jam>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/b3agz-jam-2026>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/barajam-2026>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/barry-jams-2026>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/bezi-jam-15>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/bi-monthly-vn-jam2>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/birbday-jam-2026>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/black-metal-jam>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/blend-jam-1>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/bob-game-jam-2026>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/tarkhun-o-jam-1>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/teen-writing-jam-1>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/teranga-game-jam>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/tf26>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/the-alt-game-jam>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/the-best-game-of-the-year>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/the-big-gay-comic-jam>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/the-cristianghostaldi-ripoffs-game-jam-360>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/the-everthing-jam>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/the-eye-jam3>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/the-grey-jam-01>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/the-mfg-gamblers-jam>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - [AIcrowd](<https://www.aicrowd.com/challenges>)　已检查　官方列表检出 <strong>8</strong> 个新候选，另复核已知赛事
 - [AIcrowd](<https://www.aicrowd.com/challenges>)　已检查　正文核验 <strong>1/1</strong> 个关键词候选，轮查 <strong>7/7</strong> 个其他项目
 - [AIcrowd](<https://www.aicrowd.com/challenges/global-chess-challenge-2025>)　已检查　候选缺少明确的投稿起始或截止日期
@@ -490,7 +491,7 @@
 - [AIcrowd](<https://www.aicrowd.com/challenges/generative-interior-design-challenge-2024>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - [AIcrowd](<https://www.aicrowd.com/challenges/meltingpot-challenge-2023>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - [AIcrowd](<https://www.aicrowd.com/challenges/hackaprompt-2023>)　已检查　赛事已结束或取消（This Competition Has Ended!）
-- [爱奇艺「玩点新花样」AI 互动小应用征集赛 · 游戏方向](<https://aic.iqiyi.com/activity/campaign/assets/submission-guide-v6.html>)　待复核　暂时无法访问，保留上次核实日期（fetch failed）
+- [爱奇艺「玩点新花样」AI 互动小应用征集赛 · 游戏方向](<https://aic.iqiyi.com/activity/campaign/assets/submission-guide-v6.html>)　已检查　已核对官方条款
 - [网易星匣「星匣市首富」模拟经营 Game Jam](<https://www.virtualoverapp.com/cms/286687/xxgamejam2.html>)　已检查　已核对官方条款
 - [网易星匣「秋收吧！」秋季游戏创作赛](<https://game.virtualoverapp.com/api/activity/detail?activityId=3007>)　已检查　已核对官方条款
 - [网易星匣 · 第<strong>二</strong>届高校 AI GameJam](<https://www.virtualoverapp.com/cms/286841/activity1007200.html>)　已检查　已核对官方条款
@@ -508,11 +509,11 @@
 - [PWR Global Build Challenge · 第<strong>一</strong>季 Game Jam](<https://pwr.build/challenge/rules>)　已检查　已核对官方条款
 - [The Chroma Awards Season <strong>2</strong> · 游戏分部](<https://chromaawards.com/terms>)　已检查　已核对官方条款
 - [OpenGame Game Jam \#<strong>1</strong> · <strong>三</strong>项 AI 工具专项](<https://opengame.io/rules>)　已检查　已核对官方条款
-- [AI Game jam <strong>2026</strong>（LaptopperTheGOAT）](<https://itch.io/jam/ai-game-jam-2026-yes-sir>)　待复核　暂时无法访问，保留上次核实日期（HTTP <strong>429</strong>）
-- [Ultimate AI-Powered Game Jam \#<strong>8</strong>](<https://itch.io/jam/ultimate-ai-powered-game-jam-8>)　已检查　已核对官方条款
+- [AI Game jam <strong>2026</strong>（LaptopperTheGOAT）](<https://itch.io/jam/ai-game-jam-2026-yes-sir>)　已检查　已核对官方条款
+- [Ultimate AI-Powered Game Jam \#<strong>8</strong>](<https://itch.io/jam/ultimate-ai-powered-game-jam-8>)　待复核　暂时无法访问，保留上次核实日期（HTTP <strong>429</strong>）
 - [魔搭社区活动目录](<https://modelscope.cn/events>)　已检查　发现 <strong>1</strong> 条相关公告，目录 <strong>34/34</strong>，检查第 <strong>1</strong>、<strong>2</strong> 页
 - [腾讯游点灵官方赛事目录](<https://craft.qq.com/api/webapi/Competition/List>)　已检查　发现 <strong>1</strong> 条相关公告，轮查候选 <strong>1/1</strong>
-- [网易星匣官方活动目录](<https://game.virtualoverapp.com/api/activity/ongoing>)　待复核　发现 <strong>3</strong> 条相关公告，轮查候选 <strong>3/3，1</strong> 处待复核：秋收吧！星匣 秋季赛（未识别星匣规则正文（可能为海报或脚本），请复核来源结构）
+- [网易星匣官方活动目录](<https://game.virtualoverapp.com/api/activity/ongoing>)　待复核　发现 <strong>3</strong> 条相关公告，轮查候选 <strong>3/3，2</strong> 处待复核：秋收吧！星匣 秋季赛（未识别星匣规则正文（可能为海报或脚本），请复核来源结构）、秋收吧！星匣 秋季赛（fetch failed）
 - [腾讯开悟赛事中心](<https://tencentarena.com/aiarena/zh/match>)　已检查　发现 <strong>0</strong> 条相关公告，轮查候选 <strong>0/0</strong>
 - [爱玩 AI 公开比赛](<https://aiplaylab.cn/competitions>)　已检查　发现 <strong>1</strong> 条相关公告
 - [网易游戏学堂活动](<https://game.academy.163.com/activity>)　已检查　发现 <strong>0</strong> 条相关公告，进行中活动 <strong>1/1</strong>，第 <strong>1/1</strong> 页
