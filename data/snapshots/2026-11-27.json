@@ -1,6 +1,6 @@
 {
   "date": "2026-11-27",
-  "asOf": "2026-11-27T03:05:30.936Z",
+  "asOf": "2026-11-27T03:07:02.205Z",
   "open": [
     {
       "id": "songjiang-ai-genesis-2026",
@@ -457,7 +457,7 @@
           "note": "主办方宣传页写 11 月 27 日 07:00 UTC 开始、12 月 4 日 07:00 UTC 截止，与实际入口的首日和截止时刻均有差异。两个官方页面均确认 Xorin 奖项和使用条件。"
         }
       ],
-      "lastVerified": "2026-11-27T03:05:30.936Z",
+      "lastVerified": "2026-11-27T03:07:02.205Z",
       "status": "open",
       "reviewReason": null,
       "submissionNote": "itch.io 投稿页列 11 月 18 日 08:00 至 12 月 4 日 08:00，主办方宣传页列 11 月 27 日 07:00 至 12 月 4 日 07:00（均为 UTC）。按实际投稿页，北京时间 12 月 4 日 16:00 截止。"
@@ -500,7 +500,7 @@
           "note": "主办方在投稿组件列明本届窗口。规则列出四种可交作品、两个可选主题与四项互评标准，奖项栏明确没有现金或实物奖品。"
         }
       ],
-      "lastVerified": "2026-11-27T03:05:30.936Z",
+      "lastVerified": "2026-11-27T03:07:02.205Z",
       "status": "open",
       "reviewReason": null
     },
@@ -554,7 +554,7 @@
           "note": "赛事团队 FAQ 确认 32 款游戏、Kaggle 参赛入口、50,000 美元总奖和最终交稿日期。"
         }
       ],
-      "lastVerified": "2026-11-27T03:05:30.936Z",
+      "lastVerified": "2026-11-27T03:07:02.205Z",
       "status": "open",
       "reviewReason": null,
       "submissionNote": "2027 年 2 月 22 日是接受规则和组队的截止日，智能体可提交至 3 月 1 日 23:59（均为 UTC）。"
@@ -768,7 +768,7 @@
           "note": "The Global Chess Challenge uses chess as a clean, rigorous testbed for studying reasoning in language models."
         }
       ],
-      "lastVerified": "2026-11-27T03:05:30.936Z",
+      "lastVerified": "2026-11-27T03:07:02.205Z",
       "status": "review",
       "reviewReason": "候选缺少明确的投稿起始或截止日期"
     },
@@ -790,7 +790,7 @@
           "note": "The objective of this competition is to design and train an autonomous tactical combat agent for MARL-1D, a discrete 1D tactical multi-agent environment inspired by classic turn-based RPG mechanics."
         }
       ],
-      "lastVerified": "2026-11-27T03:05:30.936Z",
+      "lastVerified": "2026-11-27T03:07:02.205Z",
       "status": "review",
       "reviewReason": "候选缺少明确的投稿起始或截止日期"
     }
@@ -804,7 +804,7 @@
       "note": "松江赛事规则提到获奖者可另行报名星匣赛事，并写明独立奖金池。待星匣赛事方确认对应届次、作品收件入口及开放窗口。",
       "reason": "已检查线索出处，待取得本届主办方的投稿规则或作品表。",
       "firstSeen": "2026-11-27",
-      "checkedAt": "2026-11-27T03:05:30.936Z",
+      "checkedAt": "2026-11-27T03:07:02.205Z",
       "evidence": [
         {
           "url": "https://aiplaylab.cn/topics/songjiang-ai-genesis-2026/rules",
@@ -817,7 +817,7 @@
     {
       "source": "Kaggle",
       "ok": true,
-      "detail": "活动列表「chess」检出 0 个待核验项目",
+      "detail": "活动列表「平台精选」检出 5 个待核验项目",
       "url": "https://www.kaggle.com/competitions"
     },
     {
@@ -829,7 +829,7 @@
     {
       "source": "Kaggle",
       "ok": true,
-      "detail": "活动列表「平台精选」检出 5 个待核验项目",
+      "detail": "活动列表「chess」检出 0 个待核验项目",
       "url": "https://www.kaggle.com/competitions"
     },
     {
@@ -966,8 +966,8 @@
     },
     {
       "source": "itch.io",
-      "ok": true,
-      "detail": "已复核 Cozy AI 2D Sandbox ($0 Tools)（upcoming）",
+      "ok": false,
+      "detail": "赛事详情读取失败（HTTP 429）",
       "url": "https://itch.io/jam/cozy-ai-2d-sandbox-0-tools"
     },
     {
@@ -1038,8 +1038,8 @@
     },
     {
       "source": "itch.io",
-      "ok": true,
-      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "ok": false,
+      "detail": "赛事详情读取失败（HTTP 429）",
       "url": "https://itch.io/jam/the-travelling-agent-2"
     },
     {
@@ -1213,8 +1213,8 @@
     {
       "source": "爱奇艺「玩点新花样」AI 互动小应用征集赛 · 游戏方向",
       "url": "https://aic.iqiyi.com/activity/campaign/assets/submission-guide-v6.html",
-      "ok": true,
-      "detail": "已核对官方条款"
+      "ok": false,
+      "detail": "暂时无法访问，保留上次核实日期（fetch failed）"
     },
     {
       "source": "网易星匣「星匣市首富」模拟经营 Game Jam",
@@ -1255,8 +1255,8 @@
     {
       "source": "魔搭 AI+∞ 开发者创作大赛第三期：AI 造游戏",
       "url": "https://mseo-ai-inf.ms.show/",
-      "ok": false,
-      "detail": "暂时无法访问，保留上次核实日期（The operation was aborted due to timeout）"
+      "ok": true,
+      "detail": "已核对官方条款"
     },
     {
       "source": "Jamference: AI Game Jam Hack 5",
@@ -1321,8 +1321,8 @@
     {
       "source": "AI Game jam 2026（LaptopperTheGOAT）",
       "url": "https://itch.io/jam/ai-game-jam-2026-yes-sir",
-      "ok": true,
-      "detail": "已核对官方条款"
+      "ok": false,
+      "detail": "暂时无法访问，保留上次核实日期（HTTP 429）"
     },
     {
       "source": "Ultimate AI-Powered Game Jam #8",
