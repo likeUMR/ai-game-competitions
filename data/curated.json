@@ -1,8 +1,162 @@
 [
   {
+    "id": "iqiyi-ai-creation-contest-games-2026",
+    "title": "爱奇艺「玩点新花样」AI 互动小应用征集赛 · 游戏方向",
+    "url": "https://aic.iqiyi.com/activity/ai-contest-2026",
+    "organizer": "爱奇艺",
+    "summary": "制作模拟经营、解谜闯关等能在网页中运行的互动游戏，用爱奇艺号上传不超过 20 MB 的 ZIP 作品包，发布前勾选本届活动。冲刺创意佳作奖需有至少 4 款原创小应用审核上线。",
+    "submissionStart": "2026-11-04T00:00:00+08:00",
+    "submissionEnd": "2026-12-03T23:59:00+08:00",
+    "tracks": ["互动游戏（模拟经营、解谜闯关等）"],
+    "prizePool": "全赛现金人民币 20,000 元（佳作奖各档合计 15,000 元、参与奖池 5,000 元），游戏方向单独金额未公布",
+    "topPrize": "全赛一等奖人民币 5,000 元现金，另加纳逗 Pro 3,000 积分和奖杯",
+    "awards": ["创意佳作奖、参与奖，由游戏及其他征集方向共同参评"],
+    "evidence": [
+      {"url": "https://aic.iqiyi.com/activity/ai-contest-2026", "note": "本届活动页列游戏等四类方向和各档奖励。现金数额按全赛奖表计算。"},
+      {"url": "https://aic.iqiyi.com/activity/campaign/assets/submission-guide-v6.html", "note": "爱奇艺号投稿指南列明交件窗口、ZIP 格式和勾选活动的要求。"},
+      {"url": "https://creator.iqiyi.com/interactive-app/catalog/create", "note": "爱奇艺号互动小应用发布入口。"}
+    ],
+    "lastVerified": "2026-11-27",
+    "status": "open",
+    "verification": {"url": "https://aic.iqiyi.com/activity/campaign/assets/submission-guide-v6.html", "requiredText": ["玩点新花样—AI互动小应用征集赛", "2026 年 11 月 4 日 00:00 至 12 月 3 日 23:59"]}
+  },
+  {
+    "id": "starbox-simulation-game-jam-5008",
+    "title": "网易星匣「星匣市首富」模拟经营 Game Jam",
+    "url": "https://www.virtualoverapp.com/cms/286687/xxgamejam2.html",
+    "organizer": "网易星匣",
+    "summary": "在星匣 AI 游戏创作平台搭建模拟经营游戏，可以从一家小店起步，也可以将已有的经营游戏适配到星匣。作品按主题创作或成熟作品入驻路线参与奖励。",
+    "submissionStart": "2026-11-01T00:00:00+08:00",
+    "submissionEnd": "2026-11-28T23:59:00+08:00",
+    "tracks": ["模拟经营主题创作", "成熟模拟经营作品入驻"],
+    "prizePool": "人民币 10,000 元标称奖励价值（两条路线各 5,000 元，含订阅权益和现金）",
+    "topPrize": "主题创作第一名获价值人民币 1,400 元的订阅权益，成熟作品入驻分档奖励单款最高 500 元现金",
+    "awards": ["主题创作排名及有效参与奖", "成熟作品适配入驻按档给奖，另设瓜分奖励"],
+    "evidence": [
+      {"url": "https://www.virtualoverapp.com/cms/286687/xxgamejam2.html", "note": "星匣活动页给出 GMT+8 的起止时间、投稿入口、两条奖励路线和各档金额。"},
+      {"url": "https://game.virtualoverapp.com/api/activity/detail?activityId=5008", "note": "星匣本届活动编号 5008，目录可核实当前状态。"}
+    ],
+    "lastVerified": "2026-11-27",
+    "status": "open",
+    "verification": {"requiredText": ["2026/11/01 00:00—2026/11/28 23:59", "成熟作品入驻"]}
+  },
+  {
+    "id": "starbox-autumn-3007",
+    "title": "网易星匣「秋收吧！」秋季游戏创作赛",
+    "url": "https://www.virtualoverapp.com/cms/286608/qiujisai.html",
+    "organizer": "网易星匣",
+    "summary": "在星匣 AI 游戏创作平台发布游戏并勾选秋季赛标签。各类题材可竞争总榜，另有主题周赛。",
+    "submissionStart": null,
+    "submissionEnd": "2026-12-13T23:59:00+08:00",
+    "submissionNote": "总榜要求作品首次发布在 9 月 16 日 00:00 至 12 月 13 日 23:59:59。平台把本届活动结束记为 12 月 13 日 23:59，日报采用这个较早时刻。实际最早可勾选参赛标签的时间待核。",
+    "tracks": ["总榜（全品类）", "主题周赛"],
+    "prizePool": "人民币 100,000 元",
+    "topPrize": "人民币 10,000 元（金匣奖，1 名）",
+    "awards": ["金匣奖、银匣奖、铜匣奖、优秀作品及主题周赛奖励"],
+    "evidence": [
+      {"url": "https://lofter.lf127.net/fe_cms/file.36be8fcff6b4ddcda17f99c3e95254a6.png", "note": "活动官方规则海报给出作品首发条件、投稿标签、总榜奖池和分项奖励。"},
+      {"url": "https://game.virtualoverapp.com/api/activity/detail?activityId=3007", "note": "星匣活动 3007 处于进行中，活动结束时间对应北京时间 12 月 13 日 23:59；此处活动开始字段并未说明参赛标签首次开放时间。"}
+    ],
+    "lastVerified": "2026-11-27",
+    "status": "open",
+    "verification": {"url": "https://game.virtualoverapp.com/api/activity/detail?activityId=3007", "requiredText": ["\"activityId\":3007", "\"endTime\":1797177540000", "\"activityStatus\":\"ongoing\""], "closedText": ["\"activityStatus\":\"ended\""]}
+  },
+  {
+    "id": "netease-xingxia-campus-ai-gamejam-1007200",
+    "title": "网易星匣 · 第二届高校 AI GameJam",
+    "url": "https://www.virtualoverapp.com/cms/286841/activity1007200.html",
+    "aliases": ["https://game.virtualoverapp.com/api/activity/detail?activityId=1007200"],
+    "organizer": "网易星匣",
+    "summary": "在校高校学生可单人或组队，按开题主题创作 Web 游戏。五个赛道任选其一，所有作品同时参加总榜评选。上传至星匣并勾选高校 GameJam 活动，可使用星匣或其他工具、引擎。",
+    "submissionStart": "2026-11-27T18:00:00+08:00",
+    "submissionEnd": "2026-12-13",
+    "submissionNote": "北京时间。预热报名至 11 月 27 日，18:00 圆桌开题暨训练营开营。按开题时间开始列为可投。海报写明正式创作至 12 月 13 日，交稿截止钟点未公布。12 月 14 至 25 日评审与闭幕。",
+    "tracks": ["互动文游", "悬疑解谜", "角色模拟", "经营策略", "休闲益智"],
+    "prizePool": "人民币 10,000 元以上的综合奖励，含现金、工具报销、平台资源和实习机会。现金总额未单列",
+    "topPrize": "总赛道冠军人民币 1,500 元，另有 GPT Pro 20× 和官方证书",
+    "awards": ["总赛道前三名分别为 1,500、1,200、800 元，另有 GPT Pro 20×、5×、5× 和证书", "五赛道优秀奖各获 500 元、GPT Plus 和官方证书", "创意扶持奖为 GPT Plus ×10，感谢有你奖为周边 88 份。优秀创作者另有网易星匣平台实习机会"],
+    "evidence": [
+      {"url": "https://gz-vchar-pub.nosdn.127.net/677a2d76636861722d707562-55cfc/e4/1795487089400-z4gzxsoivfgz9bzn/info.png", "note": "官方活动信息海报列预热报名、正式创作（11 月 27 日至 12 月 13 日）和评审与闭幕（12 月 14 至 25 日），并列出五赛道、Web 作品要求及参赛勾选方式。"},
+      {"url": "https://gz-vchar-pub.nosdn.127.net/677a2d76636861722d707562-55cfc/e4/1795487650057-ivxvk90toxyuntjp/live.png", "note": "官方直播预告写明 11 月 27 日 18:00 圆桌开题暨训练营开营。结合规则海报的首日揭题，采用该时刻作为正式比赛收录起点。"},
+      {"url": "https://gz-vchar-pub.nosdn.127.net/677a2d76636861722d707562-55cfc/e4/1795171604124-spuofjh0h8b337fg/awards.png", "note": "官方奖项海报逐项列出现金、工具和数量，总奖池为综合奖励。"},
+      {"url": "https://game.virtualoverapp.com/api/activity/detail?activityId=1007200", "note": "11 月 27 日 10:56 活动目录计 72 件。目录起止为 11 月 24 日 00:00 至 12 月 20 日 23:59，涵盖预热与评审阶段。"},
+      {"url": "https://game.virtualoverapp.com/api/activity/works?activityId=1007200&pageNum=1&pageSize=100&sort=latest&desc=true", "note": "同次核验可见 69 件，均在开题前发布。列表能证明作品已关联活动，正式参评资格仍待主办方确认。"},
+      {"url": "https://www.virtualoverapp.com/cms/286841/activity1007200.html", "note": "主办方赛页提供现在参赛入口、开题直播、规则及奖项海报。"}
+    ],
+    "lastVerified": "2026-11-27",
+    "status": "upcoming",
+    "verification": {"openDuringWindow": true, "requiredText": ["上传作品并勾选高校 GameJam 活动", "11 月 27 日 18:00，扫码预约开题直播", "数据来自星匣活动 1007200"]}
+  },
+  {
+    "id": "jinyi-wenmai-game-hackathon-2026",
+    "title": "首届锦衣黑客松「文脉新生」· AI 游戏赛道初筛",
+    "url": "https://weibo.com/ttarticle/p/show?id=2309405368408719097861",
+    "aliases": ["https://hack123.henryht.sh/h/jinyi-hackathon-wenmai-2026", "https://dcn5fat59xet.feishu.cn/share/base/form/shrcnH8Vo651I5Lttgchwquqj8g"],
+    "organizer": "锦衣 STUDIO、北京昌平文化旅游发展集团有限责任公司",
+    "summary": "参赛团队可随报名表提交中国传统文化或历史题材的可玩原型和玩法说明，供初筛评审。入围后到北京昌平现场命题创作游戏。",
+    "submissionStart": null,
+    "submissionEnd": "2026-12-04T23:59:00+08:00",
+    "submissionNote": "当前接收选交的初筛原型。12 月 8 日前公布入围名单，入围团队于 12 月 18 日现场开题、12 月 19 日 20:00 统一交决赛作品。",
+    "tracks": ["AI 游戏赛道（中国传统文化可玩原型）"],
+    "prizePool": "全赛人民币 100,000 元现金，含 AI 游戏与 AI 视频两条赛道及全场奖",
+    "topPrize": "游戏赛道一等奖 15,000 元。另有赛后社媒运营奖池 20,000 元，个人分配金额未公布",
+    "awards": ["每条赛道的一、二、三等奖分别为 15,000、10,000、5,000 元", "另设美术、剧情、创意、高校团体奖及全场参与、幸运、赛后社媒运营奖"],
+    "evidence": [
+      {"url": "https://weibo.com/ttarticle/p/show?id=2309405368408719097861", "note": "指导单位昌平区文化和旅游局发布的赛程列明初筛可交游戏原型，决赛另行命题和交件，两条赛道分别评奖。"},
+      {"url": "https://dcn5fat59xet.feishu.cn/share/base/form/shrcnH8Vo651I5Lttgchwquqj8g", "note": "指定报名表设有选填的作品上传或链接栏，供初赛内部评审。表单标明 12 月 4 日 23:59 截止。"}
+    ],
+    "lastVerified": "2026-11-27",
+    "status": "open",
+    "verification": {"requiredText": ["报名作品不强制提交", "AI 游戏赛道为 lofi 可玩原型", "2026年12月4日"]}
+  },
+  {
+    "id": "tencent-craftbuddy-national-ai-game-contest-2026",
+    "title": "腾讯游点灵 · 2026 全国 AI 游戏创作大赛",
+    "url": "https://awards.craft.qq.com/rule.html",
+    "aliases": ["https://craft.qq.com/chat?tab=event-4", "https://wj.qq.com/s2/28760802/yo5j/", "https://hack123.henryht.sh/h/tencent-youdianling-ai-game-contest-2026"],
+    "organizer": "深圳市南山区人民政府、腾讯公司",
+    "summary": "用游点灵制作一款至少有 10 分钟有效玩法的原创游戏，从 10 个主题中选 1 个。在平台发布游戏后，还需通过作品问卷递交试玩链接、实机演示视频及作品和作者介绍。",
+    "submissionStart": "2026-11-24",
+    "submissionEnd": "2026-12-09T00:00:00+08:00",
+    "submissionNote": "官方写作 12 月 8 日 24:00，这是作品和问卷的截止时刻。需要创作激活码的选手须在 12 月 8 日 17:00 前报名。",
+    "tracks": ["深圳印象", "游戏电竞", "热梗整活", "二创同人", "国风历史", "运动户外", "萌宠自然", "趣味测试", "生活美学", "悬疑推理"],
+    "prizePool": "人民币 1,000,000 元（税前现金）",
+    "topPrize": "人民币 50,000 元（每个主题金奖，另有奖杯及证书）",
+    "awards": ["10 个主题各设金、银、铜奖各 1 名，单项分别为 50,000、20,000、10,000 元，合计 800,000 元", "全民参与奖合计 100,000 元，共 100 名", "优秀传播奖合计 100,000 元，B 站与小红书各 30 名"],
+    "evidence": [
+      {"url": "https://awards.craft.qq.com/rule.html", "note": "组委会细则的作品提交条款明确 11 月 24 日至 12 月 8 日 24:00。作品和问卷均须在截止前递交，奖项表列出每项金额和名额。"},
+      {"url": "https://awards.craft.qq.com/", "note": "主办方列明十个主题、主办单位与投稿步骤。17:00 是激活码发放截止，官网问答另列作品可修改和提交至当天 24:00。"},
+      {"url": "https://wj.qq.com/s2/28760802/yo5j/", "note": "组委会官网指向本届作品提交问卷。"},
+      {"url": "https://craft.qq.com/chat?tab=event-4", "note": "游点灵站内本届活动编号 4，供发布游戏和提交已有作品。"}
+    ],
+    "lastVerified": "2026-11-27",
+    "status": "open",
+    "verification": {"requiredText": ["2026游点灵全国AI游戏创作大赛", "2026 年 11 月 24 日 – 12 月 8 日 24:00", "仅勾选参赛、未提交问卷及材料的无效"]}
+  },
+  {
+    "id": "evomeme-xmas-game-jam-2026",
+    "title": "EvoMeme Xmas Game Jam 2026",
+    "url": "https://itch.io/jam/evomeme-xmas-game-jam-2026",
+    "organizer": "EvoMeme",
+    "summary": "用 EvoMeme 制作一款可公开试玩的圣诞、冬季或节日主题游戏，在 itch.io 递交项目页和试玩链接。画风、维度和游戏类型均可自由选择。",
+    "submissionStart": "2026-11-26T16:00:00Z",
+    "submissionEnd": "2026-12-15T15:59:59Z",
+    "tracks": ["圣诞、冬季或节日主题游戏创作"],
+    "awards": ["综合大奖、亚军、季军、创意奖、社区选择奖各 1 名，另选多名创作者展示。具体奖品及金额待主办方确认"],
+    "prizePool": null,
+    "topPrize": null,
+    "evidence": [
+      {"url": "https://itch.io/jam/evomeme-xmas-game-jam-2026", "note": "主办方要求使用 EvoMeme 制作并公开游戏。赛程以 itch.io 投稿组件为准。组件标示的 UTC 时间换算为北京时间 11 月 27 日 00:00 至 12 月 15 日 23:59:59。"}
+    ],
+    "lastVerified": "2026-11-27",
+    "status": "open",
+    "verification": {"requiredText": ["All eligible games must be created using EvoMeme", "Submissions open from 2026-11-26 16:00:00 to 2026-12-15 15:59:59"]}
+  },
+  {
     "id": "modelscope-ai-infinity-game-creation-2026",
     "title": "魔搭 AI+∞ 开发者创作大赛第三期：AI 造游戏",
     "url": "https://mseo-ai-inf.ms.show/",
+    "aliases": ["https://modelscope.cn/events/394", "https://hack123.henryht.sh/h/modelscope-ai-game-creation-2026"],
     "organizer": "魔搭社区（ModelScope）、Qoder，本期合作方含盛趣游戏",
     "summary": "提交可在魔搭创空间试玩的原创 AI 游戏，或面向游戏开发、NPC 行为与自动试玩的 AI 工具，并附作品链接和创作手记。",
     "submissionNote": "12 月 1 日 12:00 截止报名，当天 18:00 截止交作品。官方未注明时区，因赛事面向魔搭中国站用户，两处时刻均按北京时间推定。",
@@ -70,6 +224,7 @@
     "id": "songjiang-ai-genesis-2026",
     "title": "“松江创世纪”2026 首届 AI 游戏创作创业大赛",
     "url": "https://aiplaylab.cn/topics/songjiang-ai-genesis-2026",
+    "aliases": ["https://hack123.henryht.sh/h/songjiang-genesis-ai-game-contest-2026"],
     "organizer": "上海设稷沣收科技发展有限公司、上影昊浦智慧产业社区",
     "summary": "新作和已有的 AI 游戏都可通过爱玩 AI 提交评审。每队最多 5 人，每件作品只选一个赛道，可自由选题，也可用游戏表现松江文化。",
     "submissionNote": "点赞数统计至 12 月 14 日。决赛入围者可继续完善作品，修改截至 2027 年 1 月 8 日。",
@@ -183,16 +338,17 @@
     "tracks": ["自主 AI 智能体游戏开发"],
     "awards": ["综合冠军 1 名，1,000 美元现金。主办评审占 70%，社区票选占 30%"],
     "submissionStart": "2026-11-16T10:00:00-05:00",
-    "submissionEnd": "2026-12-31T23:59:00-05:00",
+    "submissionEnd": "2027-03-31T23:59:00-04:00",
+    "submissionNote": "主办方将截止时间延至美东夏令时间 2027 年 3 月 31 日 23:59，即北京时间 4 月 1 日 11:59。",
     "prizePool": "1,000 美元现金",
     "topPrize": "1,000 美元现金（唯一大奖）",
     "evidence": [
       {"url": "https://pwr.build/challenge", "note": "主办方提供第一季交稿入口，列明交付物、参赛地区、完整日程和评审方式。"},
-      {"url": "https://pwr.build/challenge/rules", "note": "正式规则第 3 节将 11 月 16 日 10:00 ET 至 12 月 31 日 23:59 ET 列为参赛窗口，第 7、8 节要求开发与独立复核智能体及可玩游戏，第 12 节给出唯一现金奖。第 5 节列明中国大陆居民不在参赛地区内。"}
+      {"url": "https://pwr.build/challenge/rules", "note": "正式规则第 3 节列出实际投稿窗口。11 月 25 日的修订记录将截止日从 12 月 31 日延至 2027 年 3 月 31 日。第 5 节列明参赛地区，第 7、8 节给出作品要求，第 12 节列明奖金。"}
     ],
-    "lastVerified": "2026-11-26",
+    "lastVerified": "2026-11-27",
     "status": "open",
-    "verification": {"url": "https://pwr.build/challenge/rules", "requiredText": ["Submission deadline December 31, 2026, 11:59 p.m. ET", "autonomous AI game development competition"]}
+    "verification": {"url": "https://pwr.build/challenge/rules", "requiredText": ["Submission deadline March 31, 2027, 11:59 p.m. ET", "best original game produced with autonomous AI development agents"]}
   },
   {
     "id": "chroma-awards-season-2-game-division",

@@ -1,81 +1,123 @@
 {
-  "version": 1,
+  "version": 2,
   "checks": {
+    "iqiyi-ai-creation-contest-games-2026": {
+      "signature": "9fc8bc4421361fc3cb1c78318a10480fb79bacc3b81e79e8d5227bde05af4041",
+      "date": "2026-11-27",
+      "status": "open",
+      "reason": null
+    },
+    "starbox-simulation-game-jam-5008": {
+      "signature": "aa96d1e88d2353bbae6cec0a898bfee48fdd94fe7e51b652bc14ecdbfe0ab203",
+      "date": "2026-11-27",
+      "status": "open",
+      "reason": null
+    },
+    "starbox-autumn-3007": {
+      "signature": "c0a1876fe67ca8f43e552c07c3183809a46196b9f1fe01e4b31ce0862510b088",
+      "date": "2026-11-27",
+      "status": "open",
+      "reason": null
+    },
+    "netease-xingxia-campus-ai-gamejam-1007200": {
+      "signature": "489d6f904e3e1d6ae6f19410b53cb277ae8ddb20ef8482d996d25d6323ec3492",
+      "date": "2026-11-27",
+      "status": "upcoming",
+      "reason": null
+    },
+    "jinyi-wenmai-game-hackathon-2026": {
+      "signature": "1b1cf762a2f70490bc9ae1c486dd67e1155a0a366b77c08454646e05f3c2fea4",
+      "date": "2026-11-27",
+      "status": "open",
+      "reason": null
+    },
+    "tencent-craftbuddy-national-ai-game-contest-2026": {
+      "signature": "9bb6d126222f8b93e11cb887ae4d4f190fd1334ac58d83cab8ea5a950f6c6e6d",
+      "date": "2026-11-27",
+      "status": "open",
+      "reason": null
+    },
+    "evomeme-xmas-game-jam-2026": {
+      "signature": "3eb29ca1e2d29434209f38caa83e5de9c913bd07494695d7f309369e859c00d1",
+      "date": "2026-11-27",
+      "status": "open",
+      "reason": null
+    },
     "modelscope-ai-infinity-game-creation-2026": {
-      "signature": "fa0e9fd61261db681dd3440a6c035053b03fb07de545303441486efb678a4437",
-      "date": "2026-11-26",
+      "signature": "3210536a074f6ab74c23936e37758ad02c767f0e80b6a559110efa0197cdb1ae",
+      "date": "2026-11-27",
       "status": "open",
       "reason": null
     },
     "jamference-ai-game-jam-hack-5": {
       "signature": "663feb8cca325ea5a254612d67ef4db9fb1db1e5bc361d1074a8818fdf49469f",
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "status": "open",
       "reason": null
     },
     "games-for-change-playground-game-makers-2026": {
       "signature": "0562d8675f5a6d6386105b6bb54ba4a31aa6a78ad4f682d5599f2bae375d7059",
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "status": "open",
       "reason": null
     },
     "songjiang-ai-genesis-2026": {
-      "signature": "01220b162885063303e14043f19bd74c742e98955ae039737e93402557af5ac0",
-      "date": "2026-11-26",
+      "signature": "1a046ba72e94da7cb498a8a6b2be4e7359c94fb8a178bd6316cf50ce9613d852",
+      "date": "2026-11-27",
       "status": "open",
       "reason": null
     },
     "codecup-tumbleweed-2027": {
       "signature": "1970e311b4848c4d9b8a7a1aa31df19e87764c15f43f832eed02e7aa66408671",
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "status": "open",
       "reason": null
     },
     "garc-generalist-gaming-agent-2026": {
       "signature": "91beab47d942fe3f332c1fc2b2e966fe06bf8c7e10b96c017c05bc28c676f2db",
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "status": "open",
       "reason": null
     },
     "pokemon-tcg-ai-battle-playground-2026": {
       "signature": "e26e3a958ad928f6e65cd17fcb8c8034d019e68bcd140702af4f9b6fac6f09e6",
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "status": "open",
       "reason": null
     },
     "battle-training-promotedby-november-cup-2026": {
       "signature": "659586ac647251ad87f0ccc9732c078a95b24f3afdcccd2a429cab495637757f",
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "status": "open",
       "reason": null
     },
     "pwr-global-build-challenge-season-1": {
-      "signature": "59bc6b01c89e1baff97bba3f54ea1a09db67e220b648eb2b5a4e74fd80ef9975",
-      "date": "2026-11-26",
+      "signature": "21c3a0a9c733232c2e0a180487fafb715da2a0d892424075054a3350533e24bb",
+      "date": "2026-11-27",
       "status": "open",
       "reason": null
     },
     "chroma-awards-season-2-game-division": {
       "signature": "24f888497223d310358f45054d0ada08375d362659933b1ec1e83257eaf579bd",
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "status": "open",
       "reason": null
     },
     "opengame-jam-1-ai-sponsor-tracks": {
       "signature": "ff68ac688fb9216bdfda2302632cb26032f74b1f929b5fa19eebf05ade9cca5e",
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "status": "open",
       "reason": null
     },
     "itch-laptopper-ai-game-jam-2026": {
       "signature": "faa58b824b1aa2b956b78584b258c3d5af546ff588584159296485a188d6f9b6",
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "status": "open",
       "reason": null
     },
     "itch:422670": {
       "signature": "fcb1620f4a0a7a46137e4975118b795b11dec5037348a037c16924e8420f26b3",
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "status": "open",
       "reason": null
     }
@@ -121,7 +163,7 @@
           "note": "官方奖项：USD 50,000 / 1st Place - $16,000 / 1st Place - $16,000"
         }
       ],
-      "lastVerified": "2026-11-26T12:50:16.515Z",
+      "lastVerified": "2026-11-27T03:05:30.936Z",
       "status": "open",
       "reviewReason": null
     },
@@ -155,7 +197,7 @@
           "note": "投稿截止 2026-11-29T17:00:00Z；itch.io 投稿窗口终点 2026-11-29T17:00:00Z"
         }
       ],
-      "lastVerified": "2026-11-26T12:50:16.515Z",
+      "lastVerified": "2026-11-27T03:05:30.936Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -199,7 +241,7 @@
           "note": "官方奖项：$500 USD cash prize pool / 1st place: $150 / 1st place: $150"
         }
       ],
-      "lastVerified": "2026-11-26T12:50:16.515Z",
+      "lastVerified": "2026-11-27T03:05:30.936Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -239,7 +281,7 @@
           "note": "官方奖项：Bonus prizes: $100 from Xorin"
         }
       ],
-      "lastVerified": "2026-11-26T12:50:16.515Z",
+      "lastVerified": "2026-11-27T03:05:30.936Z",
       "status": "open",
       "reviewReason": null
     },
@@ -273,7 +315,7 @@
           "note": "投稿截止 2026-12-07T19:59:00Z；itch.io 投稿窗口终点 2026-12-07T19:59:00Z"
         }
       ],
-      "lastVerified": "2026-11-26T12:50:16.515Z",
+      "lastVerified": "2026-11-27T03:05:30.936Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -311,7 +353,7 @@
           "note": "主办方在标题中标明报名已关闭，投稿窗口按官方投稿日期显示"
         }
       ],
-      "lastVerified": "2026-11-26T12:50:16.515Z",
+      "lastVerified": "2026-11-27T03:05:30.936Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -345,7 +387,7 @@
           "note": "投稿截止 2027-01-04T04:00:00Z；itch.io 投稿窗口终点 2027-01-04T04:00:00Z"
         }
       ],
-      "lastVerified": "2026-11-26T12:50:16.515Z",
+      "lastVerified": "2026-11-27T03:05:30.936Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -379,7 +421,7 @@
           "note": "投稿截止 2026-11-30T12:01:00Z；itch.io 投稿窗口终点 2026-11-30T12:01:00Z"
         }
       ],
-      "lastVerified": "2026-11-26T12:50:16.515Z",
+      "lastVerified": "2026-11-27T03:05:30.936Z",
       "status": "open",
       "reviewReason": null
     },
@@ -413,9 +455,79 @@
           "note": "投稿截止 2026-12-06T18:00:00Z；itch.io 投稿窗口终点 2026-12-06T18:00:00Z"
         }
       ],
-      "lastVerified": "2026-11-26T12:50:16.515Z",
+      "lastVerified": "2026-11-27T03:05:30.936Z",
       "status": "upcoming",
       "reviewReason": null
+    },
+    {
+      "id": "kaggle:169879",
+      "title": "MARL-1D Tactical Value Function Challenge",
+      "url": "https://www.kaggle.com/competitions/marl-1d-arena-ai",
+      "organizer": "Guru Prasaath S",
+      "summary": "The objective of this competition is to design and train an autonomous tactical combat agent for MARL-1D, a discrete 1D tactical multi-agent environment inspired by classic turn-based RPG mechanics.",
+      "tracks": [],
+      "awards": [],
+      "submissionStart": null,
+      "submissionEnd": null,
+      "prizePool": null,
+      "topPrize": null,
+      "evidence": [
+        {
+          "url": "https://www.kaggle.com/competitions/marl-1d-arena-ai/overview",
+          "note": "The objective of this competition is to design and train an autonomous tactical combat agent for MARL-1D, a discrete 1D tactical multi-agent environment inspired by classic turn-based RPG mechanics."
+        }
+      ],
+      "lastVerified": "2026-11-27T03:05:30.936Z",
+      "status": "review",
+      "reviewReason": "候选缺少明确的投稿起始或截止日期"
+    },
+    {
+      "id": "aicrowd:global-chess-challenge-2025",
+      "title": "Global Chess Challenge 2025",
+      "url": "https://www.aicrowd.com/challenges/global-chess-challenge-2025",
+      "organizer": "AIcrowd, AGI House",
+      "summary": "The Global Chess Challenge uses chess as a clean, rigorous testbed for studying reasoning in language models.",
+      "tracks": [],
+      "awards": [
+        "🥇 First Place: USD 10,000 + USD 5,000 credits",
+        "🥈 Second Place: USD 5,000 + USD 2,000 credits",
+        "🥉 Third Place: USD 2,000 + USD 1,000 credits"
+      ],
+      "submissionStart": null,
+      "submissionEnd": null,
+      "prizePool": null,
+      "topPrize": null,
+      "evidence": [
+        {
+          "url": "https://www.aicrowd.com/challenges/global-chess-challenge-2025",
+          "note": "The Global Chess Challenge uses chess as a clean, rigorous testbed for studying reasoning in language models."
+        }
+      ],
+      "lastVerified": "2026-11-27T03:05:30.936Z",
+      "status": "review",
+      "reviewReason": "候选缺少明确的投稿起始或截止日期"
     }
-  ]
+  ],
+  "leads": [
+    {
+      "id": "netease-xingxia-ai-game-contest-songjiang-2026",
+      "title": "网易星匣 AI 游戏独立赛事（松江合作规则所指，待核）",
+      "url": "https://aiplaylab.cn/topics/songjiang-ai-genesis-2026/rules",
+      "urlRole": "reference",
+      "aliases": [],
+      "official": false,
+      "source": "松江创世纪合作规则",
+      "note": "松江赛事规则提到获奖者可另行报名星匣赛事，并写明独立奖金池。待星匣赛事方确认对应届次、作品收件入口及开放窗口。",
+      "evidence": [
+        {
+          "url": "https://aiplaylab.cn/topics/songjiang-ai-genesis-2026/rules",
+          "note": "第十二节给出合作赛事奖金池人民币 10 万元，并指明报名、评审、发奖独立，具体参加条件和时间以星匣正式规则为准。"
+        }
+      ],
+      "firstSeen": "2026-11-27",
+      "checkedAt": "2026-11-27T03:05:30.936Z",
+      "reason": "已检查线索出处，待取得本届主办方的投稿规则或作品表。"
+    }
+  ],
+  "leadsCheckedAt": "2026-11-27T03:05:30.936Z"
 }

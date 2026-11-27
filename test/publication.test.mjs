@@ -232,8 +232,10 @@ test("offline daily collection publishes the verified submission note and falls 
   };
   await put(root, "index.html", "独立首页");
   await put(root, "data/curated.json", JSON.stringify([seed]));
+  await put(root, "data/watchlist.json", JSON.stringify([{id: "manual", title: "手工登记线索", url: "https://organizer.test/product", urlRole: "reference"}]));
   const verified = await runDaily(inputs);
   assert.equal(verified.open[0].submissionNote, seed.submissionNote);
+  assert.deepEqual(verified.leads.map(item => item.id), ["manual"]);
   await put(root, "data/curated.json", JSON.stringify([{...seed, submissionNote: null}]));
   const fallback = await runDaily(inputs);
   assert.equal(fallback.open[0].submissionNote, discovered.submissionNote);
@@ -245,6 +247,14 @@ test("offline daily collection publishes the verified submission note and falls 
     discoverImpl: async () => ({records: [], observations: [{source: "测试赛事平台", ok: false}]})
   }), /保留上一期/);
   assert.equal(await read(root, "data/state.json"), state);
+  const pendingOnly = await runDaily({...inputs, now: new Date("2026-11-27T04:00:00Z"),
+    discoverImpl: async () => ({records: [], observations: []}),
+    fetchImpl: async () => { throw new Error("详情暂时离线"); },
+    announcementsImpl: async () => ({leads: [{title: "新公告", url: "https://organizer.test/new"}], observations: [{source: "目录", ok: true}]})
+  });
+  assert.equal(pendingOnly.deferred, true);
+  assert.deepEqual(JSON.parse(await read(root, "data/latest.json")), fallback);
+  assert.ok(JSON.parse(await read(root, "data/state.json")).leads.some(item => item.title === "新公告"));
   assert.deepEqual(await readArchive(root), {daily: [snapshot.date], weekly: [isoWeek(snapshot.date)]});
   assert.equal(await read(root, "index.html"), "独立首页");
 });

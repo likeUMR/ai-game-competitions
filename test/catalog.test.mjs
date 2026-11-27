@@ -44,6 +44,24 @@ test("same official page merges across sources and missing starts sort last", ()
   assert.equal(open[0].submissionEnd, record.submissionEnd);
 });
 
+test("a scheduled curated entry opens on a successful in-window check only when opted in", async () => {
+  const seed = {...record, status: "upcoming", submissionStart: "2026-11-27T18:00:00+08:00", submissionEnd: "2026-12-13",
+    verification: {openDuringWindow: true, requiredText: ["Upload your entry"]}};
+  const verify = async (entry, instant, checks = {}, html = "Upload your entry") => {
+    const date = new Date(instant);
+    const result = await verifyCurated([entry], checks, date, async () => new Response(html));
+    return {checks: result.checks, status: eligibility(result.records[0], date)};
+  };
+  const before = await verify(seed, "2026-11-27T17:59:59+08:00");
+  assert.equal(before.status, "upcoming");
+  assert.equal((await verify(seed, "2026-11-27T18:00:00+08:00", before.checks)).status, "open");
+  const morning = "2026-11-28T08:17:00+08:00";
+  assert.equal((await verify(seed, morning, before.checks)).status, "open");
+  assert.equal((await verify(seed, morning, before.checks, "Schedule changed")).status, "review");
+  assert.equal((await verify({...seed, verification: {requiredText: seed.verification.requiredText}}, morning)).status, "review");
+  assert.equal((await verify(seed, "2026-12-14T00:00:00+08:00", before.checks)).status, "closed");
+});
+
 test("changed official text quarantines a seed even if the next check times out", async () => {
   const seed = {...record, verification: {url: record.url, requiredText: ["Entries accepted now"]}};
   const changed = await verifyCurated([seed], {}, now, async () => new Response("<p>New schedule</p>"));
@@ -52,6 +70,11 @@ test("changed official text quarantines a seed even if the next check times out"
   assert.equal(eligibility(offline.records[0], now), "review");
   const restored = await verifyCurated([seed], offline.checks, now, async () => new Response("<p>Entries <b>accepted</b> now</p>"));
   assert.equal(eligibility(restored.records[0], now), "open");
+  const challenge = await verifyCurated([seed], restored.checks, new Date(+now + 86_400_000),
+    async () => new Response("<main>环境异常，请完成验证后继续访问。</main>"));
+  assert.equal(challenge.observations[0].ok, false);
+  assert.equal(challenge.records[0].lastVerified, restored.records[0].lastVerified);
+  assert.equal(challenge.records[0].reviewReason, null);
 });
 
 test("reports preserve unknown money and escape untrusted source markup", () => {

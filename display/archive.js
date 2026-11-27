@@ -1,5 +1,6 @@
 globalThis.REPORT_ARCHIVE = {
   "daily": [
+    "2026-11-27",
     "2026-11-26"
   ],
   "weekly": [

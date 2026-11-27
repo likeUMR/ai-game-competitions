@@ -1,26 +1,10 @@
 [
   {
-    "id": "tencent-craftbuddy-national-ai-game-contest-2026",
-    "title": "腾讯游点灵首届全国 AI 游戏创作大赛（待核）",
-    "url": "https://craft.qq.com/chat",
-    "organizer": null,
-    "summary": "腾讯游点灵官网可核实产品和创作入口。仍需取得本届主办方的赛事原文或可打开的收件表，核对提交作品的条件、时刻与奖项。",
-    "tracks": [],
-    "awards": [],
-    "submissionStart": null,
-    "submissionEnd": null,
-    "prizePool": null,
-    "topPrize": null,
-    "evidence": [
-      {"url": "https://craft.qq.com/chat", "note": "腾讯官方页面介绍通过对话制作和发布游戏，公开页面缺少本届投稿日程与奖金表。"}
-    ],
-    "lastVerified": "2026-11-26",
-    "status": "unconfirmed"
-  },
-  {
     "id": "netease-xingxia-ai-game-contest-songjiang-2026",
     "title": "网易星匣 AI 游戏独立赛事（松江合作规则所指，待核）",
     "url": "https://aiplaylab.cn/topics/songjiang-ai-genesis-2026/rules",
+    "urlRole": "reference",
+    "source": "松江创世纪合作规则",
     "organizer": "网易星匣 AI 游戏（据松江赛事合作条款）",
     "summary": "松江赛事规则提到获奖者可另行报名星匣赛事，并写明独立奖金池。待星匣赛事方确认对应届次、作品收件入口及开放窗口。",
     "tracks": [],
@@ -32,25 +16,7 @@
     "evidence": [
       {"url": "https://aiplaylab.cn/topics/songjiang-ai-genesis-2026/rules", "note": "第十二节给出合作赛事奖金池人民币 10 万元，并指明报名、评审、发奖独立，具体参加条件和时间以星匣正式规则为准。"}
     ],
-    "lastVerified": "2026-11-26",
-    "status": "unconfirmed"
-  },
-  {
-    "id": "iqiyi-ai-creation-contest-games-2026",
-    "title": "爱奇艺 AI 创作大赛游戏类（待核）",
-    "url": "https://aic.iqiyi.com/activity/ai-contest-2026",
-    "organizer": null,
-    "summary": "已定位爱奇艺官方活动地址。核验时该地址的公开文本不足以确认本期游戏类规则、实际作品表和提交期限。",
-    "tracks": [],
-    "awards": [],
-    "submissionStart": null,
-    "submissionEnd": null,
-    "prizePool": null,
-    "topPrize": null,
-    "evidence": [
-      {"url": "https://aic.iqiyi.com/activity/ai-contest-2026", "note": "活动页面依赖动态加载。待复核信息为本期游戏类的独立参赛要求、可提交作品的窗口与金额明细。"}
-    ],
-    "lastVerified": "2026-11-26",
+    "lastVerified": "2026-11-27",
     "status": "unconfirmed"
   }
 ]

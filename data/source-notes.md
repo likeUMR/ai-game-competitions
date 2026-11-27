@@ -1,4 +1,19 @@
-# 2026 年 11 月 26 日全球 AI 与游戏赛事核验记录
+# AI 与游戏赛事核验记录
+
+## 2026 年 11 月 27 日漏收复盘
+
+11 月 26 日的人工待核清单里已有腾讯游点灵、松江规则所指的星匣合作赛和爱奇艺游戏类。日报当时只读取人工确认名单和此前由平台发现的赛事，三条线索都未参与复核。魔搭和 Games for Change 的新线索只在发现当天展示。原去重程序还把共享证据页视为同一赛事，并去掉地址里的全部查询参数。这两项会造成其他赛事漏收，游点灵此次可直接追溯到待核清单没有接入日报。
+
+| 核对对象 | 影响参赛决定的信息 | 主办方或指定入口 |
+| --- | --- | --- |
+| 腾讯游点灵 | 11 月 24 日开始收作品，12 月 8 日 17:00 停发激活码，项目和问卷可提交至当日 24:00。十个主题各设 5 万元金奖，总奖池 100 万元。腾讯目录可按活动编号发现本届并查询收件开关。 | [组委会规则](https://awards.craft.qq.com/rule.html) · [站内活动 4](https://craft.qq.com/chat?tab=event-4) · [作品表](https://wj.qq.com/s2/28760802/yo5j/) |
+| 爱奇艺「玩点新花样」 | 游戏属于四个征集方向之一，独立的静态投稿指南列明 11 月 4 日至 12 月 3 日 23:59。全赛现金奖合计 2 万元。 | [赛事发布页](https://aic.iqiyi.com/activity/ai-contest-2026) · [投稿指南](https://aic.iqiyi.com/activity/campaign/assets/submission-guide-v6.html) |
+| 网易星匣 | 秋季赛（3007）和模拟经营 Game Jam（5008）各有规则与奖项。3008 的赛事链接指回松江创世纪。松江规则提及的另一项 10 万元奖励仍需核对对应的独立赛事及可投稿日期。 | [活动目录](https://game.virtualoverapp.com/api/activity/ongoing) · [秋季赛规则海报](https://lofter.lf127.net/fe_cms/file.36be8fcff6b4ddcda17f99c3e95254a6.png) · [模拟经营征集页](https://www.virtualoverapp.com/cms/286687/xxgamejam2.html) · [松江规则第十二节](https://aiplaylab.cn/topics/songjiang-ai-genesis-2026/rules) |
+| 锦衣黑客松「文脉新生」 | 报名时可选交 AI 游戏原型供初筛，12 月 4 日 23:59 截止。入围团队的线下决赛作品另在 12 月 19 日 20:00 提交。 | [指导单位发布的完整日程](https://weibo.com/ttarticle/p/show?id=2309405368408719097861) · [报名与作品表](https://dcn5fat59xet.feishu.cn/share/base/form/shrcnH8Vo651I5Lttgchwquqj8g) |
+
+此外，EvoMeme 圣诞 Game Jam 已于北京时间 11 月 27 日零点开启投稿。PWR 在正式规则修订记录中将截止日延至 2027 年 3 月 31 日 23:59（美东夏令时间）。[EvoMeme 投稿页](https://itch.io/jam/evomeme-xmas-game-jam-2026) · [PWR 修订记录](https://pwr.build/challenge/rules)
+
+## 2026 年 11 月 26 日核验快照
 
 截至北京时间 **2026 年 11 月 26 日 20:46**，主表确认 **13 场仍接受作品或参赛程序**。其中 4 场收竞技智能体或棋手程序，9 场收 AI 游戏、游戏开发工具或指定 AI 创作专项。每项赛事按一个征集窗口计数。复核依据为主办方、指定投稿平台和其公开规则。
 

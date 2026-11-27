@@ -2,9 +2,10 @@ import {readFile} from "node:fs/promises";
 import {resolve} from "node:path";
 import {fileURLToPath} from "node:url";
 import {findAnnouncements} from "../lib/announcements.mjs";
-import {classify, cleanRecord, mergeRecords, reportDay} from "../lib/catalog.mjs";
+import {reviewCandidates} from "../lib/candidates.mjs";
+import {classify, cleanRecord, mergeRecords, reportDay, sameEvent} from "../lib/catalog.mjs";
 import {discover} from "../lib/discovery.mjs";
-import {publishSnapshot} from "../lib/publication.mjs";
+import {publishSnapshot, saveUnpublishedLeads} from "../lib/publication.mjs";
 import {verifyCurated} from "../lib/verification.mjs";
 
 const project = fileURLToPath(new URL("../", import.meta.url));
@@ -18,16 +19,15 @@ async function readJson(path, fallback) {
   }
 }
 
-export async function buildSnapshot({curated, state, now, discoverImpl = discover, announcementsImpl = findAnnouncements, fetchImpl = fetch}) {
+export async function buildSnapshot({curated, watchlist = [], state, now, discoverImpl = discover, announcementsImpl = findAnnouncements, fetchImpl = fetch}) {
   const [verified, discovery, announcements] = await Promise.all([
     verifyCurated(curated, state.checks || {}, now, fetchImpl),
     discoverImpl({now, fetchImpl, previous: state.discovered || []}),
-    announcementsImpl(fetchImpl)
+    announcementsImpl(fetchImpl, {now})
   ]);
   const observations = [...discovery.observations, ...verified.observations];
-  if (!observations.some(item => item.ok)) throw new Error("所有信息源均未能复核，已保留上一期日报");
   const accepted = [];
-  for (const raw of discovery.records) {
+  for (const raw of [...discovery.records, ...(discovery.reviewRecords || [])]) {
     try {
       accepted.push(cleanRecord(raw));
     } catch (error) {
@@ -36,7 +36,7 @@ export async function buildSnapshot({curated, state, now, discoverImpl = discove
   }
   const discovered = mergeRecords(state.discovered || [], accepted);
   const catalogue = mergeRecords(discovered, verified.records, accepted).map(record => {
-    const checked = verified.records.find(seed => seed.id === record.id || canonical(seed.url) === canonical(record.url));
+    const checked = verified.records.find(seed => sameEvent(seed, record));
     if (!checked || checked.reviewReason || reportDay(new Date(checked.lastVerified)) !== reportDay(now)) return record;
     return {
       ...record, organizer: checked.organizer || record.organizer, summary: checked.summary || record.summary,
@@ -46,30 +46,41 @@ export async function buildSnapshot({curated, state, now, discoverImpl = discove
       awards: checked.awards?.length ? checked.awards : record.awards
     };
   });
-  const {open, review} = classify(catalogue, now);
-  if (!open.length && !discovery.observations.some(item => item.ok)) throw new Error("赛事发现来源全部失败，已保留上一期日报");
-  const known = new Set(catalogue.flatMap(record => [record.url, ...record.evidence.map(item => item.url)]).map(canonical));
-  const leads = announcements.leads.filter(lead => !known.has(canonical(lead.url)));
-  const snapshot = {date: reportDay(now), asOf: now.toISOString(), open, review, leads, sources: [...observations, ...announcements.observations]};
-  return {snapshot, state: {version: 1, checks: verified.checks, discovered}};
-}
-
-function canonical(url) {
-  const page = new URL(url);
-  return page.hostname.replace(/^www\./, "") + page.pathname.replace(/^(\/events\/\d+)\/.*$/, "$1").replace(/\/$/, "");
+  const candidates = await reviewCandidates({
+    watchlist, announced: announcements.leads, previous: state.leads || [], catalogue: [...catalogue, ...verified.records], now, fetchImpl
+  });
+  const {open, review} = classify([...catalogue, ...candidates.records], now);
+  const nextState = {version: 2, checks: verified.checks, discovered, leads: candidates.state, leadsCheckedAt: now.toISOString()};
+  if (!observations.some(item => item.ok) && !candidates.confirmed) {
+    if (candidates.state.length && (announcements.leads.length || candidates.observations.some(item => item.ok))) {
+      return {snapshot: null, state: nextState};
+    }
+    throw new Error("正式赛事来源均未能复核，已保留上一期日报");
+  }
+  const snapshot = {
+    date: reportDay(now), asOf: now.toISOString(), open, review, leads: candidates.leads,
+    sources: [...observations, ...announcements.observations, ...candidates.observations]
+  };
+  return {snapshot, state: nextState};
 }
 
 export async function runDaily({root = project, now = new Date(), discoverImpl, announcementsImpl, fetchImpl} = {}) {
-  const [curated, state] = await Promise.all([
+  const [curated, watchlist, state] = await Promise.all([
     readJson(resolve(root, "data/curated.json")),
+    readJson(resolve(root, "data/watchlist.json"), []),
     readJson(resolve(root, "data/state.json"), {version: 1, discovered: [], checks: {}})
   ]);
-  const {snapshot, state: nextState} = await buildSnapshot({curated, state, now, discoverImpl, announcementsImpl, fetchImpl});
+  const {snapshot, state: nextState} = await buildSnapshot({curated, watchlist, state, now, discoverImpl, announcementsImpl, fetchImpl});
+  if (!snapshot) {
+    await saveUnpublishedLeads(root, nextState.leads, now.toISOString());
+    return {deferred: true, date: reportDay(now), leads: nextState.leads};
+  }
   await publishSnapshot({root, snapshot, state: nextState});
   return snapshot;
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const snapshot = await runDaily();
-  console.log(`${snapshot.date} · 可投稿 ${snapshot.open.length} 场 · 待复核 ${snapshot.review.length} 场 · 来源检查 ${snapshot.sources.filter(item => item.ok).length}/${snapshot.sources.length}`);
+  console.log(snapshot.deferred ? `${snapshot.date} · 正式赛事复核未成功，保留上一期并保存 ${snapshot.leads.length} 条线索` :
+    `${snapshot.date} · 可投稿 ${snapshot.open.length} 场 · 待复核 ${snapshot.review.length} 场 · 线索 ${snapshot.leads.length} 条 · 来源检查 ${snapshot.sources.filter(item => item.ok).length}/${snapshot.sources.length}`);
 }

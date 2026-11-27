@@ -92,8 +92,10 @@ test("title, sidebar, tool permission, declaration, or registration dates alone 
       return itchPage({id: index + 10, slug, body, label, title: "AI Game Jam"});
     }
   });
-  const {records, observations} = await discover({now, fetchImpl});
+  const {records, reviewRecords, observations} = await discover({now, fetchImpl});
   assert.deepEqual(records, []);
+  assert.deepEqual(reviewRecords.map(item => item.url).sort(), [`${itchBase}/ai-missing-date`, `${itchBase}/ai-registration`]);
+  assert.ok(reviewRecords.every(item => item.status === "review" && !item.submissionStart && !item.submissionEnd));
   assert.equal(observations.filter(item => item.url?.startsWith(`${itchBase}/`)).length, cases.length);
 });
 
@@ -107,6 +109,10 @@ test("dedicated tracks qualify a game jam while disjoint tracks and mere AI reso
   assert.equal(relevance(["Create an AI model for hospital care.", "For example, you can build a game with AI tools."]), null);
   assert.equal(relevance(["Join this game jam.", "You must credit the AI and list all tools used."]), null);
   assert.ok(relevance(["Submit a playable game.", "You must use generative AI. Entries made without AI are not eligible."]));
+  const named = ["Create a playable game.", "All eligible games must be created using StudioCat."];
+  assert.ok(relevance([...named, "AI-Powered Creation: make experiences with StudioCat."]));
+  assert.equal(relevance([...named, "AI-powered creation with OtherKit."]), null);
+  assert.equal(relevance([named[0], "Games can be created using StudioCat.", "AI-powered creation with StudioCat."]), null);
 });
 
 test("an automatically discovered introduction describes the task without repeating the edition heading", async () => {
