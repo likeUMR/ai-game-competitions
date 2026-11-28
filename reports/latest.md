@@ -1,6 +1,6 @@
-# 智游镜 \| 每日AI游戏赛事速递 <strong>20261127</strong>
+# 智游镜 \| 每日AI游戏赛事速递 <strong>20261128</strong>
 
-<strong>2026-11-27</strong> <strong>16:39</strong> 北京时间 · 已核实 <strong>19</strong> 场可投稿
+<strong>2026-11-28</strong> <strong>15:53</strong> 北京时间 · 已核实 <strong>22</strong> 场可投稿
 
 ## Summary
 
@@ -20,6 +20,9 @@
 - **Generalist Gaming Agent**: 提交<strong>一</strong>个能根据画面实时操作陌生游戏的离线智能体。成绩取决于它在 <strong>10</strong> 类共 <strong>32</strong> 款浏览器游戏中的表现。
 - **腾讯游点灵 · <strong>2026</strong> 全国 AI 游戏创作大赛**: 用游点灵制作<strong>一</strong>款至少有 <strong>10</strong> 分钟有效玩法的原创游戏，从 <strong>10</strong> 个主题中选 <strong>1</strong> 个。在平台发布游戏后，还需通过作品问卷递交试玩链接、实机演示视频及作品和作者介绍。
 - **EvoMeme Xmas Game Jam <strong>2026</strong>**: 用 EvoMeme 制作<strong>一</strong>款可公开试玩的圣诞、冬季或节日主题游戏，在 itch.io 递交项目页和试玩链接。画风、维度和游戏类型均可自由选择。
+- **网易星匣 · 第<strong>二</strong>届高校 AI GameJam**: 在校高校学生可单人或组队，按开题主题创作 Web 游戏。<strong>五</strong>个赛道任选其一，所有作品同时参加总榜评选。上传至星匣并勾选高校 GameJam 活动，可使用星匣或其他工具、引擎。
+- **miwale Weekly AI Game Jam \#<strong>3</strong>**: Build your game. It's an AI jam, so yes, please use it somewhere.
+- **Games for Change Student Challenge Game Jam <strong>2026</strong>–<strong>2027</strong>**: Step <strong>1</strong>: Make your game here on itch.io during the jam. You’ll need to include an AI disclosure.
 - **<strong>首</strong>届锦衣黑客松「文脉新生」· AI 游戏赛道初筛**: 参赛团队可随报名表提交中国传统文化或历史题材的可玩原型和玩法说明，供初筛评审。入围后到北京昌平现场命题创作游戏。
 - **网易星匣「秋收吧！」秋季游戏创作赛**: 在星匣 AI 游戏创作平台发布游戏并勾选秋季赛标签。各类题材可竞争总榜，另有主题周赛。
 - **CodeCup <strong>2027</strong> · Tumbleweed**: 编写能执红也能执白的棋手程序，在 Tumbleweed 的<strong>六</strong>角棋盘上争夺领地。正式赛采用最后<strong>一</strong>个通过规则检查的版本。
@@ -43,6 +46,9 @@
   - [Generalist Gaming Agent](#event-kaggle%3A165501)
   - [腾讯游点灵 · <strong>2026</strong> 全国 AI 游戏创作大赛](#event-tencent-craftbuddy-national-ai-game-contest-2026)
   - [EvoMeme Xmas Game Jam <strong>2026</strong>](#event-evomeme-xmas-game-jam-2026)
+  - [网易星匣 · 第<strong>二</strong>届高校 AI GameJam](#event-netease-xingxia-campus-ai-gamejam-1007200)
+  - [miwale Weekly AI Game Jam \#<strong>3</strong>](#event-itch%3A422571)
+  - [Games for Change Student Challenge Game Jam <strong>2026</strong>–<strong>2027</strong>](#event-itch%3A422438)
   - [<strong>首</strong>届锦衣黑客松「文脉新生」· AI 游戏赛道初筛](#event-jinyi-wenmai-game-hackathon-2026)
   - [网易星匣「秋收吧！」秋季游戏创作赛](#event-starbox-autumn-3007)
   - [CodeCup <strong>2027</strong> · Tumbleweed](#event-codecup-tumbleweed-2027)
@@ -277,6 +283,48 @@
 
 **Sources:** [官方发布页](<https://itch.io/jam/evomeme-xmas-game-jam-2026>) · EvoMeme
 
+<a id="event-netease-xingxia-campus-ai-gamejam-1007200"></a>
+
+### 网易星匣 · 第<strong>二</strong>届高校 AI GameJam
+
+*简介：在校高校学生可单人或组队，按开题主题创作 Web 游戏。<strong>五</strong>个赛道任选其一，所有作品同时参加总榜评选。上传至星匣并勾选高校 GameJam 活动，可使用星匣或其他工具、引擎。*
+
+<strong>1</strong>. 总奖金　人民币 <strong>10,000</strong> 元以上的综合奖励，含现金、工具报销、平台资源和实习机会。现金总额未单列　｜　最高单项奖金　总赛道冠军人民币 <strong>1,500</strong> 元，另有 GPT Pro <strong>20</strong>× 和官方证书
+
+<strong>2</strong>. 投稿开始　<strong>2026-11-27</strong> <strong>18:00</strong> 北京时间　｜　投稿截止　<strong>2026-12-13</strong>。北京时间。预热报名至 <strong>11</strong> 月 <strong>27</strong> 日，<strong>18:00</strong> 圆桌开题暨训练营开营。按开题时间开始列为可投。海报写明正式创作至 <strong>12</strong> 月 <strong>13</strong> 日，交稿截止钟点未公布。<strong>12</strong> 月 <strong>14</strong> 至 <strong>25</strong> 日评审与闭幕。
+
+<strong>3</strong>. 具体赛道　互动文游、悬疑解谜、角色模拟、经营策略、休闲益智
+
+**Sources:** [官方发布页](<https://www.virtualoverapp.com/cms/286841/activity1007200.html>) · 网易星匣
+
+<a id="event-itch:422571"></a>
+
+### miwale Weekly AI Game Jam \#<strong>3</strong>
+
+*简介：Build your game. It's an AI jam, so yes, please use it somewhere.*
+
+<strong>1</strong>. 总奖金　未公布　｜　最高单项奖金　未公布
+
+<strong>2</strong>. 投稿开始　<strong>2026-11-28</strong> <strong>01:00</strong> 北京时间　｜　投稿截止　<strong>2026-11-30</strong> <strong>01:00</strong> 北京时间
+
+<strong>3</strong>. 具体赛道　未公布
+
+**Sources:** [官方发布页](<https://itch.io/jam/miwale-weekly-ai-game-jam-3>) · Milchinien
+
+<a id="event-itch:422438"></a>
+
+### Games for Change Student Challenge Game Jam <strong>2026</strong>–<strong>2027</strong>
+
+*简介：Step <strong>1</strong>: Make your game here on itch.io during the jam. You’ll need to include an AI disclosure.*
+
+<strong>1</strong>. 总奖金　未公布　｜　最高单项奖金　未公布
+
+<strong>2</strong>. 投稿开始　<strong>2026-11-28</strong> <strong>02:00</strong> 北京时间　｜　投稿截止　<strong>2026-12-07</strong> <strong>02:00</strong> 北京时间
+
+<strong>3</strong>. 具体赛道　未公布
+
+**Sources:** [官方发布页](<https://itch.io/jam/g4c-student-challenge-game-jam-2026-2027>) · Games for Change
+
 <a id="event-jinyi-wenmai-game-hackathon-2026"></a>
 
 ### <strong>首</strong>届锦衣黑客松「文脉新生」· AI 游戏赛道初筛
@@ -321,50 +369,50 @@
 
 <details><summary>奖项明细与官方依据</summary>
 
-- [“松江创世纪”<strong>2026</strong> <strong>首</strong>届 AI 游戏创作创业大赛](<https://aiplaylab.cn/topics/songjiang-ai-genesis-2026>)　核实于 <strong>2026-11-27</strong>。每个赛道各设<strong>一</strong>等奖 <strong>6,000</strong> 元、<strong>二</strong>等奖 <strong>5,000</strong> 元、<strong>三</strong>等奖 <strong>4,000</strong> 元，均为税前人民币现金；其余正式决赛团队获入围证书
+- [“松江创世纪”<strong>2026</strong> <strong>首</strong>届 AI 游戏创作创业大赛](<https://aiplaylab.cn/topics/songjiang-ai-genesis-2026>)　核实于 <strong>2026-11-28</strong>。每个赛道各设<strong>一</strong>等奖 <strong>6,000</strong> 元、<strong>二</strong>等奖 <strong>5,000</strong> 元、<strong>三</strong>等奖 <strong>4,000</strong> 元，均为税前人民币现金；其余正式决赛团队获入围证书
   - [主办方指定投稿平台显示进行中，可在创作者工作台选作品参赛。页面直接标出 <strong>12</strong> 月 <strong>6</strong> 日 <strong>23:59</strong> 投稿截止。](<https://aiplaylab.cn/topics/songjiang-ai-genesis-2026>)
   - [规则第<strong>二</strong>节明定北京时间和 <strong>9</strong> 月 <strong>14</strong> 日至 <strong>12</strong> 月 <strong>6</strong> 日的作品征集期。第<strong>十</strong>节列<strong>两</strong>个赛道与现金，第<strong>十二</strong>节说明网易星匣的 <strong>10</strong> <strong>万</strong>元属于独立赛事。入围者后续修改截至 <strong>1</strong> 月 <strong>8</strong> 日。](<https://aiplaylab.cn/topics/songjiang-ai-genesis-2026/rules>)
-- [The Pokémon Company · PTCG AI Battle Challenge Playground](<https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground>)　核实于 <strong>2026-11-27</strong>。第 <strong>1</strong> 至第 <strong>5</strong> 名队伍的每位队员可选择 Kaggle 周边实物，官方未标价值
+- [The Pokémon Company · PTCG AI Battle Challenge Playground](<https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground>)　核实于 <strong>2026-11-28</strong>。第 <strong>1</strong> 至第 <strong>5</strong> 名队伍的每位队员可选择 Kaggle 周边实物，官方未标价值
   - [Playground 本届赛程明定 <strong>9</strong> 月 <strong>29</strong> 日开始，分别标注接受规则、最终提交、赛后评测<strong>三</strong>个节点。](<https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground/overview/timeline>)
   - [Kaggle 公共数据确认赛事编号 <strong>168019</strong>，已有真实提交。最终提交为 <strong>2027-01-08</strong>T<strong>23:59:59</strong>Z，接受规则为 <strong>2027-01-01</strong>T<strong>23:59:59</strong>Z，奖励类型为周边。](<https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=the-pokemon-company-ptcg-ai-battle-challenge-playground>)
   - [本期奖项页逐项列出前<strong>五</strong>支队伍的奖励。原 Featured 赛的赛程与本期分别管理。](<https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground/overview/prizes>)
   - [官方赛页的公开正文数据含已发布的 Evaluation、Timeline 和 Prizes。Evaluation 说明每队的日提交额度，赛后继续对局并以锦标赛确定名次。](<https://www.kaggle.com/api/i/competitions.PageService/ListPages?competitionId=168019>)
-- [The Chroma Awards Season <strong>2</strong> · 游戏分部](<https://chromaawards.com/prizes#game>)　核实于 <strong>2026-11-27</strong>。<strong>五</strong>类均设 <strong>2,000</strong>、<strong>1,000</strong>、<strong>500</strong> 美元名次奖，互动叙事第<strong>一</strong>名另有 Pickford 奖励；Meshy 年度游戏奖含颁奖礼邀请、机票、住宿及<strong>一</strong>年 Meshy 服务
+- [The Chroma Awards Season <strong>2</strong> · 游戏分部](<https://chromaawards.com/prizes#game>)　核实于 <strong>2026-11-28</strong>。<strong>五</strong>类均设 <strong>2,000</strong>、<strong>1,000</strong>、<strong>500</strong> 美元名次奖，互动叙事第<strong>一</strong>名另有 Pickford 奖励；Meshy 年度游戏奖含颁奖礼邀请、机票、住宿及<strong>一</strong>年 Meshy 服务
   - [正式规则第 <strong>2</strong> 节明确交稿窗口为 <strong>10</strong> 月 <strong>19</strong> 日中午 <strong>12:00</strong> 至 <strong>1</strong> 月 <strong>7</strong> 日 <strong>23:45</strong> 太平洋时间。第 <strong>3</strong> 节要求作品至少使用<strong>一</strong>种 AI 工具，并列出游戏分部<strong>五</strong>类与 Meshy 年度游戏奖。颁奖礼旅行礼包的成本上限为 <strong>3,000</strong> 美元。](<https://chromaawards.com/terms>)
   - [主办方第<strong>二</strong>季交稿平台有 Submit 入口并显示距截止倒计时。](<https://submit.chromaawards.com/>)
   - [游戏分部单列 <strong>20,500</strong> 美元。<strong>五</strong>个类别的奖项页各列 <strong>3,500</strong> 美元现金。仅统计游戏分部。](<https://chromaawards.com/prizes#game>)
   - [互动叙事分类列出公开可玩、英语或英文字幕及玩法视频要求，第<strong>一</strong>名另获 Pickford 奖。](<https://chromaawards.com/prizes/game-interactive-narrative-presented-by-pickford>)
   - [年度游戏奖要求实际使用 Meshy，奖品为旅行、活动邀请与服务。](<https://chromaawards.com/prizes/game-meshy-game-of-the-year-award>)
-- [网易星匣「星匣市首富」模拟经营 Game Jam](<https://www.virtualoverapp.com/cms/286687/xxgamejam2.html>)　核实于 <strong>2026-11-27</strong>。主题创作排名及有效参与奖；成熟作品适配入驻按档给奖，另设瓜分奖励
+- [网易星匣「星匣市首富」模拟经营 Game Jam](<https://www.virtualoverapp.com/cms/286687/xxgamejam2.html>)　核实于 <strong>2026-11-28</strong>。主题创作排名及有效参与奖；成熟作品适配入驻按档给奖，另设瓜分奖励
   - [星匣活动页给出 GMT+<strong>8</strong> 的起止时间、投稿入口、<strong>两</strong>条奖励路线和各档金额。](<https://www.virtualoverapp.com/cms/286687/xxgamejam2.html>)
   - [星匣本届活动编号 <strong>5008</strong>，目录可核实当前状态。](<https://game.virtualoverapp.com/api/activity/detail?activityId=5008>)
-- [battle.training · promotedby.ai November Cup](<https://battle.training/cup>)　核实于 <strong>2026-11-27</strong>。前<strong>三</strong>名依次获 <strong>150</strong>、<strong>70</strong>、<strong>30</strong> USDC，通过 Base 网络发放
+- [battle.training · promotedby.ai November Cup](<https://battle.training/cup>)　核实于 <strong>2026-11-28</strong>。前<strong>三</strong>名依次获 <strong>150</strong>、<strong>70</strong>、<strong>30</strong> USDC，通过 Base 网络发放
   - [<strong>11</strong> 月杯规则和实时排名在同页。规则允许交稿至关赛，并在窗口内随时上传新版本，同时规定获奖对局数。](<https://battle.training/cup>)
   - [本届固定赛事地址列明状态 open、<strong>11</strong> 月 <strong>1</strong> 日 <strong>00:00</strong> 至 <strong>11</strong> 月 <strong>30</strong> 日 <strong>23:59:59</strong> UTC、<strong>三</strong>档 USDC 奖及独立的杯赛报名人数。](<https://api.battle.training/api/ladders/promotedby-cup-nov-2026>)
-- [魔搭 AI+∞ 开发者创作大赛第<strong>三</strong>期：AI 造游戏](<https://mseo-ai-inf.ms.show/>)　核实于 <strong>2026-11-27</strong>。综合金、银、铜奖各 <strong>1</strong> 名，分别获人民币现金 <strong>15,000</strong>、<strong>8,000</strong>、<strong>5,000</strong> 元，另有积分和硬件；最佳 AI 原生玩法、最佳 Agent 工程实践各 <strong>4,000</strong> 元现金，最佳创新创意、最佳创作实践各 <strong>2,000</strong> 元现金，另有积分；最佳 AI 原生游戏创作工具获 DGX Spark 等实物，最佳 AI NPC 奖获 ROG 主机套装等，人气奖 <strong>5</strong> 名获周边与积分
+- [魔搭 AI+∞ 开发者创作大赛第<strong>三</strong>期：AI 造游戏](<https://mseo-ai-inf.ms.show/>)　核实于 <strong>2026-11-28</strong>。综合金、银、铜奖各 <strong>1</strong> 名，分别获人民币现金 <strong>15,000</strong>、<strong>8,000</strong>、<strong>5,000</strong> 元，另有积分和硬件；最佳 AI 原生玩法、最佳 Agent 工程实践各 <strong>4,000</strong> 元现金，最佳创新创意、最佳创作实践各 <strong>2,000</strong> 元现金，另有积分；最佳 AI 原生游戏创作工具获 DGX Spark 等实物，最佳 AI NPC 奖获 ROG 主机套装等，人气奖 <strong>5</strong> 名获周边与积分
   - [第<strong>三</strong>期赛题和<strong>两</strong>套评审标准均以 AI 游戏为对象。赛程分别列出报名 <strong>11.02</strong>–<strong>12.01</strong> <strong>12:00</strong>、作品提交 <strong>11.02</strong>–<strong>12.01</strong> <strong>18:00</strong>，正文第<strong>二</strong>步再次确认交稿时刻。](<https://mseo-ai-inf.ms.show/>)
   - [正式投稿表调用的本期状态接口显示 submission\_open 为 true。SUBMISSION 的 end 为 <strong>2026-12-01</strong>T<strong>18:00</strong>，REGISTRATION 的 end 为 <strong>2026-12-01</strong>T<strong>12:00</strong>，<strong>两</strong>字段均未带偏移。为在 <strong>18:00</strong> 准时结束展示，按魔搭中国站赛事受众采用 Asia/Shanghai（UTC+<strong>08:00</strong>）解释原时刻。](<https://mseo-ai-inf.ms.show/api/competition/status>)
   - [赛事建设方将最终作品链接和创作手记收在独立的作品提交入口。报名帖、报名激励、云算力试用各有独立用途。](<https://mseo-ai-inf.ms.show/submit>)
   - [魔搭主站活动编号 <strong>394</strong>。金额取独立官网本期奖项明细，现金按 <strong>15,000</strong>＋<strong>8,000</strong>＋<strong>5,000</strong>＋<strong>4,000</strong>＋<strong>4,000</strong>＋<strong>2,000</strong>＋<strong>2,000</strong> 元计算。](<https://www.modelscope.cn/events/394/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D>)
-- [爱奇艺「玩点新花样」AI 互动小应用征集赛 · 游戏方向](<https://aic.iqiyi.com/activity/ai-contest-2026>)　核实于 <strong>2026-11-27</strong>。创意佳作奖、参与奖，由游戏及其他征集方向共同参评
+- [爱奇艺「玩点新花样」AI 互动小应用征集赛 · 游戏方向](<https://aic.iqiyi.com/activity/ai-contest-2026>)　核实于 <strong>2026-11-28</strong>。创意佳作奖、参与奖，由游戏及其他征集方向共同参评
   - [本届活动页列游戏等<strong>四</strong>类方向和各档奖励。现金数额按全赛奖表计算。](<https://aic.iqiyi.com/activity/ai-contest-2026>)
   - [爱奇艺号投稿指南列明交件窗口、ZIP 格式和勾选活动的要求。](<https://aic.iqiyi.com/activity/campaign/assets/submission-guide-v6.html>)
   - [爱奇艺号互动小应用发布入口。](<https://creator.iqiyi.com/interactive-app/catalog/create>)
-- [Playground Game Makers Challenge](<https://www.gamesforchange.org/professional_service/playground-game-makers-challenge/>)　核实于 <strong>2026-11-27</strong>。大奖每名 <strong>15,000</strong> 美元现金，至多 <strong>3</strong> 名；亚军每名 <strong>5,000</strong> 美元现金，至多 <strong>6</strong> 名；评委选择奖每名 <strong>2,000</strong> 美元现金，正式规则至多 <strong>9</strong> 名，宣传页列 <strong>8</strong> 名；宣传页另列若干入围者获价值 <strong>500</strong> 美元的礼品卡或等值奖励
+- [Playground Game Makers Challenge](<https://www.gamesforchange.org/professional_service/playground-game-makers-challenge/>)　核实于 <strong>2026-11-28</strong>。大奖每名 <strong>15,000</strong> 美元现金，至多 <strong>3</strong> 名；亚军每名 <strong>5,000</strong> 美元现金，至多 <strong>6</strong> 名；评委选择奖每名 <strong>2,000</strong> 美元现金，正式规则至多 <strong>9</strong> 名，宣传页列 <strong>8</strong> 名；宣传页另列若干入围者获价值 <strong>500</strong> 美元的礼品卡或等值奖励
   - [赛事主页直接链接交作品表单，明确交稿为 <strong>12</strong> 月 <strong>6</strong> 日 <strong>23:59</strong> PT。兴趣表 <strong>12</strong> 月 <strong>3</strong> 日关闭。主页披露总奖品价值、礼品卡，以及参赛平台的地域访问要求。](<https://www.gamesforchange.org/professional_service/playground-game-makers-challenge/>)
   - [正式规则的 ENTRY PERIOD 明定 <strong>11</strong> 月 <strong>16</strong> 日至 <strong>12</strong> 月 <strong>6</strong> 日 <strong>23:59</strong> Pacific。按规则的最多 <strong>3</strong> 个大奖、<strong>6</strong> 个亚军、<strong>9</strong> 个评委奖计算，现金上限为 <strong>93,000</strong> 美元。](<https://www.gamesforchange.org/wp-content/uploads/2026/11/PlaygroundGameMakersChallenge_OfficialRules.pdf>)
   - [主办方的英文作品表单要求提交游戏资料，链接回正式规则。](<https://form.jotform.com/263127566368668>)
-- [AI Game jam <strong>2026</strong>（LaptopperTheGOAT）](<https://itch.io/jam/ai-game-jam-2026-yes-sir>)　核实于 <strong>2026-11-27</strong>。社群排名与公开荣誉
+- [AI Game jam <strong>2026</strong>（LaptopperTheGOAT）](<https://itch.io/jam/ai-game-jam-2026-yes-sir>)　核实于 <strong>2026-11-28</strong>。社群排名与公开荣誉
   - [主办条款要求实际使用 AI、制作新游戏并提交 EXE，奖项只写社群荣誉。itch.io 组件显示实际投稿起止及截止倒计时。](<https://itch.io/jam/ai-game-jam-2026-yes-sir>)
   - [查验当日平台在投列表标明此 Jam 为排名赛，含已收作品数和 UTC 截止 <strong>2026-12-31</strong>T<strong>18:43:39</strong>Z。](<https://itch.io/jams/in-progress?page=5>)
   - [公开作品页可复查本届已提交的游戏。](<https://itch.io/jam/ai-game-jam-2026-yes-sir/entries>)
-- [PWR Global Build Challenge · 第<strong>一</strong>季 Game Jam](<https://pwr.build/challenge>)　核实于 <strong>2026-11-27</strong>。综合冠军 <strong>1</strong> 名，<strong>1,000</strong> 美元现金。主办评审占 <strong>70%</strong>，社区票选占 <strong>30%</strong>
+- [PWR Global Build Challenge · 第<strong>一</strong>季 Game Jam](<https://pwr.build/challenge>)　核实于 <strong>2026-11-28</strong>。综合冠军 <strong>1</strong> 名，<strong>1,000</strong> 美元现金。主办评审占 <strong>70%</strong>，社区票选占 <strong>30%</strong>
   - [主办方提供第<strong>一</strong>季交稿入口，列明交付物、参赛地区、完整日程和评审方式。](<https://pwr.build/challenge>)
   - [正式规则第 <strong>3</strong> 节列出实际投稿窗口。<strong>11</strong> 月 <strong>25</strong> 日的修订记录将截止日从 <strong>12</strong> 月 <strong>31</strong> 日延至 <strong>2027</strong> 年 <strong>3</strong> 月 <strong>31</strong> 日。第 <strong>5</strong> 节列明参赛地区，第 <strong>7</strong>、<strong>8</strong> 节给出作品要求，第 <strong>12</strong> 节列明奖金。](<https://pwr.build/challenge/rules>)
-- [OpenGame Game Jam \#<strong>1</strong> · <strong>三</strong>项 AI 工具专项](<https://opengame.io/jam>)　核实于 <strong>2026-11-27</strong>。ElevenLabs 第<strong>一</strong>名获 <strong>6</strong> 个月 Scale，第<strong>二</strong>、<strong>三</strong>名各获 <strong>3</strong> 个月 Pro；fal <strong>三</strong>名获奖者各获约 <strong>1,666</strong> 美元服务额度；Meshy 前<strong>三</strong>名依次获 <strong>62,500</strong>、<strong>37,500</strong>、<strong>25,000</strong> 积分
+- [OpenGame Game Jam \#<strong>1</strong> · <strong>三</strong>项 AI 工具专项](<https://opengame.io/jam>)　核实于 <strong>2026-11-28</strong>。ElevenLabs 第<strong>一</strong>名获 <strong>6</strong> 个月 Scale，第<strong>二</strong>、<strong>三</strong>名各获 <strong>3</strong> 个月 Pro；fal <strong>三</strong>名获奖者各获约 <strong>1,666</strong> 美元服务额度；Meshy 前<strong>三</strong>名依次获 <strong>62,500</strong>、<strong>37,500</strong>、<strong>25,000</strong> 积分
   - [参赛页把<strong>三</strong>个 AI 工具奖列为独立可选的赞助赛道，并提供交稿入口。主赛另设 <strong>100,000</strong> 美元通用现金奖池。](<https://opengame.io/jam>)
   - [第 <strong>2</strong> 节规定 <strong>11</strong> 月 <strong>18</strong> 日开交、<strong>12</strong> 月 <strong>18</strong> 日 <strong>23:59</strong> PT 截止上传，第 <strong>5</strong> 节要求选择符合条件的专项。第 <strong>10</strong> 节列专项奖励和参与者福利，按官方各专项总值计算 <strong>9,888</strong> 美元，单个最高奖的统一美元价值未公开。](<https://opengame.io/rules>)
-- [Jamference: AI Game Jam Hack <strong>5</strong>](<https://itch.io/jam/jamference-ai-game-jam-hack-5>)　核实于 <strong>2026-11-27</strong> <strong>11:07:02</strong> 北京时间。主 Jam 参与者互评；Xorin 选出<strong>三</strong>件作品，现金分别为 <strong>50</strong>、<strong>30</strong>、<strong>20</strong> 美元
+- [Jamference: AI Game Jam Hack <strong>5</strong>](<https://itch.io/jam/jamference-ai-game-jam-hack-5>)　核实于 <strong>2026-11-28</strong> <strong>15:53:29</strong> 北京时间。主 Jam 参与者互评；Xorin 选出<strong>三</strong>件作品，现金分别为 <strong>50</strong>、<strong>30</strong>、<strong>20</strong> 美元
   - [AI 要求：Jamference is a game jam built around one idea: making games with AI, out in the open.](<https://itch.io/jam/jamference-ai-game-jam-hack-5>)
   - [游戏任务：Jamference is a game jam built around one idea: making games with AI, out in the open.](<https://itch.io/jam/jamference-ai-game-jam-hack-5>)
   - [投稿开始 <strong>2026-11-18</strong>T<strong>08:00:00</strong>Z；itch.io 投稿窗口起点 <strong>2026-11-18</strong>T<strong>08:00:00</strong>Z](<https://itch.io/jam/jamference-ai-game-jam-hack-5>)
@@ -373,13 +421,13 @@
   - [实际投稿组件的 UTC 窗口为 <strong>11</strong> 月 <strong>18</strong> 日 <strong>08:00</strong> 至 <strong>12</strong> 月 <strong>4</strong> 日 <strong>08:00，11</strong> 月 <strong>26</strong> 日已显示投稿倒计时。赞助奖按 <strong>50</strong>、<strong>30</strong>、<strong>20</strong> 美元发放，每位参赛者可领的 <strong>40</strong> 美元 Xorin 使用额度另计。](<https://itch.io/jam/jamference-ai-game-jam-hack-5>)
   - [<strong>11</strong> 月 <strong>26</strong> 日 itch.io 正在进行的 Game Jam 列表可查到本届赛事。列表随时间翻页，日常复核使用固定赛事页。](<https://itch.io/jams/in-progress?page=3>)
   - [主办方宣传页写 <strong>11</strong> 月 <strong>27</strong> 日 <strong>07:00</strong> UTC 开始、<strong>12</strong> 月 <strong>4</strong> 日 <strong>07:00</strong> UTC 截止，与实际入口的首日和截止时刻均有差异。<strong>两</strong>个官方页面均确认 Xorin 奖项和使用条件。](<https://jamference.com/>)
-- [Ultimate AI-Powered Game Jam \#<strong>8</strong>](<https://itch.io/jam/ultimate-ai-powered-game-jam-8>)　核实于 <strong>2026-11-27</strong> <strong>16:39:36</strong> 北京时间。参赛者互评排名，主办方明确无现金或实物奖品
+- [Ultimate AI-Powered Game Jam \#<strong>8</strong>](<https://itch.io/jam/ultimate-ai-powered-game-jam-8>)　核实于 <strong>2026-11-28</strong> <strong>15:53:29</strong> 北京时间。参赛者互评排名，主办方明确无现金或实物奖品
   - [AI 要求：Gen-AI Usage Required: You MUST use Generative AI tools (LLMs, image generators, music/audio generation, code assistants, etc.) for at least one major component of your project.](<https://itch.io/jam/ultimate-ai-powered-game-jam-8>)
   - [游戏任务：\# 🤖 Ultimate AI-Powered Game Jam \#<strong>8</strong>](<https://itch.io/jam/ultimate-ai-powered-game-jam-8>)
   - [投稿开始 <strong>2026-11-19</strong>T<strong>12:00:00</strong>Z；itch.io 投稿窗口起点 <strong>2026-11-19</strong>T<strong>12:00:00</strong>Z](<https://itch.io/jam/ultimate-ai-powered-game-jam-8>)
   - [投稿截止 <strong>2026-11-30</strong>T<strong>12:01:00</strong>Z；itch.io 投稿窗口终点 <strong>2026-11-30</strong>T<strong>12:01:00</strong>Z](<https://itch.io/jam/ultimate-ai-powered-game-jam-8>)
   - [主办方在投稿组件列明本届窗口。规则列出<strong>四</strong>种可交作品、<strong>两</strong>个可选主题与<strong>四</strong>项互评标准，奖项栏明确没有现金或实物奖品。](<https://itch.io/jam/ultimate-ai-powered-game-jam-8>)
-- [Generalist Gaming Agent](<https://www.kaggle.com/competitions/generalist-gaming-agent>)　核实于 <strong>2026-11-27</strong> <strong>16:39:36</strong> 北京时间。第 <strong>1</strong> 至第 <strong>5</strong> 名分别获 <strong>16,000</strong>、<strong>12,000</strong>、<strong>9,000</strong>、<strong>7,000</strong>、<strong>6,000</strong> 美元现金
+- [Generalist Gaming Agent](<https://www.kaggle.com/competitions/generalist-gaming-agent>)　核实于 <strong>2026-11-28</strong> <strong>15:53:29</strong> 北京时间。第 <strong>1</strong> 至第 <strong>5</strong> 名分别获 <strong>16,000</strong>、<strong>12,000</strong>、<strong>9,000</strong>、<strong>7,000</strong>、<strong>6,000</strong> 美元现金
   - [AI 要求：In this competition, you'll build one offline agent to play <strong>32</strong> browser games across <strong>10</strong> genres, from platformers and shooters to puzzles and racing.](<https://www.kaggle.com/competitions/generalist-gaming-agent/overview>)
   - [游戏任务：In this competition, you'll build one offline agent to play <strong>32</strong> browser games across <strong>10</strong> genres, from platformers and shooters to puzzles and racing.](<https://www.kaggle.com/competitions/generalist-gaming-agent/overview>)
   - [投稿开始 <strong>2026-11-23</strong>；November <strong>23</strong>, <strong>2026</strong> - Start Date.](<https://www.kaggle.com/competitions/generalist-gaming-agent/overview/timeline>)
@@ -393,15 +441,32 @@
   - [主办方列明<strong>十</strong>个主题、主办单位与投稿步骤。<strong>17:00</strong> 是激活码发放截止，官网问答另列作品可修改和提交至当天 <strong>24:00</strong>。](<https://awards.craft.qq.com/>)
   - [组委会官网指向本届作品提交问卷。](<https://wj.qq.com/s2/28760802/yo5j/>)
   - [游点灵站内本届活动编号 <strong>4</strong>，供发布游戏和提交已有作品。](<https://craft.qq.com/chat?tab=event-4>)
-- [EvoMeme Xmas Game Jam <strong>2026</strong>](<https://itch.io/jam/evomeme-xmas-game-jam-2026>)　核实于 <strong>2026-11-27</strong>。综合大奖、亚军、季军、创意奖、社区选择奖各 <strong>1</strong> 名，另选多名创作者展示。具体奖品及金额待主办方确认
+- [EvoMeme Xmas Game Jam <strong>2026</strong>](<https://itch.io/jam/evomeme-xmas-game-jam-2026>)　核实于 <strong>2026-11-28</strong>。综合大奖、亚军、季军、创意奖、社区选择奖各 <strong>1</strong> 名，另选多名创作者展示。具体奖品及金额待主办方确认
   - [主办方要求使用 EvoMeme 制作并公开游戏。赛程以 itch.io 投稿组件为准。组件标示的 UTC 时间换算为北京时间 <strong>11</strong> 月 <strong>27</strong> 日 <strong>00:00</strong> 至 <strong>12</strong> 月 <strong>15</strong> 日 <strong>23:59:59</strong>。](<https://itch.io/jam/evomeme-xmas-game-jam-2026>)
-- [<strong>首</strong>届锦衣黑客松「文脉新生」· AI 游戏赛道初筛](<https://weibo.com/ttarticle/p/show?id=2309405368408719097861>)　核实于 <strong>2026-11-27</strong>。每条赛道的<strong>一</strong>、<strong>二</strong>、<strong>三</strong>等奖分别为 <strong>15,000</strong>、<strong>10,000</strong>、<strong>5,000</strong> 元；另设美术、剧情、创意、高校团体奖及全场参与、幸运、赛后社媒运营奖
+- [网易星匣 · 第<strong>二</strong>届高校 AI GameJam](<https://www.virtualoverapp.com/cms/286841/activity1007200.html>)　核实于 <strong>2026-11-28</strong>。总赛道前<strong>三</strong>名分别为 <strong>1,500</strong>、<strong>1,200</strong>、<strong>800</strong> 元，另有 GPT Pro <strong>20</strong>×、<strong>5</strong>×、<strong>5</strong>× 和证书；五赛道优秀奖各获 <strong>500</strong> 元、GPT Plus 和官方证书；创意扶持奖为 GPT Plus ×<strong>10</strong>，感谢有你奖为周边 <strong>88</strong> 份。优秀创作者另有网易星匣平台实习机会
+  - [官方活动信息海报列预热报名、正式创作（<strong>11</strong> 月 <strong>27</strong> 日至 <strong>12</strong> 月 <strong>13</strong> 日）和评审与闭幕（<strong>12</strong> 月 <strong>14</strong> 至 <strong>25</strong> 日），并列出五赛道、Web 作品要求及参赛勾选方式。](<https://gz-vchar-pub.nosdn.127.net/677a2d76636861722d707562-55cfc/e4/1795487089400-z4gzxsoivfgz9bzn/info.png>)
+  - [官方直播预告写明 <strong>11</strong> 月 <strong>27</strong> 日 <strong>18:00</strong> 圆桌开题暨训练营开营。结合规则海报的首日揭题，采用该时刻作为正式比赛收录起点。](<https://gz-vchar-pub.nosdn.127.net/677a2d76636861722d707562-55cfc/e4/1795487650057-ivxvk90toxyuntjp/live.png>)
+  - [官方奖项海报逐项列出现金、工具和数量，总奖池为综合奖励。](<https://gz-vchar-pub.nosdn.127.net/677a2d76636861722d707562-55cfc/e4/1795171604124-spuofjh0h8b337fg/awards.png>)
+  - [<strong>11</strong> 月 <strong>27</strong> 日 <strong>10:56</strong> 活动目录计 <strong>72</strong> 件。目录起止为 <strong>11</strong> 月 <strong>24</strong> 日 <strong>00:00</strong> 至 <strong>12</strong> 月 <strong>20</strong> 日 <strong>23:59</strong>，涵盖预热与评审阶段。](<https://game.virtualoverapp.com/api/activity/detail?activityId=1007200>)
+  - [同次核验可见 <strong>69</strong> 件，均在开题前发布。列表能证明作品已关联活动，正式参评资格仍待主办方确认。](<https://game.virtualoverapp.com/api/activity/works?activityId=1007200&pageNum=1&pageSize=100&sort=latest&desc=true>)
+  - [主办方赛页提供现在参赛入口、开题直播、规则及奖项海报。](<https://www.virtualoverapp.com/cms/286841/activity1007200.html>)
+- [miwale Weekly AI Game Jam \#<strong>3</strong>](<https://itch.io/jam/miwale-weekly-ai-game-jam-3>)　核实于 <strong>2026-11-28</strong> <strong>15:53:29</strong> 北京时间。奖项设置待公布。
+  - [AI 要求：It's an AI jam, so yes, please use it somewhere.](<https://itch.io/jam/miwale-weekly-ai-game-jam-3>)
+  - [游戏任务：Build your game.](<https://itch.io/jam/miwale-weekly-ai-game-jam-3>)
+  - [投稿开始 <strong>2026-11-27</strong>T<strong>17:00:00</strong>Z；itch.io 投稿窗口起点 <strong>2026-11-27</strong>T<strong>17:00:00</strong>Z](<https://itch.io/jam/miwale-weekly-ai-game-jam-3>)
+  - [投稿截止 <strong>2026-11-29</strong>T<strong>17:00:00</strong>Z；itch.io 投稿窗口终点 <strong>2026-11-29</strong>T<strong>17:00:00</strong>Z](<https://itch.io/jam/miwale-weekly-ai-game-jam-3>)
+- [Games for Change Student Challenge Game Jam <strong>2026</strong>–<strong>2027</strong>](<https://itch.io/jam/g4c-student-challenge-game-jam-2026-2027>)　核实于 <strong>2026-11-28</strong> <strong>15:53:29</strong> 北京时间。奖项设置待公布。
+  - [AI 要求：You’ll need to include an AI disclosure.](<https://itch.io/jam/g4c-student-challenge-game-jam-2026-2027>)
+  - [游戏任务：Step <strong>1</strong>: Make your game here on itch.io during the jam.](<https://itch.io/jam/g4c-student-challenge-game-jam-2026-2027>)
+  - [投稿开始 <strong>2026-11-27</strong>T<strong>18:00:00</strong>Z；itch.io 投稿窗口起点 <strong>2026-11-27</strong>T<strong>18:00:00</strong>Z](<https://itch.io/jam/g4c-student-challenge-game-jam-2026-2027>)
+  - [投稿截止 <strong>2026-12-06</strong>T<strong>18:00:00</strong>Z；itch.io 投稿窗口终点 <strong>2026-12-06</strong>T<strong>18:00:00</strong>Z](<https://itch.io/jam/g4c-student-challenge-game-jam-2026-2027>)
+- [<strong>首</strong>届锦衣黑客松「文脉新生」· AI 游戏赛道初筛](<https://weibo.com/ttarticle/p/show?id=2309405368408719097861>)　核实于 <strong>2026-11-28</strong>。每条赛道的<strong>一</strong>、<strong>二</strong>、<strong>三</strong>等奖分别为 <strong>15,000</strong>、<strong>10,000</strong>、<strong>5,000</strong> 元；另设美术、剧情、创意、高校团体奖及全场参与、幸运、赛后社媒运营奖
   - [指导单位昌平区文化和旅游局发布的赛程列明初筛可交游戏原型，决赛另行命题和交件，两条赛道分别评奖。](<https://weibo.com/ttarticle/p/show?id=2309405368408719097861>)
   - [指定报名表设有选填的作品上传或链接栏，供初赛内部评审。表单标明 <strong>12</strong> 月 <strong>4</strong> 日 <strong>23:59</strong> 截止。](<https://dcn5fat59xet.feishu.cn/share/base/form/shrcnH8Vo651I5Lttgchwquqj8g>)
-- [网易星匣「秋收吧！」秋季游戏创作赛](<https://www.virtualoverapp.com/cms/286608/qiujisai.html>)　核实于 <strong>2026-11-27</strong>。金匣奖、银匣奖、铜匣奖、优秀作品及主题周赛奖励
+- [网易星匣「秋收吧！」秋季游戏创作赛](<https://www.virtualoverapp.com/cms/286608/qiujisai.html>)　核实于 <strong>2026-11-28</strong>。金匣奖、银匣奖、铜匣奖、优秀作品及主题周赛奖励
   - [活动官方规则海报给出作品首发条件、投稿标签、总榜奖池和分项奖励。](<https://lofter.lf127.net/fe_cms/file.36be8fcff6b4ddcda17f99c3e95254a6.png>)
   - [星匣活动 <strong>3007</strong> 处于进行中，活动结束时间对应北京时间 <strong>12</strong> 月 <strong>13</strong> 日 <strong>23:59</strong>；此处活动开始字段并未说明参赛标签首次开放时间。](<https://game.virtualoverapp.com/api/activity/detail?activityId=3007>)
-- [CodeCup <strong>2027</strong> · Tumbleweed](<https://www.codecup.nl/intro.php>)　核实于 <strong>2026-11-27</strong>。正式决赛冠军获奖，规则未注明形式或金额；赛后可向主办方申请参赛证书
+- [CodeCup <strong>2027</strong> · Tumbleweed](<https://www.codecup.nl/intro.php>)　核实于 <strong>2026-11-28</strong>。正式决赛冠军获奖，规则未注明形式或金额；赛后可向主办方申请参赛证书
   - [本届介绍给出已可使用的 My submissions 入口。官网列出阶段测试赛，未给出首次开放提交的确切日期。](<https://www.codecup.nl/intro.php>)
   - [注册与提交条款明确棋手程序截止时间为 <strong>2027</strong> 年 <strong>1</strong> 月 <strong>23</strong> 日 <strong>06:00</strong> UTC。规则区分正式赛与阶段测试赛，并明确决赛冠军获奖。](<https://www.codecup.nl/rules_competition.php>)
   - [组织方自述为荷兰国家信息学奥林匹克竞赛。](<https://www.codecup.nl/contact.php>)
@@ -417,17 +482,17 @@
 
 <details><summary>待核赛事线索 · <strong>1</strong> 条</summary>
 
-- [网易星匣 AI 游戏独立赛事（松江合作规则所指，待核）](<https://aiplaylab.cn/topics/songjiang-ai-genesis-2026/rules>)　松江赛事规则提到获奖者可另行报名星匣赛事，并写明独立奖金池。待星匣赛事方确认对应届次、作品收件入口及开放窗口。 已检查线索出处，待取得本届主办方的投稿规则或作品表。 最近检查于 <strong>2026-11-27</strong> <strong>16:39:36</strong> 北京时间。
+- [网易星匣 AI 游戏独立赛事（松江合作规则所指，待核）](<https://aiplaylab.cn/topics/songjiang-ai-genesis-2026/rules>)　松江赛事规则提到获奖者可另行报名星匣赛事，并写明独立奖金池。待星匣赛事方确认对应届次、作品收件入口及开放窗口。 已检查线索出处，待取得本届主办方的投稿规则或作品表。 最近检查于 <strong>2026-11-28</strong> <strong>15:53:29</strong> 北京时间。
   - [第<strong>十二</strong>节给出合作赛事奖金池人民币 <strong>10</strong> <strong>万</strong>元，并指明报名、评审、发奖独立，具体参加条件和时间以星匣正式规则为准。](<https://aiplaylab.cn/topics/songjiang-ai-genesis-2026/rules>)
 
 </details>
 
-<details><summary>来源检查 · <strong>96</strong> 项，<strong>3</strong> 项待复核</summary>
+<details><summary>来源检查 · <strong>96</strong> 项，<strong>2</strong> 项待复核</summary>
 
 - [Kaggle](<https://www.kaggle.com/competitions>)　已检查　活动列表「平台精选」检出 <strong>5</strong> 个待核验项目
-- [Kaggle](<https://www.kaggle.com/competitions>)　已检查　活动列表「game」检出 <strong>11</strong> 个待核验项目
 - [Kaggle](<https://www.kaggle.com/competitions>)　已检查　活动列表「agents」检出 <strong>1</strong> 个待核验项目
 - [Kaggle](<https://www.kaggle.com/competitions>)　已检查　活动列表「chess」检出 <strong>0</strong> 个待核验项目
+- [Kaggle](<https://www.kaggle.com/competitions>)　已检查　活动列表「game」检出 <strong>11</strong> 个待核验项目
 - [Kaggle](<https://www.kaggle.com/competitions>)　已检查　正文核验 <strong>5/5</strong> 个关键词候选，轮查 <strong>8/8</strong> 个其他项目
 - [Kaggle](<https://www.kaggle.com/competitions/generalist-gaming-agent>)　已检查　已复核 Generalist Gaming Agent（open）
 - [Kaggle](<https://www.kaggle.com/competitions/marl-1d-arena-ai>)　已检查　候选缺少明确的投稿起始或截止日期
@@ -444,23 +509,23 @@
 - [Kaggle](<https://www.kaggle.com/competitions/2-of-the-game-sales-competition>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - [Kaggle](<https://www.kaggle.com/competitions/5-of-the-game-sales-competition>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - [Kaggle](<https://www.kaggle.com/competitions/4-of-the-game-sales-competition>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jams>)　已检查　官方列表检出 <strong>388</strong> 个新候选，另复核已知赛事
-- [itch.io](<https://itch.io/jams>)　已检查　正文核验 <strong>14/14</strong> 个关键词候选，轮查 <strong>12/374</strong> 个其他项目
-- [itch.io](<https://itch.io/jam/miwale-weekly-ai-game-jam-3>)　已检查　已复核 miwale Weekly AI Game Jam \#<strong>3</strong>（upcoming）
+- [itch.io](<https://itch.io/jams>)　已检查　官方列表检出 <strong>384</strong> 个新候选，另复核已知赛事
+- [itch.io](<https://itch.io/jams>)　已检查　正文核验 <strong>13/13</strong> 个关键词候选，轮查 <strong>12/371</strong> 个其他项目
+- [itch.io](<https://itch.io/jam/miwale-weekly-ai-game-jam-3>)　已检查　已复核 miwale Weekly AI Game Jam \#<strong>3</strong>（open）
 - [itch.io](<https://itch.io/jam/slapjam-ai-3>)　已检查　已复核 Slapjam \#<strong>3</strong>（upcoming）
-- [itch.io](<https://itch.io/jam/jamference-ai-game-jam-hack-5>)　待复核　赛事详情读取失败（HTTP <strong>429</strong>）
+- [itch.io](<https://itch.io/jam/jamference-ai-game-jam-hack-5>)　已检查　已复核 Jamference: AI Game Jam Hack <strong>5</strong>（open）
 - [itch.io](<https://itch.io/jam/cozy-ai-2d-sandbox-0-tools>)　已检查　已复核 Cozy AI <strong>2</strong>D Sandbox ($<strong>0</strong> Tools)（upcoming）
 - [itch.io](<https://itch.io/jam/solo-ai-beginners-jam-feedback-learn>)　已检查　已复核 \[Registration Closed\]Solo AI Beginners Jam - Feedback &amp; Learn（upcoming）
 - [itch.io](<https://itch.io/jam/ai-jam-6>)　已检查　已复核 AI Browser Game Jam <strong>6</strong>（upcoming）
 - [itch.io](<https://itch.io/jam/ultimate-ai-powered-game-jam-8>)　已检查　已复核 Ultimate AI-Powered Game Jam \#<strong>8</strong>（open）
-- [itch.io](<https://itch.io/jam/g4c-student-challenge-game-jam-2026-2027>)　已检查　已复核 Games for Change Student Challenge Game Jam <strong>2026</strong>–<strong>2027</strong>（upcoming）
-- [itch.io](<https://itch.io/jam/gta-6-jam>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/g4c-student-challenge-game-jam-2026-2027>)　已检查　已复核 Games for Change Student Challenge Game Jam <strong>2026</strong>–<strong>2027</strong>（open）
+- [itch.io](<https://itch.io/jam/ultimate-ai-powered-game-jam-9>)　已检查　已复核 Ultimate AI-Powered Game Jam \#<strong>9</strong>（upcoming）
 - [itch.io](<https://itch.io/jam/transmedia-jam-1>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - [itch.io](<https://itch.io/jam/all-tools-allowed-4>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - [itch.io](<https://itch.io/jam/honest-ai-jam>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/gta-6-jam>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - [itch.io](<https://itch.io/jam/gpr340-26>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - [itch.io](<https://itch.io/jam/gamejamcrisis-2026>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/ultimate-ai-powered-game-jam-9>)　已检查　已发现 Ultimate AI-Powered Game Jam \#<strong>9</strong>（upcoming）
 - [itch.io](<https://itch.io/jam/howljam>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - [itch.io](<https://itch.io/jam/the-travelling-agent-2>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - [itch.io](<https://itch.io/jam/usecases-on-artificial-intelligence>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
@@ -468,18 +533,18 @@
 - [itch.io](<https://itch.io/jam/the-travelling-agent-3>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - [itch.io](<https://itch.io/jam/the-travelling-agent-4>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - [itch.io](<https://itch.io/jam/the-travelling-agent-5>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/tarkhun-o-jam-1>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/teen-writing-jam-1>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/teranga-game-jam>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/tf26>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/the-alt-game-jam>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/the-best-game-of-the-year>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/the-big-gay-comic-jam>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/the-cristianghostaldi-ripoffs-game-jam-360>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/the-everthing-jam>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/the-eye-jam3>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/the-grey-jam-01>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
-- [itch.io](<https://itch.io/jam/the-mfg-gamblers-jam>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/furries>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/game-changers-coalition-bolivia-game-jam>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/game-dev-linz-jku-games-winter-jam-2026>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/game-dev-vc-1000-hour-jam>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/game-jam-95>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/game-jam-ba-2026-3ra-edicion>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/game-jam-code-4>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/game-off-2026>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/gamedevs-against-cancer-2027-01-january>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/gamedevs-against-cancer-2027-02-february>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/gamedevtv-holiday-jam-2026>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
+- [itch.io](<https://itch.io/jam/gamelike-jam-012>)　已检查　候选正文未同时证实游戏任务及核心 AI 要求或专门赛道
 - [AIcrowd](<https://www.aicrowd.com/challenges>)　已检查　官方列表检出 <strong>8</strong> 个新候选，另复核已知赛事
 - [AIcrowd](<https://www.aicrowd.com/challenges>)　已检查　正文核验 <strong>1/1</strong> 个关键词候选，轮查 <strong>7/7</strong> 个其他项目
 - [AIcrowd](<https://www.aicrowd.com/challenges/global-chess-challenge-2025>)　已检查　候选缺少明确的投稿起始或截止日期
@@ -496,7 +561,7 @@
 - [网易星匣「秋收吧！」秋季游戏创作赛](<https://game.virtualoverapp.com/api/activity/detail?activityId=3007>)　已检查　已核对官方条款
 - [网易星匣 · 第<strong>二</strong>届高校 AI GameJam](<https://www.virtualoverapp.com/cms/286841/activity1007200.html>)　已检查　已核对官方条款
 - [<strong>首</strong>届锦衣黑客松「文脉新生」· AI 游戏赛道初筛](<https://weibo.com/ttarticle/p/show?id=2309405368408719097861>)　已检查　已核对官方条款
-- [腾讯游点灵 · <strong>2026</strong> 全国 AI 游戏创作大赛](<https://awards.craft.qq.com/rule.html>)　已检查　已核对官方条款
+- [腾讯游点灵 · <strong>2026</strong> 全国 AI 游戏创作大赛](<https://awards.craft.qq.com/rule.html>)　待复核　暂时无法访问，保留上次核实日期（fetch failed）
 - [EvoMeme Xmas Game Jam <strong>2026</strong>](<https://itch.io/jam/evomeme-xmas-game-jam-2026>)　已检查　已核对官方条款
 - [魔搭 AI+∞ 开发者创作大赛第<strong>三</strong>期：AI 造游戏](<https://mseo-ai-inf.ms.show/>)　已检查　已核对官方条款
 - [Jamference: AI Game Jam Hack <strong>5</strong>](<https://itch.io/jam/jamference-ai-game-jam-hack-5>)　已检查　已核对官方条款
@@ -510,14 +575,14 @@
 - [The Chroma Awards Season <strong>2</strong> · 游戏分部](<https://chromaawards.com/terms>)　已检查　已核对官方条款
 - [OpenGame Game Jam \#<strong>1</strong> · <strong>三</strong>项 AI 工具专项](<https://opengame.io/rules>)　已检查　已核对官方条款
 - [AI Game jam <strong>2026</strong>（LaptopperTheGOAT）](<https://itch.io/jam/ai-game-jam-2026-yes-sir>)　已检查　已核对官方条款
-- [Ultimate AI-Powered Game Jam \#<strong>8</strong>](<https://itch.io/jam/ultimate-ai-powered-game-jam-8>)　待复核　暂时无法访问，保留上次核实日期（HTTP <strong>429</strong>）
-- [魔搭社区活动目录](<https://modelscope.cn/events>)　已检查　发现 <strong>1</strong> 条相关公告，目录 <strong>34/34</strong>，检查第 <strong>1</strong>、<strong>2</strong> 页
+- [Ultimate AI-Powered Game Jam \#<strong>8</strong>](<https://itch.io/jam/ultimate-ai-powered-game-jam-8>)　已检查　已核对官方条款
+- [魔搭社区活动目录](<https://modelscope.cn/events>)　已检查　发现 <strong>1</strong> 条相关公告，目录 <strong>35/35</strong>，检查第 <strong>1</strong>、<strong>2</strong> 页
 - [腾讯游点灵官方赛事目录](<https://craft.qq.com/api/webapi/Competition/List>)　已检查　发现 <strong>1</strong> 条相关公告，轮查候选 <strong>1/1</strong>
-- [网易星匣官方活动目录](<https://game.virtualoverapp.com/api/activity/ongoing>)　待复核　发现 <strong>3</strong> 条相关公告，轮查候选 <strong>3/3，2</strong> 处待复核：秋收吧！星匣 秋季赛（未识别星匣规则正文（可能为海报或脚本），请复核来源结构）、秋收吧！星匣 秋季赛（fetch failed）
+- [网易星匣官方活动目录](<https://game.virtualoverapp.com/api/activity/ongoing>)　待复核　发现 <strong>3</strong> 条相关公告，轮查候选 <strong>3/3，1</strong> 处待复核：秋收吧！星匣 秋季赛（未识别星匣规则正文（可能为海报或脚本），请复核来源结构）
 - [腾讯开悟赛事中心](<https://tencentarena.com/aiarena/zh/match>)　已检查　发现 <strong>0</strong> 条相关公告，轮查候选 <strong>0/0</strong>
 - [爱玩 AI 公开比赛](<https://aiplaylab.cn/competitions>)　已检查　发现 <strong>1</strong> 条相关公告
 - [网易游戏学堂活动](<https://game.academy.163.com/activity>)　已检查　发现 <strong>0</strong> 条相关公告，进行中活动 <strong>1/1</strong>，第 <strong>1/1</strong> 页
-- [黑<strong>123</strong>游戏赛事目录](<https://hack123.henryht.sh/topic/gaming>)　已检查　发现 <strong>4</strong> 条相关公告
+- [黑<strong>123</strong>游戏赛事目录](<https://hack123.henryht.sh/topic/gaming>)　已检查　发现 <strong>3</strong> 条相关公告
 - [Games for Change 主办项目](<https://www.gamesforchange.org/>)　已检查　发现 <strong>1</strong> 条相关公告
 - [网易星匣 AI 游戏独立赛事（松江合作规则所指，待核）](<https://aiplaylab.cn/topics/songjiang-ai-genesis-2026/rules>)　已检查　已检查线索出处，待取得本届主办方的投稿规则或作品表。
 
