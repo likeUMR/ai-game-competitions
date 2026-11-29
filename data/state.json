@@ -163,7 +163,7 @@
           "note": "官方奖项：USD 50,000 / 1st Place - $16,000 / 1st Place - $16,000"
         }
       ],
-      "lastVerified": "2026-11-29T12:38:27.382Z",
+      "lastVerified": "2026-11-29T13:54:04.697Z",
       "status": "open",
       "reviewReason": null
     },
@@ -197,7 +197,7 @@
           "note": "投稿截止 2026-11-29T17:00:00Z；itch.io 投稿窗口终点 2026-11-29T17:00:00Z"
         }
       ],
-      "lastVerified": "2026-11-29T12:38:27.382Z",
+      "lastVerified": "2026-11-29T13:54:04.697Z",
       "status": "open",
       "reviewReason": null
     },
@@ -241,7 +241,7 @@
           "note": "官方奖项：$500 USD cash prize pool / 1st place: $150 / 1st place: $150"
         }
       ],
-      "lastVerified": "2026-11-29T12:38:27.382Z",
+      "lastVerified": "2026-11-29T13:54:04.697Z",
       "status": "open",
       "reviewReason": null
     },
@@ -281,7 +281,7 @@
           "note": "官方奖项：Bonus prizes: $100 from Xorin"
         }
       ],
-      "lastVerified": "2026-11-29T12:38:27.382Z",
+      "lastVerified": "2026-11-29T13:54:04.697Z",
       "status": "open",
       "reviewReason": null
     },
@@ -315,7 +315,7 @@
           "note": "投稿截止 2026-12-07T19:59:00Z；itch.io 投稿窗口终点 2026-12-07T19:59:00Z"
         }
       ],
-      "lastVerified": "2026-11-29T12:38:27.382Z",
+      "lastVerified": "2026-11-29T13:54:04.697Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -353,7 +353,7 @@
           "note": "主办方在标题中标明报名已关闭，投稿窗口按官方投稿日期显示"
         }
       ],
-      "lastVerified": "2026-11-29T12:38:27.382Z",
+      "lastVerified": "2026-11-29T13:54:04.697Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -387,7 +387,7 @@
           "note": "投稿截止 2027-01-04T04:00:00Z；itch.io 投稿窗口终点 2027-01-04T04:00:00Z"
         }
       ],
-      "lastVerified": "2026-11-29T12:38:27.382Z",
+      "lastVerified": "2026-11-29T13:54:04.697Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -421,7 +421,7 @@
           "note": "投稿截止 2026-11-30T12:01:00Z；itch.io 投稿窗口终点 2026-11-30T12:01:00Z"
         }
       ],
-      "lastVerified": "2026-11-29T12:38:27.382Z",
+      "lastVerified": "2026-11-29T13:54:04.697Z",
       "status": "open",
       "reviewReason": null
     },
@@ -459,7 +459,7 @@
           "note": "投稿窗口已核实，游戏任务与核心 AI 要求或独立赛道仍待复核"
         }
       ],
-      "lastVerified": "2026-11-29T12:38:27.382Z",
+      "lastVerified": "2026-11-29T13:54:04.697Z",
       "status": "review",
       "reviewReason": "投稿窗口已核实，游戏任务与核心 AI 要求或独立赛道仍待复核"
     },
@@ -481,7 +481,7 @@
           "note": "The objective of this competition is to design and train an autonomous tactical combat agent for MARL-1D, a discrete 1D tactical multi-agent environment inspired by classic turn-based RPG mechanics."
         }
       ],
-      "lastVerified": "2026-11-29T12:38:27.382Z",
+      "lastVerified": "2026-11-29T13:54:04.697Z",
       "status": "review",
       "reviewReason": "候选缺少明确的投稿起始或截止日期"
     },
@@ -507,7 +507,7 @@
           "note": "The Global Chess Challenge uses chess as a clean, rigorous testbed for studying reasoning in language models."
         }
       ],
-      "lastVerified": "2026-11-29T12:38:27.382Z",
+      "lastVerified": "2026-11-29T13:54:04.697Z",
       "status": "review",
       "reviewReason": "候选缺少明确的投稿起始或截止日期"
     },
@@ -541,7 +541,7 @@
           "note": "投稿截止 2026-12-14T12:00:00Z；itch.io 投稿窗口终点 2026-12-14T12:00:00Z"
         }
       ],
-      "lastVerified": "2026-11-29T12:38:27.382Z",
+      "lastVerified": "2026-11-29T13:54:04.697Z",
       "status": "upcoming",
       "reviewReason": null
     }
@@ -563,9 +563,9 @@
         }
       ],
       "firstSeen": "2026-11-27",
-      "checkedAt": "2026-11-29T12:38:27.382Z",
+      "checkedAt": "2026-11-29T13:54:04.697Z",
       "reason": "已检查线索出处，待取得本届主办方的投稿规则或作品表。"
     }
   ],
-  "leadsCheckedAt": "2026-11-29T12:38:27.382Z"
+  "leadsCheckedAt": "2026-11-29T13:54:04.697Z"
 }
