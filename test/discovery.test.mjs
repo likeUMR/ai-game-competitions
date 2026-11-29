@@ -78,6 +78,8 @@ test("title, sidebar, tool permission, declaration, or registration dates alone 
     ["ai-title", "<p>Build a playable game. All engines welcome.</p>"],
     ["ai-optional", "<p>Build a game with AI tools if you want.</p><p>AI is optional.</p>"],
     ["ai-disclose", "<p>This is a game jam. Submit a playable game.</p><p>You must disclose any AI tools used.</p>"],
+    ["ai-disclosure-only", "<p>Join our student game jam. Submit a playable game.</p><p>Every team needs a release form. You need to include an AI disclosure even if no AI was used.</p>"],
+    ["ai-policy-only", "<p>Welcome to our game jam. Build a game with an AI-use statement attached.</p><p>All entries must include a generative AI usage declaration.</p>"],
     ["ai-prohibited", "<p>Join this game jam.</p><p>You must not use generative AI.</p>"],
     ["ai-irrelevant", "<p>Use AI to classify urban air quality. Model the best policy.</p>"],
     ["ai-registration", `<p>${goal}</p>`, "Registration open from"],
@@ -108,6 +110,10 @@ test("dedicated tracks qualify a game jam while disjoint tracks and mere AI reso
   assert.deepEqual(relevance(["All entries must use generative AI.", "Gaming Track", "Make a playable game."]).tracks, ["Gaming Track"]);
   assert.equal(relevance(["Create an AI model for hospital care.", "For example, you can build a game with AI tools."]), null);
   assert.equal(relevance(["Join this game jam.", "You must credit the AI and list all tools used."]), null);
+  assert.equal(relevance(["All teams must include an AI tools disclosure.", "Gaming Track", "Make a playable game."]), null);
+  assert.equal(relevance(["Submit a playable game.", "Entries must include an AI-generated content declaration."]), null);
+  const realRule = "You must include an AI opponent in your game and an AI disclosure in the submission form.";
+  assert.equal(relevance(["Join this game jam.", realRule]).ai, realRule);
   assert.ok(relevance(["Submit a playable game.", "You must use generative AI. Entries made without AI are not eligible."]));
   const named = ["Create a playable game.", "All eligible games must be created using StudioCat."];
   assert.ok(relevance([...named, "AI-Powered Creation: make experiences with StudioCat."]));
@@ -281,6 +287,7 @@ test("a verified new deadline is passed for a known event whose core AI requirem
   const {records} = await discover({now, previous, fetchImpl});
   assert.equal(records[0].status, "review");
   assert.equal(records[0].submissionEnd, "2026-12-02T18:00:00Z");
+  assert.match(records[0].reviewReason, /核心 AI/);
   assert.ok(records[0].evidence.some(item => item.note.includes("待复核")));
 });
 

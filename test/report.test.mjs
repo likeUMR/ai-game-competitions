@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import {elements, parseHtml, textOf} from "../lib/adapters/html.mjs";
+import {byClass, elements, parseHtml, textOf} from "../lib/adapters/html.mjs";
 import {renderHtml, renderMarkdown} from "../lib/report.mjs";
 
 const first = {
@@ -50,28 +50,76 @@ for (const period of [undefined, week]) {
     assert.match(textOf(section), /具体赛道 未公布/);
     if (period) assert.match(textOf(section), /2026-11-23 to 2026-11-29 · 截至 2026-11-26 11:00/);
     const markdown = renderMarkdown(snapshot, period);
-    assert.equal((markdown.match(/^<strong>[123]<\/strong>\. /gm) || []).length, 6);
+    assert.equal((markdown.match(/^[123]\. /gm) || []).length, 6);
     assert.ok(markdown.includes(`[官方发布页](<${first.url}>)`));
-    assert.ok(markdown.includes("<strong>12,500.50</strong>"));
+    assert.ok(markdown.includes("USD <strong>12,500.50</strong>〔1/1〕"));
+    assert.ok(markdown.includes("2026-10-01〔已开始 56 天〕"));
+    assert.ok(markdown.includes("2026-11-27 07:59:59 北京时间〔1 天后截止〕"));
   });
 }
 
-test("numeric emphasis applies to visible text only, including fullwidth digits, Chinese ordinals and source notes", () => {
-  const tree = parseHtml(renderHtml(snapshot, week));
-  const body = [...elements(tree, node => node.tag === "body")][0];
-  const numbers = [];
-  function visit(node, emphasized = false) {
-    const active = emphasized || node.attrs.class === "report-number";
+test("only the two primary amounts are blue; other numbers, including breakdowns, links and badges, are black", () => {
+  const mixed = {...first, prizePool: "总值 20,500 美元，现金分项 17,500 美元", topPrize: "1st place: $150，另有 3 张券"};
+  const issue = {...snapshot, open: [mixed, last]};
+  const html = renderHtml(issue, week);
+  const tree = parseHtml(html);
+  const [body] = elements(tree, node => node.tag === "body");
+  const amounts = [...byClass(body, "prize-amount")];
+  assert.deepEqual(amounts.map(textOf), ["20,500", "150"]);
+  for (const node of amounts) assert.match(node.attrs.style, /color:#1d4ed8;/);
+  const [prize, dates] = byClass(body, "report-point");
+  assert.match(textOf(prize), /20,500 美元 1\/1，现金分项 17,500 美元/);
+  assert.match(textOf(prize), /1st place: \$150 1\/1，另有 3 张券/);
+  assert.deepEqual([...byClass(dates, "report-tag")].map(textOf), ["已开始 56 天", "1 天后截止"]);
+  function checkColors(node, parentColor) {
+    const color = node.attrs.style?.match(/(?:^|;)color:([^;]+)/)?.[1] || parentColor;
     for (const child of node.children) {
-      if (typeof child !== "string") visit(child, active);
-      else if (active) numbers.push(child);
-      else assert.doesNotMatch(child, /\p{Nd}/u);
+      if (typeof child !== "string") checkColors(child, color);
+      else if (/\p{Nd}/u.test(child) && !amounts.includes(node)) assert.equal(color, "#000", child);
     }
   }
-  visit(body);
-  for (const value of ["２", "12,500.50", "70%", "07:59:59", "二", "十二", "429"]) assert.ok(numbers.includes(value), value);
-  assert.match(renderHtml(snapshot), /&lt;Round <strong/);
+  checkColors(body);
+  assert.match(html, /&lt;Round <span/);
   assert.match(textOf(body), /\{\{points\}\}/);
+  assert.doesNotMatch(renderMarkdown(issue), /<strong>(?:17,500|70%|429|1)<\/strong>/);
+});
+
+test("rank labels follow their own amount and currency, with separate denominators and ties in both editions", () => {
+  const records = [
+    {...first, id: "a", prizePool: "USD 10,000", topPrize: "人民币 1,000 元"},
+    {...first, id: "b", prizePool: "人民币 20,000 元", topPrize: "USD 500"},
+    {...first, id: "c", prizePool: null, topPrize: "500 美元"},
+    {...first, id: "d", prizePool: 0, topPrize: null}
+  ];
+  for (const period of [undefined, week]) {
+    const issue = {...snapshot, open: records};
+    const points = [...byClass(parseHtml(renderHtml(issue, period)), "report-point")];
+    const expected = [["1/3", "3/3"], ["2/3", "1/3"], ["1/3"], ["3/3"]];
+    records.forEach((record, index) => {
+      const tags = [...byClass(points[index * 3], "report-tag")];
+      assert.deepEqual(tags.map(textOf), expected[index]);
+      for (const tag of tags) assert.match(tag.attrs.title, /本期(?:总奖金|最高单项奖金)第 \d 名，共 3 场参评/);
+    });
+    const markdown = renderMarkdown(issue, period);
+    assert.ok(markdown.includes("人民币 <strong>20,000</strong> 元〔2/3〕"));
+    assert.ok(markdown.includes("总奖金　未公布　｜　最高单项奖金　<strong>500</strong> 美元〔1/3〕"));
+  }
+});
+
+test("date tags use the edition's Beijing calendar day for date-only and offset timestamps", () => {
+  const issue = {...snapshot, asOf: "2026-12-31T16:02:00Z", date: "2027-01-01"};
+  for (const [start, end, tags] of [
+    ["2026-12-31T15:59:59Z", "2026-12-31T18:30:00Z", ["已开始 1 天", "今天截止"]],
+    ["2026-12-31T08:01:00-08:00", "2027-01-02", ["今天开始", "1 天后截止"]],
+    [null, "2027-01-01", ["今天截止"]],
+    ["2027-01-01", null, ["今天开始"]],
+    [null, null, []]
+  ]) {
+    const single = {...issue, open: [{...first, submissionStart: start, submissionEnd: end}]};
+    const [, dates] = byClass(parseHtml(renderHtml(single, week)), "report-point");
+    assert.deepEqual([...byClass(dates, "report-tag")].map(textOf), tags);
+    for (const tag of tags) assert.ok(renderMarkdown(single, week).includes(`〔${tag}〕`));
+  }
 });
 
 test("an empty edition keeps its timestamp and pending leads outside the verified event list", () => {

@@ -3,6 +3,7 @@ import test from "node:test";
 import {findAnnouncements} from "../lib/announcements.mjs";
 import {cleanRecord, eligibility} from "../lib/catalog.mjs";
 import {chinaDate, elapsed, gameScope, submissionDays} from "../lib/domestic-evidence.mjs";
+import {buildSnapshot} from "../scripts/daily.mjs";
 
 const now = new Date("2026-11-27T04:00:00Z");
 const ms = "https://modelscope.cn/api/v1/dolphin/races";
@@ -34,7 +35,7 @@ function harness(handler = () => undefined) {
     if (value === undefined) return new Response("unknown fixture URL", {status: 404});
     return typeof value === "string" ? new Response(value) : Response.json(value);
   };
-  return {calls, run: (instant = now) => findAnnouncements(fetchImpl, {now: instant})};
+  return {calls, fetchImpl, run: (instant = now) => findAnnouncements(fetchImpl, {now: instant})};
 }
 
 function race(Id, Title, lines = [], extra = {}) {
@@ -80,6 +81,117 @@ test("ModelScope reads a game track from the rich rules, retains only independen
   ]);
   assert.match(result.leads[0].note, /游戏开发.*生成式 AI/);
   assert.ok(result.leads.every(item => !("submissionEnd" in item)));
+});
+
+const portal = "https://modelscope.cn/active/winter-lab";
+const studio = "https://winter-lab.ms.show";
+const studioStatus = `${studio}/api/competition/status`;
+const studioEdition = `${studio}/editions/73`;
+const series = "冬季创作挑战赛";
+const theme = "AI 做游戏";
+const modelscopeNow = new Date("2031-01-03T07:00:00Z");
+const workPeriod = {key: "SUBMISSION", start: "2030-12-28T09:30", end: "2031-01-03T17:15"};
+const signupPeriod = {key: "REGISTRATION", start: "2030-12-20T12:00", end: "2031-01-03T10:00"};
+const printedWork = "<p><span>作品提交</span><span>12.28 – 01.03 17:15</span></p>";
+function studioRules({edition = "第十二期", topic = theme, brief = "使用 AI 完成一款原创、可运行、可公开试玩的游戏作品。",
+  window = printedWork, form = "/submit", rules = "<p>允许使用 AI 生成素材及开源资源，但须披露素材来源。</p>"} = {}) {
+  return `<title>${series}</title><section id="sec-challenge"><h2>本期赛题</h2><p>${edition}主题</p><h3>${topic} /「冬季挑战」</h3>
+    <p>${brief}</p><h3>灵感库</h3><p>必须使用 AI 创作一款小游戏。</p></section><section id="sec-rules">${rules}</section>
+    <section id="sec-howtoplay"><h2>比赛日程</h2><p>报名12.20 – 01.03 10:00</p>${window}
+    <p>作品评审01.04 – 01.10 11:00</p><a href="${form}">提交作品 →</a></section>`;
+}
+function modelscopeFixture({row = {}, frame = `<iframe src="${studio}/"></iframe>`, live = studioRules(), pinned = live, status = {}, response} = {}) {
+  const entry = race(7185, `${series}第十二期｜${theme}`, ["本期邀请开发者用 AI 创作一款原创游戏。"], {
+    SignUpUrl: portal, SignUpStart: Date.parse(`${signupPeriod.start}+08:00`) / 1000,
+    RegistrationDeadline: Date.parse(`${signupPeriod.end}+08:00`) / 1000, OrganizerInfo: [{Name: "魔搭社区"}], ...row});
+  return harness(url => {
+    if (url === ms) return msList([entry]);
+    if (url === portal) return `<title>${series}</title>${frame}`;
+    if (url === `${studio}/`) return live;
+    if (url === studioEdition) return pinned;
+    if (url === studioStatus) return response ?? {success: true, data: {current_edition_id: 73, current_phase: "REGISTRATION",
+      registration_open: false, submission_open: true, phase_schedule: [signupPeriod, workPeriod], ...status}};
+  });
+}
+
+test("ModelScope promotes an unseen cross-year edition through buildSnapshot with no seeds, watchlist or history", async () => {
+  const mock = modelscopeFixture();
+  const {snapshot} = await buildSnapshot({curated: [], watchlist: [], state: {}, now: modelscopeNow, fetchImpl: mock.fetchImpl,
+    discoverImpl: async () => ({records: [], observations: []})});
+  assert.equal(snapshot.open.length, 1);
+  assert.deepEqual(snapshot.leads, []);
+  const [record] = snapshot.open;
+  assert.deepEqual(record, cleanRecord(record));
+  assert.equal(record.id, "modelscope:7185");
+  assert.equal(record.url, "https://modelscope.cn/events/7185");
+  assert.equal(record.aliases, undefined);
+  assert.match(record.summary, /可公开试玩的游戏作品/);
+  assert.equal(record.submissionStart, "2030-12-28T09:30:00+08:00");
+  assert.equal(record.submissionEnd, "2031-01-03T17:15:00+08:00");
+  assert.equal(record.lastVerified, modelscopeNow.toISOString());
+  assert.equal(record.prizePool, null);
+  assert.match(record.submissionNote, /作品提交.*17:15.*北京时间推定/);
+  assert.ok(record.evidence.some(item => item.url === studioEdition && item.note.includes("第十二期")));
+  assert.ok(record.evidence.some(item => item.url === studioStatus && item.note.includes("SUBMISSION")));
+  assert.equal(eligibility(record, new Date("2031-01-03T09:15:00Z")), "closed");
+  assert.deepEqual(mock.calls.filter(call => call.url === portal || call.url.startsWith(studio)).map(({url, method}) => [url, method]),
+    [portal, `${studio}/`, studioStatus, studioEdition].map(url => [url, "GET"]));
+  const zoned = {...workPeriod, start: "2030-12-28T01:30Z", end: "2031-01-03T09:15Z"};
+  const {leads} = await modelscopeFixture({row: {SignUpStart: null}, status: {phase_schedule: [zoned]}}).run(modelscopeNow);
+  assert.equal(leads[0].record.submissionEnd, record.submissionEnd);
+});
+
+test("ModelScope retains leads when work hours, edition, AI game rules, or submission switch cannot be verified independently", async () => {
+  for (const [name, patch, instant] of [
+    ["registration schedule only", {live: studioRules({window: ""})}],
+    ["registration API only", {status: {registration_open: true, phase_schedule: [signupPeriod]}}],
+    ["closed for works", {status: {registration_open: true, submission_open: false}}],
+    ["unknown switch", {status: {submission_open: "true"}}],
+    ["manual override", {status: {force_override: true}}],
+    ["duplicate submission phase", {status: {phase_schedule: [signupPeriod, workPeriod, {...workPeriod, end: signupPeriod.end}]}}],
+    ["conflicting printed cutoff", {live: studioRules({window: `${printedWork}<p>第二步｜完成并提交作品12.28 – 01.03 15:15</p>`})}],
+    ["printed suspension", {live: studioRules({window: `${printedWork}<p>本届投稿通道已关闭</p>`})}],
+    ["contradictory zone", {live: studioRules({window: `${printedWork}<p>以上时间均为 UTC</p>`})}],
+    ["missing zone anchor", {row: {SignUpStart: 0}}],
+    ["invalid day", {status: {phase_schedule: [signupPeriod, {...workPeriod, start: "2030-12-32T09:30"}]}}],
+    ["earlier edition of a reusable portal", {live: studioRules({edition: "第十一期"})}],
+    ["different current topic", {live: studioRules({topic: "AI 游戏素材"})}],
+    ["stale status edition", {pinned: studioRules({edition: "第十一期"})}],
+    ["stale edition schedule", {pinned: studioRules({window: "<p>作品提交12.28 – 01.03 16:15</p>"})}],
+    ["optional AI and a strict example", {live: studioRules({brief: "可使用 AI 制作游戏。"})}],
+    ["optional AI in competition rules", {live: studioRules({rules: "<p>参赛者无需使用 AI 工具。</p>"})}],
+    ["asset permission followed by a game exemption", {live: studioRules({rules: "<p>可以使用 AI 生成内容，参赛者无需使用 AI。</p>"})}],
+    ["game marketing only", {live: studioRules({brief: "使用 AI 创作游戏海报。"})}],
+    ["start is still ahead", {}, new Date("2030-12-28T01:29:59.999Z")],
+    ["exact submission cutoff", {}, new Date("2031-01-03T09:15:00Z")]
+  ]) {
+    const {leads, observations} = await modelscopeFixture(patch).run(instant ?? modelscopeNow);
+    assert.ok(observations.find(item => item.url === "https://modelscope.cn/events").ok, name);
+    assert.equal(leads.length, 1, name);
+    assert.equal(leads[0].record, undefined, name);
+  }
+});
+
+test("ModelScope follows only the host's official entry and single embedded site; failed rules keep the edition in the queue", async () => {
+  for (const [patch, forbidden] of [
+    [{row: {OrganizerInfo: [{Name: "外部主办方"}], SubmitUrl: "https://modelscope.cn/events/7185/submit"}}, portal],
+    [{row: {SignUpUrl: "https://modelscope.cn.other.example/active/event"}}, "other.example"],
+    [{frame: '<iframe src="https://winter-lab.ms.show.other.example/"></iframe>'}, "other.example"],
+    [{frame: `<iframe src="${studio}"></iframe><iframe src="${studio}"></iframe>`}, studio],
+    [{live: studioRules({form: "https://other.example/submit"})}, studioStatus]
+  ]) {
+    const mock = modelscopeFixture(patch);
+    const {leads} = await mock.run(modelscopeNow);
+    assert.equal(leads.length, 1);
+    assert.equal(leads[0].record, undefined);
+    assert.ok(!mock.calls.some(call => call.url.includes(forbidden)));
+  }
+  const failure = await modelscopeFixture({response: new Response("", {status: 503})}).run(modelscopeNow);
+  assert.equal(failure.leads.length, 1);
+  assert.equal(failure.leads[0].record, undefined);
+  const observation = failure.observations.find(item => item.source.includes("魔搭"));
+  assert.equal(observation.ok, false);
+  assert.match(observation.detail, /503/);
 });
 
 test("local track evidence does not borrow AI from other tracks, sponsors, examples, disallowed tools or last year's rules", () => {

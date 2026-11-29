@@ -78,6 +78,7 @@ test("changed official text quarantines a seed even if the next check times out"
 });
 
 test("reports preserve unknown money and escape untrusted source markup", () => {
+  assert.equal(cleanRecord({...record, topPrize: 0}).topPrize, "0");
   assert.throws(() => cleanRecord({...record, url: "javascript:alert(1)"}));
   const snapshot = {asOf: now.toISOString(), date: reportDay(now), open: [cleanRecord({...record, title: "<script>Event</script>"})], review: [], sources: []};
   assert.match(renderHtml(snapshot), /&lt;script&gt;/);

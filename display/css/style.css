@@ -192,7 +192,7 @@ button {
 .date-btn.active {
   background: #eff6ff;
   border-color: #2563eb;
-  color: #1d4ed8;
+  color: var(--text-main);
   box-shadow: inset 3px 0 #2563eb;
 }
 
@@ -202,14 +202,12 @@ button {
 }
 
 .report-number {
-  color: #1e40af;
+  color: #000;
   font-weight: 750;
   font-size: 1.08em;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
-
-.date-btn.active .report-number { color: #1e3a8a; }
 
 .status-indicator {
   flex: none;

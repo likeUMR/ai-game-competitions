@@ -7,14 +7,16 @@ on:
     paths:
       - '.github/workflows/daily.yml'
       - 'data/curated.json'
+      - 'data/prize-reference-rates.json'
       - 'data/watchlist.json'
+      - 'display/**'
+      - 'index.html'
       - 'package.json'
       - 'lib/**'
       - 'scripts/**'
   workflow_dispatch:
 
-permissions:
-  contents: write
+permissions: {}
 
 concurrency:
   group: competition-daily-main
@@ -22,6 +24,11 @@ concurrency:
 
 jobs:
   publish:
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    outputs:
+      pages_enabled: ${{ steps.pages.outputs.enabled }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
@@ -45,3 +52,33 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "更新赛事日报 $(TZ=Asia/Shanghai date +%F)"
           git push origin HEAD:main
+      - name: 整理网页、刊期归档和公开数据
+        run: |
+          mkdir -p "$RUNNER_TEMP/competition-pages/data"
+          cp -R index.html display output reports "$RUNNER_TEMP/competition-pages/"
+          cp data/latest.json "$RUNNER_TEMP/competition-pages/data/"
+      - name: 上传静态网页
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b
+        with:
+          path: ${{ runner.temp }}/competition-pages
+      - name: 检查是否已启用 GitHub Pages
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api "repos/$GITHUB_REPOSITORY" --jq '"enabled=\(.has_pages)"' >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: publish
+    if: needs.publish.outputs.pages_enabled == 'true'
+    permissions:
+      pages: write
+      id-token: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 发布赛事日报和周报到 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
