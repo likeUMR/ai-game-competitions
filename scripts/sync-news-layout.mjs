@@ -18,26 +18,17 @@ function layoutFrom(html) {
   const children = node => node.children.filter(child => typeof child !== "string");
   const blocks = children(section);
   assert.deepEqual(blocks.map(block => block.tag), ["h1", "p", "h2", "ul", "h2", "ol", "h2", "h3", "p", "p", "p", "p"]);
-  const [title, period, highlights, summary, tocHeading, toc, category, articleTitle, intro, metadata, point, source] = blocks;
-  const [summaryItem] = children(summary);
+  const [title, period, , summary, , toc, category, articleTitle, intro, metadata, point, source] = blocks;
   const [tocGroup] = children(toc);
   const [tocList] = children(tocGroup);
-  const [tocItem] = children(tocList);
   const [sourceLabel, sourceLink] = children(source);
   function tag(node, content, attrs = "") {
     return `<${node.tag}${attrs}${node.attrs.style ? ` style="${node.attrs.style}"` : ""}>${content}</${node.tag}>`;
   }
   return {
-    highlights: textOf(highlights),
-    contentsHeading: textOf(tocHeading),
     frame: tag(section, [
-      tag(title, "{{title}}"), tag(period, "{{period}}"), tag(highlights, "{{highlights}}"), "{{summary}}",
-      tag(tocHeading, textOf(tocHeading)), "{{contents}}", "{{articles}}", "{{appendices}}"
+      tag(title, "{{title}}"), tag(period, "{{period}}"), "{{articles}}", "{{appendices}}"
     ].join("\n")),
-    summary: tag(summary, "{{items}}"),
-    summaryItem: tag(summaryItem, `${tag(children(summaryItem)[0], "{{title}}")}: {{intro}}`),
-    contents: tag(toc, tag(tocGroup, `{{category}}${tag(tocList, "{{items}}")}`)),
-    contentsItem: tag(tocItem, "{{title}}"),
     category: tag(category, "{{title}}", ' id="in-submission"'),
     note: tag(metadata, "{{text}}"),
     article: [
@@ -55,8 +46,5 @@ function layoutFrom(html) {
 
 const daily = layoutFrom(renderWeChatHtml([sample], instant));
 const weekly = layoutFrom(renderWeeklyHtml([sample], instant, "2026-11-23", "2026-11-29"));
-const {highlights: dailyHighlights, ...template} = daily;
-const {highlights: weeklyHighlights, ...weeklyTemplate} = weekly;
-assert.deepEqual(template, weeklyTemplate, "新闻日报与周报版式已有差异，请核对原版。");
-const layout = {dailyHighlights, weeklyHighlights, ...template};
-await writeFile(new URL("../lib/news-layout.json", import.meta.url), `${JSON.stringify(layout, null, 2)}\n`);
+assert.deepEqual(daily, weekly, "新闻日报与周报版式已有差异，请核对原版。");
+await writeFile(new URL("../lib/news-layout.json", import.meta.url), `${JSON.stringify(daily, null, 2)}\n`);

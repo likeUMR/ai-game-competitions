@@ -1,12 +1,5 @@
 {
-  "dailyHighlights": "Summary",
-  "weeklyHighlights": "Weekly Highlights",
-  "contentsHeading": "Table of Contents",
-  "frame": "<section style=\"max-width:680px;margin:0 auto;padding:24px 16px;color:#1f2933;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;line-height:1.75;background:#ffffff;\"><h1 style=\"font-size:26px;line-height:1.3;font-weight:700;margin:0 0 12px;color:#111827;\">{{title}}</h1>\n<p style=\"font-size:13px;line-height:1.6;margin:6px 0;color:#64748b;\">{{period}}</p>\n<h2 style=\"font-size:20px;line-height:1.4;font-weight:700;margin:28px 0 12px;color:#0f172a;border-left:4px solid #2563eb;padding-left:10px;\">{{highlights}}</h2>\n{{summary}}\n<h2 style=\"font-size:20px;line-height:1.4;font-weight:700;margin:28px 0 12px;color:#0f172a;border-left:4px solid #2563eb;padding-left:10px;\">Table of Contents</h2>\n{{contents}}\n{{articles}}\n{{appendices}}</section>",
-  "summary": "<ul style=\"margin:10px 0 14px;padding-left:20px;color:#263238;\">{{items}}</ul>",
-  "summaryItem": "<li style=\"font-size:15px;line-height:1.75;margin:4px 0;\"><strong>{{title}}</strong>: {{intro}}</li>",
-  "contents": "<ol style=\"margin:10px 0 14px;padding-left:20px;color:#263238;\"><li style=\"font-size:15px;line-height:1.75;margin:4px 0;\">{{category}}<ol style=\"margin:6px 0 8px;padding-left:18px;color:#475569;\">{{items}}</ol></li></ol>",
-  "contentsItem": "<li style=\"font-size:15px;line-height:1.75;margin:4px 0;\">{{title}}</li>",
+  "frame": "<section style=\"max-width:680px;margin:0 auto;padding:24px 16px;color:#1f2933;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;line-height:1.75;background:#ffffff;\"><h1 style=\"font-size:26px;line-height:1.3;font-weight:700;margin:0 0 12px;color:#111827;\">{{title}}</h1>\n<p style=\"font-size:13px;line-height:1.6;margin:6px 0;color:#64748b;\">{{period}}</p>\n{{articles}}\n{{appendices}}</section>",
   "category": "<h2 id=\"in-submission\" style=\"font-size:20px;line-height:1.4;font-weight:700;margin:28px 0 12px;color:#0f172a;border-left:4px solid #2563eb;padding-left:10px;\">{{title}}</h2>",
   "note": "<p style=\"font-size:13px;line-height:1.6;margin:6px 0;color:#64748b;\">{{text}}</p>",
   "article": "<h3 id=\"{{id}}\" style=\"font-size:17px;line-height:1.5;font-weight:700;margin:22px 0 10px;color:#1f2937;\">{{title}}</h3>\n<p style=\"font-size:15px;line-height:1.8;margin:10px 0;padding:10px 12px;background:#f8fafc;color:#263238;border-left:3px solid #94a3b8;\"><strong>简介：</strong> {{intro}}</p>\n{{points}}\n<p style=\"font-size:13px;line-height:1.7;margin:14px 0 22px;color:#475569;\"><strong>Sources:</strong> {{source}}</p>",

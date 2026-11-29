@@ -115,7 +115,8 @@ function modelscopeFixture({row = {}, frame = `<iframe src="${studio}/"></iframe
 }
 
 test("ModelScope promotes an unseen cross-year edition through buildSnapshot with no seeds, watchlist or history", async () => {
-  const mock = modelscopeFixture();
+  const publishedAt = "2030-12-16T08:21:51Z";
+  const mock = modelscopeFixture({row: {PublishTime: publishedAt, PublishStatus: 1}});
   const {snapshot} = await buildSnapshot({curated: [], watchlist: [], state: {}, now: modelscopeNow, fetchImpl: mock.fetchImpl,
     discoverImpl: async () => ({records: [], observations: []})});
   assert.equal(snapshot.open.length, 1);
@@ -124,6 +125,8 @@ test("ModelScope promotes an unseen cross-year edition through buildSnapshot wit
   assert.deepEqual(record, cleanRecord(record));
   assert.equal(record.id, "modelscope:7185");
   assert.equal(record.url, "https://modelscope.cn/events/7185");
+  assert.equal(record.publishedAt, publishedAt);
+  assert.equal(record.publishedAtSource, "https://modelscope.cn/api/v1/competitions/7185/detail");
   assert.equal(record.aliases, undefined);
   assert.match(record.summary, /可公开试玩的游戏作品/);
   assert.equal(record.submissionStart, "2030-12-28T09:30:00+08:00");
@@ -139,6 +142,13 @@ test("ModelScope promotes an unseen cross-year edition through buildSnapshot wit
   const zoned = {...workPeriod, start: "2030-12-28T01:30Z", end: "2031-01-03T09:15Z"};
   const {leads} = await modelscopeFixture({row: {SignUpStart: null}, status: {phase_schedule: [zoned]}}).run(modelscopeNow);
   assert.equal(leads[0].record.submissionEnd, record.submissionEnd);
+  assert.equal(leads[0].record.publishedAt, undefined);
+  for (const row of [{PublishTime: publishedAt, PublishStatus: 0},
+    {PublishTime: "2032-01-01", PublishStatus: 1}, {UpdatedTime: publishedAt, PublishStatus: 1}]) {
+    const {leads} = await modelscopeFixture({row}).run(modelscopeNow);
+    assert.equal(leads[0].record.publishedAt, undefined);
+    assert.equal(leads[0].record.publishedAtSource, undefined);
+  }
 });
 
 test("ModelScope retains leads when work hours, edition, AI game rules, or submission switch cannot be verified independently", async () => {
@@ -439,4 +449,29 @@ test("NetEase Academy uses per-activity dates; Games for Change returns a first-
   const result = await mock.run();
   assert.deepEqual(result.leads.map(item => [item.url, item.official]), [[candidate.pcUrl, true], [g4cProject, true]]);
   assert.ok(!mock.calls.some(item => item.url.endsWith("/old")));
+});
+
+test("Games for Change carries only the published date of this exact project into its confirmed record", async () => {
+  const url = "https://www.gamesforchange.org/professional_service/example-game-challenge/";
+  const publishedAt = "2026-10-10T14:17:06+00:00";
+  const graph = [
+    {"@type": "WebPage", url: `${url}other/`, datePublished: "2020-01-03"},
+    {"@type": "WebSite", url, datePublished: "2003-01-01"},
+    {"@type": "WebPage", url, dateModified: "2026-11-20", startDate: "2026-11-01"}
+  ];
+  for (const date of [undefined, publishedAt]) {
+    const mock = harness(address => {
+      if (address === g4c) return [{title: "Example AI Game Challenge", url}];
+      if (address === url) return `<script type="application/ld+json">{broken</script>
+        <script type="application/ld+json">${JSON.stringify({"@graph": [...graph, {"@type": "WebPage", url, datePublished: date}]})}</script>
+        <main><p>Use AI tools. Submit an autonomous agent that plays chess.</p>
+        <p>Submissions open November 1, 2026.</p><p>Final submission deadline December 3, 2026.</p></main>`;
+    });
+    const {snapshot, state} = await buildSnapshot({curated: [], state: {}, now, fetchImpl: mock.fetchImpl,
+      discoverImpl: async () => ({records: [], observations: []})});
+    assert.equal(snapshot.open.length, 1);
+    assert.equal(snapshot.open[0].publishedAt, date);
+    assert.equal(snapshot.open[0].publishedAtSource, date && url);
+    assert.equal(state.leads[0].record.publishedAt, date);
+  }
 });

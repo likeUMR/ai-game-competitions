@@ -89,6 +89,8 @@
   },
   {
     "id": "jinyi-wenmai-game-hackathon-2026",
+    "publishedAt": "2026-11-23",
+    "publishedAtSource": "https://weibo.com/ttarticle/p/show?id=2309405368408719097861",
     "title": "首届锦衣黑客松「文脉新生」· AI 游戏赛道初筛",
     "url": "https://weibo.com/ttarticle/p/show?id=2309405368408719097861",
     "aliases": ["https://hack123.henryht.sh/h/jinyi-hackathon-wenmai-2026", "https://dcn5fat59xet.feishu.cn/share/base/form/shrcnH8Vo651I5Lttgchwquqj8g"],
@@ -111,6 +113,8 @@
   },
   {
     "id": "tencent-craftbuddy-national-ai-game-contest-2026",
+    "publishedAt": "2026-11-24T01:55:12Z",
+    "publishedAtSource": "https://www.bilibili.com/video/BV1nNydzpETA/",
     "title": "腾讯游点灵 · 2026 全国 AI 游戏创作大赛",
     "url": "https://awards.craft.qq.com/rule.html",
     "aliases": ["https://craft.qq.com/chat?tab=event-4", "https://wj.qq.com/s2/28760802/yo5j/", "https://hack123.henryht.sh/h/tencent-youdianling-ai-game-contest-2026"],
@@ -154,6 +158,8 @@
   },
   {
     "id": "modelscope-ai-infinity-game-creation-2026",
+    "publishedAt": "2026-11-02T08:21:51Z",
+    "publishedAtSource": "https://modelscope.cn/api/v1/competitions/394/detail",
     "title": "魔搭 AI+∞ 开发者创作大赛第三期：AI 造游戏",
     "url": "https://mseo-ai-inf.ms.show/",
     "aliases": ["https://modelscope.cn/events/394", "https://hack123.henryht.sh/h/modelscope-ai-game-creation-2026"],
@@ -200,6 +206,8 @@
   },
   {
     "id": "games-for-change-playground-game-makers-2026",
+    "publishedAt": "2026-11-10T14:17:06+00:00",
+    "publishedAtSource": "https://www.gamesforchange.org/professional_service/playground-game-makers-challenge/",
     "title": "Playground Game Makers Challenge",
     "url": "https://www.gamesforchange.org/professional_service/playground-game-makers-challenge/",
     "organizer": "Games for Change，与 Google 合作",
@@ -222,6 +230,8 @@
   },
   {
     "id": "songjiang-ai-genesis-2026",
+    "publishedAt": "2026-09-11",
+    "publishedAtSource": "https://aiplaylab.cn/topics/songjiang-ai-genesis-2026/rules",
     "title": "“松江创世纪”2026 首届 AI 游戏创作创业大赛",
     "url": "https://aiplaylab.cn/topics/songjiang-ai-genesis-2026",
     "aliases": ["https://hack123.henryht.sh/h/songjiang-genesis-ai-game-contest-2026"],
@@ -266,6 +276,8 @@
   },
   {
     "id": "garc-generalist-gaming-agent-2026",
+    "publishedAt": "2026-11-23",
+    "publishedAtSource": "https://x.com/kaggle/status/2124936653387301351",
     "title": "Generalist Gaming Agent",
     "url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
     "organizer": "GARC（Generalist Agent Research Collective），Kaggle 承办",
@@ -288,6 +300,8 @@
   },
   {
     "id": "pokemon-tcg-ai-battle-playground-2026",
+    "publishedAt": "2026-09-04T03:32:25.264757200Z",
+    "publishedAtSource": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/discussion/739417",
     "title": "The Pokémon Company · PTCG AI Battle Challenge Playground",
     "url": "https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground",
     "organizer": "The Pokémon Company（PTCGABC Team），Kaggle 承办",
@@ -331,6 +345,8 @@
   },
   {
     "id": "pwr-global-build-challenge-season-1",
+    "publishedAt": "2026-11-12",
+    "publishedAtSource": "https://pwr.build/challenge/rules",
     "title": "PWR Global Build Challenge · 第一季 Game Jam",
     "url": "https://pwr.build/challenge",
     "organizer": "PWR Build LLC",
@@ -352,6 +368,8 @@
   },
   {
     "id": "chroma-awards-season-2-game-division",
+    "publishedAt": "2026-10-19T12:00:00.000Z",
+    "publishedAtSource": "https://elevenlabs.io/blog/chroma-awards-season-two-announcement",
     "title": "The Chroma Awards Season 2 · 游戏分部",
     "url": "https://chromaawards.com/prizes#game",
     "organizer": "ElevenLabs（The Chroma Awards）",
@@ -376,6 +394,8 @@
   },
   {
     "id": "opengame-jam-1-ai-sponsor-tracks",
+    "publishedAt": "2026-11-18T17:02:31.000Z",
+    "publishedAtSource": "https://x.com/0xRishi/status/2123099546922402206",
     "title": "OpenGame Game Jam #1 · 三项 AI 工具专项",
     "url": "https://opengame.io/jam",
     "organizer": "OpenGame（Vesper Tech, Inc.），专项由 ElevenLabs、fal、Meshy AI 提供",

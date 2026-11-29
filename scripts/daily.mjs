@@ -3,7 +3,7 @@ import {resolve} from "node:path";
 import {fileURLToPath} from "node:url";
 import {findAnnouncements} from "../lib/announcements.mjs";
 import {reviewCandidates} from "../lib/candidates.mjs";
-import {classify, cleanRecord, mergeRecords, reportDay, sameEvent} from "../lib/catalog.mjs";
+import {classify, cleanRecord, firstPublication, mergeRecords, reportDay, sameEvent} from "../lib/catalog.mjs";
 import {discover} from "../lib/discovery.mjs";
 import {publishSnapshot, saveUnpublishedLeads} from "../lib/publication.mjs";
 import {verifyCurated} from "../lib/verification.mjs";
@@ -34,8 +34,20 @@ export async function buildSnapshot({curated, watchlist = [], state, now, discov
       observations.push({source: raw?.title || "赛事记录", ok: false, detail: error.message});
     }
   }
-  const discovered = mergeRecords(state.discovered || [], accepted);
-  const catalogue = mergeRecords(discovered, verified.records, accepted).map(record => {
+  const publishedLeads = [...(state.leads || []), ...announcements.leads]
+    .filter(lead => lead?.official === true && lead.urlRole !== "reference" && lead.publishedAt);
+  function withPublication(record, previous) {
+    const matches = publishedLeads.filter(lead => sameEvent(record, lead));
+    return {...record, ...firstPublication(record, previous, ...matches)};
+  }
+  const discovered = mergeRecords(state.discovered || [], accepted).map(record => withPublication(record));
+  const seeds = verified.records.map(record => {
+    const check = verified.checks[record.id];
+    const enriched = withPublication(record, check);
+    if (check) Object.assign(check, firstPublication(enriched));
+    return enriched;
+  });
+  const catalogue = mergeRecords(discovered, seeds, accepted).map(record => {
     const checked = verified.records.find(seed => sameEvent(seed, record));
     if (!checked || checked.reviewReason || reportDay(new Date(checked.lastVerified)) !== reportDay(now)) return record;
     return {
