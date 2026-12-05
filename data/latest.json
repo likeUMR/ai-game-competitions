@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "asOf": "2026-12-02T21:38:38.211Z",
+  "date": "2026-12-05",
+  "asOf": "2026-12-05T07:52:07.463Z",
   "open": [
     {
       "id": "songjiang-ai-genesis-2026",
@@ -36,7 +36,7 @@
           "note": "规则第二节明定北京时间和 9 月 14 日至 12 月 6 日的作品征集期。第十节列两个赛道与现金，第十二节说明网易星匣的 10 万元属于独立赛事。入围者后续修改截至 1 月 8 日。"
         }
       ],
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-05",
       "status": "open",
       "reviewReason": null
     },
@@ -77,7 +77,7 @@
           "note": "官方赛页的公开正文数据含已发布的 Evaluation、Timeline 和 Prizes。Evaluation 说明每队的日提交额度，赛后继续对局并以锦标赛确定名次。"
         }
       ],
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-05",
       "status": "open",
       "reviewReason": null
     },
@@ -127,41 +127,7 @@
           "note": "年度游戏奖要求实际使用 Meshy，奖品为旅行、活动邀请与服务。"
         }
       ],
-      "lastVerified": "2026-12-03",
-      "status": "open",
-      "reviewReason": null
-    },
-    {
-      "id": "iqiyi-ai-creation-contest-games-2026",
-      "title": "爱奇艺「玩点新花样」AI 互动小应用征集赛 · 游戏方向",
-      "url": "https://aic.iqiyi.com/activity/ai-contest-2026",
-      "organizer": "爱奇艺",
-      "summary": "制作模拟经营、解谜闯关等能在网页中运行的互动游戏，用爱奇艺号上传不超过 20 MB 的 ZIP 作品包，发布前勾选本届活动。冲刺创意佳作奖需有至少 4 款原创小应用审核上线。",
-      "tracks": [
-        "互动游戏（模拟经营、解谜闯关等）"
-      ],
-      "awards": [
-        "创意佳作奖、参与奖，由游戏及其他征集方向共同参评"
-      ],
-      "submissionStart": "2026-11-04T00:00:00+08:00",
-      "submissionEnd": "2026-12-03T23:59:00+08:00",
-      "prizePool": "全赛现金人民币 20,000 元（佳作奖各档合计 15,000 元、参与奖池 5,000 元），游戏方向单独金额未公布",
-      "topPrize": "全赛一等奖人民币 5,000 元现金，另加纳逗 Pro 3,000 积分和奖杯",
-      "evidence": [
-        {
-          "url": "https://aic.iqiyi.com/activity/ai-contest-2026",
-          "note": "本届活动页列游戏等四类方向和各档奖励。现金数额按全赛奖表计算。"
-        },
-        {
-          "url": "https://aic.iqiyi.com/activity/campaign/assets/submission-guide-v6.html",
-          "note": "爱奇艺号投稿指南列明交件窗口、ZIP 格式和勾选活动的要求。"
-        },
-        {
-          "url": "https://creator.iqiyi.com/interactive-app/catalog/create",
-          "note": "爱奇艺号互动小应用发布入口。"
-        }
-      ],
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-05",
       "status": "open",
       "reviewReason": null
     },
@@ -201,7 +167,7 @@
           "note": "主办方的英文作品表单要求提交游戏资料，链接回正式规则。"
         }
       ],
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-05",
       "status": "open",
       "reviewReason": null
     },
@@ -268,7 +234,7 @@
           "note": "正式规则第 3 节列出实际投稿窗口。11 月 25 日的修订记录将截止日从 12 月 31 日延至 2027 年 3 月 31 日。第 5 节列明参赛地区，第 7、8 节给出作品要求，第 12 节列明奖金。"
         }
       ],
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-05",
       "status": "open",
       "reviewReason": null
     },
@@ -305,66 +271,9 @@
           "note": "第 2 节规定 11 月 18 日开交、12 月 18 日 23:59 PT 截止上传，第 5 节要求选择符合条件的专项。第 10 节列专项奖励和参与者福利，按官方各专项总值计算 9,888 美元，单个最高奖的统一美元价值未公开。"
         }
       ],
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-05",
       "status": "open",
       "reviewReason": null
-    },
-    {
-      "id": "itch:421910",
-      "title": "Jamference: AI Game Jam Hack 5",
-      "url": "https://itch.io/jam/jamference-ai-game-jam-hack-5",
-      "organizer": "Story Machine AI（itch.io 主持人 dg）",
-      "summary": "用 AI 制作桌面浏览器游戏，主题仅供参考。选一个 OpenGame 类别投稿，在提交页列出所用工具。主赛由参赛者互评，使用 Xorin 的作品还可参评专项。",
-      "tracks": [
-        "主题 AI Game Jam",
-        "Xorin 附加奖（限使用 Xorin 的作品）"
-      ],
-      "awards": [
-        "主 Jam 参与者互评",
-        "Xorin 选出三件作品，现金分别为 50、30、20 美元"
-      ],
-      "submissionStart": "2026-11-18T08:00:00Z",
-      "submissionEnd": "2026-12-04T08:00:00Z",
-      "prizePool": "100 美元现金（Xorin 附加奖合计）",
-      "topPrize": "50 美元现金（Xorin 附加奖第一名）",
-      "evidence": [
-        {
-          "url": "https://itch.io/jam/jamference-ai-game-jam-hack-5",
-          "note": "AI 要求：Jamference is a game jam built around one idea: making games with AI, out in the open."
-        },
-        {
-          "url": "https://itch.io/jam/jamference-ai-game-jam-hack-5",
-          "note": "游戏任务：Jamference is a game jam built around one idea: making games with AI, out in the open."
-        },
-        {
-          "url": "https://itch.io/jam/jamference-ai-game-jam-hack-5",
-          "note": "投稿开始 2026-11-18T08:00:00Z；itch.io 投稿窗口起点 2026-11-18T08:00:00Z"
-        },
-        {
-          "url": "https://itch.io/jam/jamference-ai-game-jam-hack-5",
-          "note": "投稿截止 2026-12-04T08:00:00Z；itch.io 投稿窗口终点 2026-12-04T08:00:00Z"
-        },
-        {
-          "url": "https://itch.io/jam/jamference-ai-game-jam-hack-5",
-          "note": "官方奖项：Bonus prizes: $100 from Xorin"
-        },
-        {
-          "url": "https://itch.io/jam/jamference-ai-game-jam-hack-5",
-          "note": "实际投稿组件的 UTC 窗口为 11 月 18 日 08:00 至 12 月 4 日 08:00，11 月 26 日已显示投稿倒计时。赞助奖按 50、30、20 美元发放，每位参赛者可领的 40 美元 Xorin 使用额度另计。"
-        },
-        {
-          "url": "https://itch.io/jams/in-progress?page=3",
-          "note": "11 月 26 日 itch.io 正在进行的 Game Jam 列表可查到本届赛事。列表随时间翻页，日常复核使用固定赛事页。"
-        },
-        {
-          "url": "https://jamference.com/",
-          "note": "主办方宣传页写 11 月 27 日 07:00 UTC 开始、12 月 4 日 07:00 UTC 截止，与实际入口的首日和截止时刻均有差异。两个官方页面均确认 Xorin 奖项和使用条件。"
-        }
-      ],
-      "lastVerified": "2026-12-02T21:38:38.211Z",
-      "status": "open",
-      "reviewReason": null,
-      "submissionNote": "itch.io 投稿页列 11 月 18 日 08:00 至 12 月 4 日 08:00，主办方宣传页列 11 月 27 日 07:00 至 12 月 4 日 07:00（均为 UTC）。按实际投稿页，北京时间 12 月 4 日 16:00 截止。"
     },
     {
       "id": "kaggle:165501",
@@ -416,7 +325,7 @@
           "note": "赛事团队 FAQ 确认 32 款游戏、Kaggle 参赛入口、50,000 美元总奖和最终交稿日期。"
         }
       ],
-      "lastVerified": "2026-12-02T21:38:38.211Z",
+      "lastVerified": "2026-12-05T07:52:07.463Z",
       "status": "open",
       "reviewReason": null,
       "publishedAt": "2026-11-23",
@@ -476,7 +385,7 @@
           "note": "游点灵站内本届活动编号 4，供发布游戏和提交已有作品。"
         }
       ],
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-05",
       "status": "open",
       "reviewReason": null
     },
@@ -502,45 +411,75 @@
           "note": "主办方要求使用 EvoMeme 制作并公开游戏。赛程以 itch.io 投稿组件为准。组件标示的 UTC 时间换算为北京时间 11 月 27 日 00:00 至 12 月 15 日 23:59:59。"
         }
       ],
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-05",
       "status": "open",
       "reviewReason": null
     },
     {
-      "id": "jinyi-wenmai-game-hackathon-2026",
-      "title": "首届锦衣黑客松「文脉新生」· AI 游戏赛道初筛",
-      "url": "https://weibo.com/ttarticle/p/show?id=2309405368408719097861",
-      "organizer": "锦衣 STUDIO、北京昌平文化旅游发展集团有限责任公司",
-      "summary": "参赛团队可随报名表提交中国传统文化或历史题材的可玩原型和玩法说明，供初筛评审。入围后到北京昌平现场命题创作游戏。",
-      "publishedAt": "2026-11-23",
-      "publishedAtSource": "https://weibo.com/ttarticle/p/show?id=2309405368408719097861",
-      "aliases": [
-        "https://hack123.henryht.sh/h/jinyi-hackathon-wenmai-2026",
-        "https://dcn5fat59xet.feishu.cn/share/base/form/shrcnH8Vo651I5Lttgchwquqj8g"
-      ],
-      "submissionNote": "当前接收选交的初筛原型。12 月 8 日前公布入围名单，入围团队于 12 月 18 日现场开题、12 月 19 日 20:00 统一交决赛作品。",
-      "tracks": [
-        "AI 游戏赛道（中国传统文化可玩原型）"
-      ],
-      "awards": [
-        "每条赛道的一、二、三等奖分别为 15,000、10,000、5,000 元",
-        "另设美术、剧情、创意、高校团体奖及全场参与、幸运、赛后社媒运营奖"
-      ],
-      "submissionStart": null,
-      "submissionEnd": "2026-12-04T23:59:00+08:00",
-      "prizePool": "全赛人民币 100,000 元现金，含 AI 游戏与 AI 视频两条赛道及全场奖",
-      "topPrize": "游戏赛道一等奖 15,000 元。另有赛后社媒运营奖池 20,000 元，个人分配金额未公布",
+      "id": "itch:422530",
+      "title": "Cozy AI 2D Sandbox ($0 Tools)",
+      "url": "https://itch.io/jam/cozy-ai-2d-sandbox-0-tools",
+      "organizer": "Atomic.art",
+      "summary": "• 2D & Web-Friendly: Build a 2D game (HTML5/WebGL browser builds are highly recommended so everyone can play with one click!). • Use $0 / Free AI Tools: The main spirit of this jam is co-creating with accessible, free AI assistants for coding, brainstorming, art, or audio.",
+      "tracks": [],
+      "awards": [],
+      "submissionStart": "2026-12-04T16:00:00Z",
+      "submissionEnd": "2026-12-07T19:59:00Z",
+      "prizePool": null,
+      "topPrize": null,
       "evidence": [
         {
-          "url": "https://weibo.com/ttarticle/p/show?id=2309405368408719097861",
-          "note": "指导单位昌平区文化和旅游局发布的赛程列明初筛可交游戏原型，决赛另行命题和交件，两条赛道分别评奖。"
+          "url": "https://itch.io/jam/cozy-ai-2d-sandbox-0-tools",
+          "note": "AI 要求：• Use $0 / Free AI Tools: The main spirit of this jam is co-creating with accessible, free AI assistants for coding, brainstorming, art, or audio."
         },
         {
-          "url": "https://dcn5fat59xet.feishu.cn/share/base/form/shrcnH8Vo651I5Lttgchwquqj8g",
-          "note": "指定报名表设有选填的作品上传或链接栏，供初赛内部评审。表单标明 12 月 4 日 23:59 截止。"
+          "url": "https://itch.io/jam/cozy-ai-2d-sandbox-0-tools",
+          "note": "游戏任务：• 2D & Web-Friendly: Build a 2D game (HTML5/WebGL browser builds are highly recommended so everyone can play with one click!)."
+        },
+        {
+          "url": "https://itch.io/jam/cozy-ai-2d-sandbox-0-tools",
+          "note": "投稿开始 2026-12-04T16:00:00Z；itch.io 投稿窗口起点 2026-12-04T16:00:00Z"
+        },
+        {
+          "url": "https://itch.io/jam/cozy-ai-2d-sandbox-0-tools",
+          "note": "投稿截止 2026-12-07T19:59:00Z；itch.io 投稿窗口终点 2026-12-07T19:59:00Z"
         }
       ],
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-05T07:52:07.463Z",
+      "status": "open",
+      "reviewReason": null
+    },
+    {
+      "id": "itch:422939",
+      "title": "miwale Weekly AI Game Jam #4",
+      "url": "https://itch.io/jam/miwale-weekly-ai-game-jam-1",
+      "organizer": "Milchinien",
+      "summary": "Build your game. It's an AI jam, so yes, please use it somewhere.",
+      "tracks": [],
+      "awards": [],
+      "submissionStart": "2026-12-04T17:00:00Z",
+      "submissionEnd": "2026-12-09T17:00:00Z",
+      "prizePool": null,
+      "topPrize": null,
+      "evidence": [
+        {
+          "url": "https://itch.io/jam/miwale-weekly-ai-game-jam-1",
+          "note": "AI 要求：It's an AI jam, so yes, please use it somewhere."
+        },
+        {
+          "url": "https://itch.io/jam/miwale-weekly-ai-game-jam-1",
+          "note": "游戏任务：Build your game."
+        },
+        {
+          "url": "https://itch.io/jam/miwale-weekly-ai-game-jam-1",
+          "note": "投稿开始 2026-12-04T17:00:00Z；itch.io 投稿窗口起点 2026-12-04T17:00:00Z"
+        },
+        {
+          "url": "https://itch.io/jam/miwale-weekly-ai-game-jam-1",
+          "note": "投稿截止 2026-12-09T17:00:00Z；itch.io 投稿窗口终点 2026-12-09T17:00:00Z"
+        }
+      ],
+      "lastVerified": "2026-12-05T07:52:07.463Z",
       "status": "open",
       "reviewReason": null
     },
@@ -572,7 +511,7 @@
           "note": "星匣活动 3007 处于进行中，活动结束时间对应北京时间 12 月 13 日 23:59；此处活动开始字段并未说明参赛标签首次开放时间。"
         }
       ],
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-05",
       "status": "open",
       "reviewReason": null
     },
@@ -608,7 +547,7 @@
           "note": "组织方自述为荷兰国家信息学奥林匹克竞赛。"
         }
       ],
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-05",
       "status": "open",
       "reviewReason": null
     }
@@ -704,7 +643,7 @@
           "note": "投稿窗口已核实，游戏任务与核心 AI 要求或独立赛道仍待复核"
         }
       ],
-      "lastVerified": "2026-12-02T21:38:38.211Z",
+      "lastVerified": "2026-12-05T07:52:07.463Z",
       "status": "review",
       "reviewReason": "投稿窗口已核实，游戏任务与核心 AI 要求或独立赛道仍待复核"
     },
@@ -730,7 +669,7 @@
           "note": "The Global Chess Challenge uses chess as a clean, rigorous testbed for studying reasoning in language models."
         }
       ],
-      "lastVerified": "2026-12-02T21:38:38.211Z",
+      "lastVerified": "2026-12-05T07:52:07.463Z",
       "status": "review",
       "reviewReason": "候选缺少明确的投稿起始或截止日期"
     },
@@ -752,7 +691,7 @@
           "note": "The objective of this competition is to design and train an autonomous tactical combat agent for MARL-1D, a discrete 1D tactical multi-agent environment inspired by classic turn-based RPG mechanics."
         }
       ],
-      "lastVerified": "2026-12-02T21:38:38.211Z",
+      "lastVerified": "2026-12-05T07:52:07.463Z",
       "status": "review",
       "reviewReason": "候选缺少明确的投稿起始或截止日期"
     }
@@ -766,7 +705,7 @@
       "note": "松江赛事规则提到获奖者可另行报名星匣赛事，并写明独立奖金池。待星匣赛事方确认对应届次、作品收件入口及开放窗口。",
       "reason": "已检查线索出处，待取得本届主办方的投稿规则或作品表。",
       "firstSeen": "2026-11-27",
-      "checkedAt": "2026-12-02T21:38:38.211Z",
+      "checkedAt": "2026-12-05T07:52:07.463Z",
       "evidence": [
         {
           "url": "https://aiplaylab.cn/topics/songjiang-ai-genesis-2026/rules",
@@ -785,6 +724,12 @@
     {
       "source": "Kaggle",
       "ok": true,
+      "detail": "活动列表「game」检出 11 个待核验项目",
+      "url": "https://www.kaggle.com/competitions"
+    },
+    {
+      "source": "Kaggle",
+      "ok": true,
       "detail": "活动列表「agents」检出 1 个待核验项目",
       "url": "https://www.kaggle.com/competitions"
     },
@@ -792,12 +737,6 @@
       "source": "Kaggle",
       "ok": true,
       "detail": "活动列表「chess」检出 0 个待核验项目",
-      "url": "https://www.kaggle.com/competitions"
-    },
-    {
-      "source": "Kaggle",
-      "ok": true,
-      "detail": "活动列表「game」检出 11 个待核验项目",
       "url": "https://www.kaggle.com/competitions"
     },
     {
@@ -899,13 +838,13 @@
     {
       "source": "itch.io",
       "ok": true,
-      "detail": "官方列表检出 364 个新候选，另复核已知赛事",
+      "detail": "官方列表检出 403 个新候选，另复核已知赛事",
       "url": "https://itch.io/jams"
     },
     {
       "source": "itch.io",
       "ok": true,
-      "detail": "正文核验 20/20 个关键词候选，轮查 12/344 个其他项目",
+      "detail": "正文核验 21/21 个关键词候选，轮查 12/382 个其他项目",
       "url": "https://itch.io/jams"
     },
     {
@@ -923,13 +862,13 @@
     {
       "source": "itch.io",
       "ok": true,
-      "detail": "已复核 Jamference: AI Game Jam Hack 5（open）",
+      "detail": "已复核 Jamference: AI Game Jam Hack 5（ended）",
       "url": "https://itch.io/jam/jamference-ai-game-jam-hack-5"
     },
     {
       "source": "itch.io",
       "ok": true,
-      "detail": "已复核 Cozy AI 2D Sandbox ($0 Tools)（upcoming）",
+      "detail": "已复核 Cozy AI 2D Sandbox ($0 Tools)（open）",
       "url": "https://itch.io/jam/cozy-ai-2d-sandbox-0-tools"
     },
     {
@@ -971,14 +910,14 @@
     {
       "source": "itch.io",
       "ok": true,
-      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/all-tools-allowed-4"
+      "detail": "已复核 Jamference 6: Tiny Worlds（upcoming）",
+      "url": "https://itch.io/jam/jamference-ai-game-jam-hack-6"
     },
     {
       "source": "itch.io",
       "ok": true,
-      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/honest-ai-jam"
+      "detail": "已复核 Slapjam #4: Monthly AI Game Jam (48-hour game hackathon)（upcoming）",
+      "url": "https://itch.io/jam/slapjam-ai-4"
     },
     {
       "source": "itch.io",
@@ -1008,25 +947,37 @@
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/all-tools-allowed-4"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "已发现 miwale Weekly AI Game Jam #4（open）",
+      "url": "https://itch.io/jam/miwale-weekly-ai-game-jam-1"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/retro-maker-week-2026"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
       "url": "https://itch.io/jam/transmedia-jam-1"
     },
     {
       "source": "itch.io",
       "ok": true,
-      "detail": "已发现 Jamference 6: Tiny Worlds（upcoming）",
-      "url": "https://itch.io/jam/jamference-ai-game-jam-hack-6"
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/honest-ai-jam"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
       "url": "https://itch.io/jam/howljam"
-    },
-    {
-      "source": "itch.io",
-      "ok": true,
-      "detail": "已发现 Slapjam #4: Monthly AI Game Jam (48-hour game hackathon)（upcoming）",
-      "url": "https://itch.io/jam/slapjam-ai-4"
     },
     {
       "source": "itch.io",
@@ -1044,19 +995,25 @@
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/janhacks-2027"
-    },
-    {
-      "source": "itch.io",
-      "ok": true,
-      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
       "url": "https://itch.io/jam/the-travelling-agent-2"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/janhacks-2027"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
       "url": "https://itch.io/jam/usecases-on-artificial-intelligence"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/gdevelop-no-ai-jam"
     },
     {
       "source": "itch.io",
@@ -1078,8 +1035,8 @@
     },
     {
       "source": "itch.io",
-      "ok": true,
-      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "ok": false,
+      "detail": "赛事详情读取失败（HTTP 429）",
       "url": "https://itch.io/jam/the-travelling-agent-4"
     },
     {
@@ -1092,73 +1049,73 @@
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/ctrl-n-2027"
+      "url": "https://itch.io/jam/christian-padreludos-jam-9"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/cultivation-jam"
+      "url": "https://itch.io/jam/christmas-jam2026"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/cute-curious-game-jam"
+      "url": "https://itch.io/jam/christmasjam2026p-w-y-want"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/cyg-16"
+      "url": "https://itch.io/jam/christmasofhorrorsjam"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/darts-gamer-innovators-jam-the-3-dart-mechanic"
+      "url": "https://itch.io/jam/cocoa-break-jam-2026"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/dcexjam2026"
+      "url": "https://itch.io/jam/cold-case-jam-2026"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/december-game-festival-2026"
+      "url": "https://itch.io/jam/comfy-jam-winter-2027"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/deck-month-4"
+      "url": "https://itch.io/jam/cool-cats-comic-jam"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/deckthehalls"
+      "url": "https://itch.io/jam/coriolis-tgd-community-creatures-2026"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/deep-jam-2027"
+      "url": "https://itch.io/jam/cozy-christmas-jam"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/deep-playtest-exchange-1"
+      "url": "https://itch.io/jam/cozy-winter-jam-2026"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/dende-o-galego-con-humor-2026"
+      "url": "https://itch.io/jam/cozy-winter-night-jam"
     },
     {
       "source": "AIcrowd",
@@ -1277,8 +1234,8 @@
     {
       "source": "Jamference: AI Game Jam Hack 5",
       "url": "https://itch.io/jam/jamference-ai-game-jam-hack-5",
-      "ok": true,
-      "detail": "已核对官方条款"
+      "ok": false,
+      "detail": "官方页面内容已变，投稿条款待复核"
     },
     {
       "source": "Playground Game Makers Challenge",
@@ -1337,20 +1294,20 @@
     {
       "source": "AI Game jam 2026（LaptopperTheGOAT）",
       "url": "https://itch.io/jam/ai-game-jam-2026-yes-sir",
-      "ok": true,
-      "detail": "已核对官方条款"
+      "ok": false,
+      "detail": "暂时无法访问，保留上次核实日期（HTTP 429）"
     },
     {
       "source": "Ultimate AI-Powered Game Jam #8",
       "url": "https://itch.io/jam/ultimate-ai-powered-game-jam-8",
-      "ok": true,
-      "detail": "已核对官方条款"
+      "ok": false,
+      "detail": "暂时无法访问，保留上次核实日期（HTTP 429）"
     },
     {
       "source": "魔搭社区活动目录",
       "url": "https://modelscope.cn/events",
       "ok": true,
-      "detail": "发现 1 条相关公告，目录 35/35，检查第 1、2 页，轮查候选 1/1"
+      "detail": "发现 1 条相关公告，目录 37/37，检查第 1、2 页，轮查候选 1/1"
     },
     {
       "source": "腾讯游点灵官方赛事目录",
