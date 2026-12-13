@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "asOf": "2026-12-12T14:50:56.355Z",
+  "date": "2026-12-13",
+  "asOf": "2026-12-13T13:31:02.077Z",
   "open": [
     {
       "id": "pokemon-tcg-ai-battle-playground-2026",
@@ -39,7 +39,7 @@
           "note": "官方赛页的公开正文数据含已发布的 Evaluation、Timeline 和 Prizes。Evaluation 说明每队的日提交额度，赛后继续对局并以锦标赛确定名次。"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "status": "open",
       "reviewReason": null
     },
@@ -89,7 +89,7 @@
           "note": "年度游戏奖要求实际使用 Meshy，奖品为旅行、活动邀请与服务。"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "status": "open",
       "reviewReason": null
     },
@@ -156,7 +156,7 @@
           "note": "正式规则第 3 节列出实际投稿窗口。11 月 25 日的修订记录将截止日从 12 月 31 日延至 2027 年 3 月 31 日。第 5 节列明参赛地区，第 7、8 节给出作品要求，第 12 节列明奖金。"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "status": "open",
       "reviewReason": null
     },
@@ -193,7 +193,7 @@
           "note": "第 2 节规定 11 月 18 日开交、12 月 18 日 23:59 PT 截止上传，第 5 节要求选择符合条件的专项。第 10 节列专项奖励和参与者福利，按官方各专项总值计算 9,888 美元，单个最高奖的统一美元价值未公开。"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "status": "open",
       "reviewReason": null
     },
@@ -247,7 +247,7 @@
           "note": "赛事团队 FAQ 确认 32 款游戏、Kaggle 参赛入口、50,000 美元总奖和最终交稿日期。"
         }
       ],
-      "lastVerified": "2026-12-12T14:50:56.355Z",
+      "lastVerified": "2026-12-13T13:31:02.077Z",
       "status": "open",
       "reviewReason": null,
       "publishedAt": "2026-11-23",
@@ -314,7 +314,7 @@
           "note": "主办方在标题中标明报名已关闭，投稿窗口按官方投稿日期显示"
         }
       ],
-      "lastVerified": "2026-12-12T14:50:56.355Z",
+      "lastVerified": "2026-12-13T13:31:02.077Z",
       "status": "open",
       "reviewReason": null
     },
@@ -348,7 +348,7 @@
           "note": "投稿截止 2026-12-18T08:00:00Z；itch.io 投稿窗口终点 2026-12-18T08:00:00Z"
         }
       ],
-      "lastVerified": "2026-12-12T14:50:56.355Z",
+      "lastVerified": "2026-12-13T13:31:02.077Z",
       "status": "open",
       "reviewReason": null
     },
@@ -382,7 +382,7 @@
           "note": "投稿截止 2026-12-14T12:00:00Z；itch.io 投稿窗口终点 2026-12-14T12:00:00Z"
         }
       ],
-      "lastVerified": "2026-12-12T14:50:56.355Z",
+      "lastVerified": "2026-12-13T13:31:02.077Z",
       "status": "open",
       "reviewReason": null
     },
@@ -416,7 +416,7 @@
           "note": "投稿截止 2026-12-16T17:00:00Z；itch.io 投稿窗口终点 2026-12-16T17:00:00Z"
         }
       ],
-      "lastVerified": "2026-12-12T14:50:56.355Z",
+      "lastVerified": "2026-12-13T13:31:02.077Z",
       "status": "open",
       "reviewReason": null
     },
@@ -448,7 +448,7 @@
           "note": "星匣活动 3007 处于进行中，活动结束时间对应北京时间 12 月 13 日 23:59；此处活动开始字段并未说明参赛标签首次开放时间。"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "status": "open",
       "reviewReason": null
     },
@@ -484,7 +484,7 @@
           "note": "组织方自述为荷兰国家信息学奥林匹克竞赛。"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "status": "open",
       "reviewReason": null
     }
@@ -568,7 +568,7 @@
           "note": "The Global Chess Challenge uses chess as a clean, rigorous testbed for studying reasoning in language models."
         }
       ],
-      "lastVerified": "2026-12-12T14:50:56.355Z",
+      "lastVerified": "2026-12-13T13:31:02.077Z",
       "status": "review",
       "reviewReason": "候选缺少明确的投稿起始或截止日期"
     },
@@ -590,7 +590,7 @@
           "note": "The objective of this competition is to design and train an autonomous tactical combat agent for MARL-1D, a discrete 1D tactical multi-agent environment inspired by classic turn-based RPG mechanics."
         }
       ],
-      "lastVerified": "2026-12-12T14:50:56.355Z",
+      "lastVerified": "2026-12-13T13:31:02.077Z",
       "status": "review",
       "reviewReason": "候选缺少明确的投稿起始或截止日期"
     }
@@ -604,7 +604,7 @@
       "note": "目录线索收录「造化首届体素游戏创作大赛（腾讯光子造化工坊，线上，用 AI Agent 零代码做体素游戏，20 万元现金）」，投稿窗口待核实",
       "reason": "已检查线索出处，待取得本届主办方的投稿规则或作品表。",
       "firstSeen": "2026-12-11",
-      "checkedAt": "2026-12-12T14:50:56.355Z",
+      "checkedAt": "2026-12-13T13:31:02.077Z",
       "evidence": [
         {
           "url": "https://hack123.henryht.sh/h/tencent-zaohua-voxel-game-jam-2026",
@@ -620,7 +620,7 @@
       "note": "松江赛事规则提到获奖者可另行报名星匣赛事，并写明独立奖金池。待星匣赛事方确认对应届次、作品收件入口及开放窗口。",
       "reason": "已检查线索出处，待取得本届主办方的投稿规则或作品表。",
       "firstSeen": "2026-11-27",
-      "checkedAt": "2026-12-12T14:50:56.355Z",
+      "checkedAt": "2026-12-13T13:31:02.077Z",
       "evidence": [
         {
           "url": "https://aiplaylab.cn/topics/songjiang-ai-genesis-2026/rules",
@@ -633,25 +633,25 @@
     {
       "source": "Kaggle",
       "ok": true,
-      "detail": "活动列表「agents」检出 0 个待核验项目",
-      "url": "https://www.kaggle.com/competitions"
-    },
-    {
-      "source": "Kaggle",
-      "ok": true,
-      "detail": "活动列表「game」检出 11 个待核验项目",
-      "url": "https://www.kaggle.com/competitions"
-    },
-    {
-      "source": "Kaggle",
-      "ok": true,
       "detail": "活动列表「平台精选」检出 5 个待核验项目",
       "url": "https://www.kaggle.com/competitions"
     },
     {
       "source": "Kaggle",
       "ok": true,
+      "detail": "活动列表「agents」检出 0 个待核验项目",
+      "url": "https://www.kaggle.com/competitions"
+    },
+    {
+      "source": "Kaggle",
+      "ok": true,
       "detail": "活动列表「chess」检出 0 个待核验项目",
+      "url": "https://www.kaggle.com/competitions"
+    },
+    {
+      "source": "Kaggle",
+      "ok": true,
+      "detail": "活动列表「game」检出 11 个待核验项目",
       "url": "https://www.kaggle.com/competitions"
     },
     {
@@ -753,13 +753,13 @@
     {
       "source": "itch.io",
       "ok": true,
-      "detail": "官方列表检出 426 个新候选，另复核已知赛事",
+      "detail": "官方列表检出 419 个新候选，另复核已知赛事",
       "url": "https://itch.io/jams"
     },
     {
       "source": "itch.io",
       "ok": true,
-      "detail": "正文核验 18/18 个关键词候选，轮查 12/408 个其他项目",
+      "detail": "正文核验 18/18 个关键词候选，轮查 12/401 个其他项目",
       "url": "https://itch.io/jams"
     },
     {
@@ -794,8 +794,8 @@
     },
     {
       "source": "itch.io",
-      "ok": false,
-      "detail": "赛事详情读取失败（HTTP 429）",
+      "ok": true,
+      "detail": "已复核 AI Browser Game Jam 6（upcoming）",
       "url": "https://itch.io/jam/ai-jam-6"
     },
     {
@@ -849,6 +849,12 @@
     {
       "source": "itch.io",
       "ok": true,
+      "detail": "已复核 Weekly AI Game Jam #5（open）",
+      "url": "https://itch.io/jam/miwale-weekly-ai-game-jam-5"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
       "url": "https://itch.io/jam/honest-ai-jam"
     },
@@ -857,12 +863,6 @@
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
       "url": "https://itch.io/jam/retro-maker-week-2026"
-    },
-    {
-      "source": "itch.io",
-      "ok": true,
-      "detail": "已发现 Weekly AI Game Jam #5（open）",
-      "url": "https://itch.io/jam/miwale-weekly-ai-game-jam-5"
     },
     {
       "source": "itch.io",
@@ -878,8 +878,14 @@
     },
     {
       "source": "itch.io",
-      "ok": false,
-      "detail": "赛事详情读取失败（HTTP 429）",
+      "ok": true,
+      "detail": "已发现 Jamference 7: Winter Traditions（upcoming）",
+      "url": "https://itch.io/jam/jamference-ai-game-jam-hack-7"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "已发现 Weekly AI Game Jam #6（upcoming）",
       "url": "https://itch.io/jam/miwale-weekly-ai-game-jam-6"
     },
     {
@@ -902,8 +908,8 @@
     },
     {
       "source": "itch.io",
-      "ok": false,
-      "detail": "赛事详情读取失败（HTTP 429）",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
       "url": "https://itch.io/jam/janhacks-2027"
     },
     {
@@ -914,14 +920,14 @@
     },
     {
       "source": "itch.io",
-      "ok": false,
-      "detail": "赛事详情读取失败（HTTP 429）",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
       "url": "https://itch.io/jam/usecases-on-artificial-intelligence"
     },
     {
       "source": "itch.io",
-      "ok": false,
-      "detail": "赛事详情读取失败（HTTP 429）",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
       "url": "https://itch.io/jam/promptjamv1"
     },
     {
@@ -958,73 +964,73 @@
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/rpg-latam-jam-2026"
+      "url": "https://itch.io/jam/jame-gam-christmas-edition"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/rpg-maker-horror-game-jam-17"
+      "url": "https://itch.io/jam/jamidad26"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/rpg-maker-horror-game-jam-18"
+      "url": "https://itch.io/jam/jbjam"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/rpg-maker-rtp-challenge-3"
+      "url": "https://itch.io/jam/jingle-bell-jam"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/rpg-maker-rtp-challenge-another-rmw-forum-closure-edition"
+      "url": "https://itch.io/jam/jingle-jam-2026"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/rpg-maker-themed-game-jam-17"
+      "url": "https://itch.io/jam/judah-jam-4"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/rpg-maker-themed-game-jam-18"
+      "url": "https://itch.io/jam/judah-jam-5"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/rubber-hose-animation-2026"
+      "url": "https://itch.io/jam/k-i-s-s"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/ruling-the-zine"
+      "url": "https://itch.io/jam/kart-for-a-cause"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/scientific-game-jam-2027"
+      "url": "https://itch.io/jam/katsis-v-jam-5"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/seasonal-rpg-game-jam-1"
+      "url": "https://itch.io/jam/kbgamesassets-holiday-wasteland-jam"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/seasonal-rpg-game-jam-2-winter-2026"
+      "url": "https://itch.io/jam/kennebec-romantasy-jam-2027"
     },
     {
       "source": "AIcrowd",
@@ -1228,7 +1234,7 @@
       "source": "网易星匣官方活动目录",
       "url": "https://game.virtualoverapp.com/api/activity/ongoing",
       "ok": false,
-      "detail": "发现 2 条相关公告，轮查候选 2/2，2 处待复核：秋收吧！秋季赛（未识别星匣规则正文（可能为海报或脚本），请复核来源结构）、秋收吧！秋季赛（fetch failed）"
+      "detail": "发现 2 条相关公告，轮查候选 2/2，1 处待复核：秋收吧！秋季赛（未识别星匣规则正文（可能为海报或脚本），请复核来源结构）"
     },
     {
       "source": "腾讯开悟赛事中心",
