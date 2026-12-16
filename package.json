@@ -6,6 +6,8 @@
   "engines": { "node": ">=22" },
   "scripts": {
     "daily": "node scripts/daily.mjs",
+    "review": "node scripts/review.mjs",
+    "finalize": "node scripts/review.mjs --finalize",
     "render": "node scripts/render.mjs",
     "test": "node --test"
   }

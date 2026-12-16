@@ -1,0 +1,230 @@
+{
+  "kaggle:165501": {
+    "region": "国外",
+    "title": "通用游戏智能体挑战赛"
+  },
+  "garc-generalist-gaming-agent-2026": {
+    "region": "国外",
+    "title": "通用游戏智能体挑战赛"
+  },
+  "kaggle:186471": {
+    "region": "国外",
+    "title": "Fortify.is AI 游戏挑战赛"
+  },
+  "kaggle:144194": {
+    "region": "国外",
+    "title": "IEEE SSCI 2027 抢椅子资源分配策略赛（MAD Chairs）"
+  },
+  "pokemon-tcg-ai-battle-playground-2026": {
+    "region": "国外",
+    "title": "宝可梦集换式卡牌 AI 对战挑战赛 · 公开赛（Playground）"
+  },
+  "chroma-awards-season-2-game-division": {
+    "region": "国外",
+    "title": "Chroma 大奖第二季 · 游戏组"
+  },
+  "itch-laptopper-ai-game-jam-2026": {
+    "region": "国外",
+    "title": "2026 AI 游戏创作赛（LaptopperTheGOAT）"
+  },
+  "itch:422305": {
+    "region": "国外",
+    "title": "2026 AI 游戏创作赛（LaptopperTheGOAT）"
+  },
+  "pwr-global-build-challenge-season-1": {
+    "region": "国外",
+    "title": "PWR 全球开发挑战赛第一季 · AI 游戏创作"
+  },
+  "opengame-jam-1-ai-sponsor-tracks": {
+    "region": "国外",
+    "title": "首届 OpenGame 游戏创作赛 · 三项 AI 工具专项"
+  },
+  "codecup-tumbleweed-2027": {
+    "region": "国外",
+    "title": "CodeCup 2027 · 风滚草棋（Tumbleweed）程序对抗赛",
+    "tracks": ["风滚草棋 AI 对弈"]
+  },
+  "itch:422884": {
+    "region": "国外",
+    "title": "第六届 Jamference AI 游戏创作赛 · 微缩世界",
+    "summary": "一周内用 AI 制作一款新游戏，加入能出声的幽默旁白，并说明所用工具及用途。「微缩世界」是可选主题，契合度占总分的四分之一。",
+    "tracks": ["AI 游戏创作（须包含有声旁白）"],
+    "awards": ["参赛者从趣味性、AI 运用、完成度和主题契合度四方面互评，按平均分排名"],
+    "prizePool": "0（仅设荣誉排名）",
+    "topPrize": "0（榜首荣誉）"
+  },
+  "itch:423233": {
+    "region": "国外",
+    "title": "miwale 第 5 期 AI 游戏周赛 · 它在生长",
+    "summary": "围绕「它在生长」创作新游戏，至少在一个环节使用 AI，并填写所用工具。可单人或组队，游戏和 itch.io 作品页均须使用英文。",
+    "tracks": ["AI 辅助游戏创作（不限类型和引擎）"],
+    "awards": ["由投稿者随机互评，第一名获得 Discord 社群的「创作赛冠军」身份"],
+    "prizePool": "0（无现金奖金）",
+    "topPrize": "0（社群荣誉）"
+  },
+  "itch:423238": {
+    "region": "国外",
+    "title": "miwale 第 6 期 AI 游戏周赛 · 下雪了",
+    "summary": "以「下雪了」为主题，从开赛后开始制作新游戏。至少在一个环节使用 AI，并列出所用工具。游戏和 itch.io 作品页均须使用英文。",
+    "tracks": ["AI 辅助游戏创作（不限类型和引擎）"],
+    "awards": ["由投稿者随机互评，第一名获得 Discord 社群的「创作赛冠军」身份"],
+    "prizePool": "0（无现金奖金）",
+    "topPrize": "0（社群荣誉）"
+  },
+  "itch:423371": {
+    "region": "国外",
+    "title": "第三届 Gameotron 游戏创作赛 · 疯狂圣诞",
+    "summary": "借助 Gameotron 智能体生成可玩的网页游戏。你可以挑选方案、修改提示词或改进生成流程。主办方鼓励分享源码、测试报告和工具改进。",
+    "tracks": ["Gameotron 智能体生成网页游戏"]
+  },
+  "itch:422332": {
+    "region": "国外",
+    "title": "第六届 Focaccai AI 网页游戏创作赛",
+    "summary": "制作一款可在浏览器免费游玩的游戏，作品的大部分内容须由 AI 生成。允许在旧项目上开发，但提交版本须以新增内容为主。",
+    "tracks": ["AI 网页游戏创作", "Xiolabs 发行商选择奖"],
+    "awards": ["Xiolabs 选出三款游戏，每款获 100 美元"],
+    "prizePool": "300 美元（发行商选择奖三名合计）",
+    "topPrize": "100 美元（发行商选择奖）"
+  },
+  "itch:423285": {
+    "region": "国外",
+    "title": "从提示词到游戏 · 最佳 AI 游戏创作赛",
+    "summary": "七天内用 AI 制作免费网页游戏，同时支持电脑键鼠和手机触控。投稿时须分别说明两端的操作方式，并列出使用的全部 AI 工具。",
+    "tracks": ["跨端 AI 网页游戏创作"],
+    "awards": ["前三名获赛事页展示和社交媒体推荐，前两名获主办方评测文章介绍，冠军还可决定下期主题"]
+  },
+  "itch:423279": {
+    "region": "国外",
+    "title": "第七届 Jamference AI 游戏创作赛 · 冬日传统",
+    "summary": "一周内用 AI 制作可玩的新游戏，并说明所用工具及用途。「冬日传统」是可选主题，作品须满足开赛时公布的额外限制。",
+    "tracks": ["AI 游戏创作"],
+    "awards": ["参赛者从趣味性、AI 运用、完成度和主题契合度四方面互评，按平均分排名"],
+    "prizePool": "0（仅设荣誉排名）",
+    "topPrize": "0（榜首荣誉）"
+  },
+  "itch:423323": {
+    "region": "国外",
+    "title": "首届 AI 编程智能体对决 · 圣诞游戏创作赛",
+    "summary": "三天内用同一个 AI 编程智能体完成圣诞主题网页游戏的代码、画面和音频。除字体外，不得使用外部素材包或独立的图片、音乐生成工具。",
+    "tracks": ["单一 AI 编程智能体制作网页游戏"],
+    "awards": ["获奖游戏在结果公告中展示，另公布表现最佳的编程智能体"]
+  },
+  "itch:422853": {
+    "region": "国外",
+    "title": "第 4 期 Slapjam · 48 小时 AI 游戏创作赛",
+    "summary": "48 小时内用 AI 制作手机竖屏网页游戏，支持触控，在 itch.io 上传可直接试玩的 HTML5 版本。个人、团队和自主 AI 智能体均可参与。",
+    "tracks": ["竖屏网页游戏综合排名", "最佳主题运用奖", "最佳 Nimble Fox 游戏奖"],
+    "awards": ["前五名依次获 150、100、60、40、25 美元，最佳主题运用奖 125 美元可兼得", "最佳 Nimble Fox 游戏另获价值 500 美元的服务额度及合作计划名额"],
+    "prizePool": "500 美元现金，另设赞助商服务额度奖",
+    "topPrize": "150 美元现金（综合排名第一）"
+  },
+  "itch:423141": {
+    "region": "国外",
+    "title": "第 5 期 Slapjam · 48 小时 AI 游戏创作赛",
+    "summary": "48 小时内用 AI 制作手机竖屏网页游戏，支持触控，在 itch.io 上传可直接试玩的 HTML5 版本。评委从趣味性、视觉表现和主题契合度三方面打分。",
+    "tracks": ["竖屏网页游戏综合排名", "最佳主题运用奖"],
+    "awards": ["前五名依次获 150、100、60、40、25 美元，最佳主题运用奖 125 美元可兼得"],
+    "prizePool": "500 美元现金",
+    "topPrize": "150 美元现金（综合排名第一）"
+  },
+  "itch:423225": {
+    "region": "国外",
+    "title": "PromptJam 1.00 · 单条提示词游戏生成赛",
+    "summary": "用一条提示词让 AI 一次生成完整游戏，并公开该提示词。每人限投一款，作品须为小于 200 KB 的单个 HTML 文件，不得引用外部资源，须支持包括中文在内的 11 种语言。",
+    "tracks": ["单条提示词生成网页游戏"]
+  },
+  "kaggle:169879": {
+    "region": "国外",
+    "title": "MARL-1D 战术价值函数挑战赛",
+    "summary": "根据一维回合制对战的局面数据，预测玩家 0 获胜的概率。主办方按提交的胜率预测评分。"
+  },
+  "aicrowd:global-chess-challenge-2025": {
+    "region": "国外",
+    "title": "2025 全球国际象棋挑战赛",
+    "summary": "提交根据棋局文本选择走法并解释理由的语言模型。推理时不得调用棋类引擎、搜索程序或外部工具。",
+    "awards": ["第一名获 10,000 美元现金和 5,000 美元算力额度", "第二名获 5,000 美元现金和 2,000 美元算力额度", "第三名获 2,000 美元现金和 1,000 美元算力额度"]
+  },
+  "battle-training-promotedby-november-cup-2026": {
+    "region": "国外",
+    "title": "battle.training · promotedby.ai 十一月杯策略赛"
+  },
+  "evomeme-xmas-game-jam-2026": {
+    "region": "国外",
+    "title": "2026 EvoMeme 圣诞游戏创作赛"
+  },
+  "games-for-change-playground-game-makers-2026": {
+    "region": "国外",
+    "title": "Google Playground 游戏创作者挑战赛"
+  },
+  "jamference-ai-game-jam-hack-5": {
+    "region": "国外",
+    "title": "第五届 Jamference AI 游戏创作赛"
+  },
+  "itch:421910": {
+    "region": "国外",
+    "title": "第五届 Jamference AI 游戏创作赛",
+    "tracks": ["主题 AI 游戏创作", "Xorin 附加奖（限使用 Xorin 的作品）"]
+  },
+  "itch:422670": {
+    "region": "国外",
+    "title": "第八届终极 AI 游戏创作赛"
+  },
+  "itch:422692": {
+    "region": "国外",
+    "title": "第九届终极 AI 游戏创作赛",
+    "summary": "围绕必选主题「MU」制作游戏，至少在代码、美术或音频中的一个主要部分使用生成式 AI。可叠加第二主题「山谷」。",
+    "tracks": ["生成式 AI 游戏创作"],
+    "awards": ["投稿者互评排名，不设现金或实物奖"],
+    "prizePool": "0（无现金或实物奖品）",
+    "topPrize": "0（名次仅代表互评结果）"
+  },
+  "itch:422571": {
+    "region": "国外",
+    "title": "miwale 第 3 期 AI 游戏周赛",
+    "summary": "赛期内制作一款新游戏，至少在一个环节使用 AI 并公开工具清单。游戏和 itch.io 作品页均须使用英文。",
+    "tracks": ["AI 辅助游戏创作"],
+    "awards": ["前三名获得 Discord 社群的「创作赛冠军」身份"],
+    "prizePool": "0（无现金奖金）",
+    "topPrize": "0（社群荣誉）"
+  },
+  "itch:422939": {
+    "region": "国外",
+    "title": "miwale 第 4 期 AI 游戏周赛",
+    "summary": "赛期内制作一款新游戏，至少在一个环节使用 AI 并公开工具清单。游戏和 itch.io 作品页均须使用英文。",
+    "tracks": ["AI 辅助游戏创作"],
+    "awards": ["第一名获得 Discord 社群的「创作赛冠军」身份"],
+    "prizePool": "0（无现金奖金）",
+    "topPrize": "0（社群荣誉）"
+  },
+  "itch:422018": {
+    "region": "国外",
+    "title": "第 3 期 Slapjam · 48 小时 AI 游戏创作赛",
+    "summary": "以「一个按钮」为主题，在 48 小时内用 AI 制作手机竖屏网页游戏，并在 itch.io 发布可直接试玩的版本。",
+    "tracks": ["竖屏网页游戏综合排名", "最佳主题运用奖"],
+    "awards": ["前五名依次获 150、100、60、40、25 美元，最佳主题运用奖 125 美元可兼得"],
+    "prizePool": "500 美元现金",
+    "topPrize": "150 美元现金（综合排名第一）"
+  },
+  "itch:422530": {
+    "region": "国外",
+    "title": "轻松 2D 游戏创作赛 · 免费 AI 工具专场",
+    "summary": "自选主题，用免费 AI 工具辅助构思、编程、美术或音频制作，完成一款 2D 游戏。主办方推荐提交可在浏览器中运行的版本。",
+    "tracks": ["免费 AI 工具辅助 2D 游戏创作"]
+  },
+  "itch:422161": {
+    "region": "国外",
+    "title": "个人 AI 游戏开发新手赛 · 互评与学习",
+    "summary": "独立完成一款以「微小」为主题的游戏，至少在一个开发环节使用生成式 AI。投稿时简述如何诠释主题。",
+    "tracks": ["个人 AI 游戏创作"]
+  },
+  "itch:422438": {
+    "region": "国外",
+    "title": "Games for Change 2026–2027 学生挑战赛 · 游戏创作活动",
+    "summary": "以「重振旗鼓」为主题，设计一款帮助角色或群体克服逆境的游戏。投稿时须披露 AI 使用情况，活动本身没有要求使用 AI。"
+  },
+  "itch:419780": {
+    "region": "国外",
+    "title": "有意义的游戏创作赛 2026.2 · 迷你版",
+    "summary": "以「负担」为主题创作可玩的游戏。主办方明确禁止使用生成式 AI。"
+  }
+}

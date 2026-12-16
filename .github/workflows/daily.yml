@@ -7,6 +7,11 @@ on:
     paths:
       - '.github/workflows/daily.yml'
       - 'data/curated.json'
+      - 'data/latest.json'
+      - 'data/translations.json'
+      - 'data/exclusions.json'
+      - 'output/**'
+      - 'reports/**'
       - 'data/prize-reference-rates.json'
       - 'data/watchlist.json'
       - 'display/**'
@@ -42,26 +47,37 @@ jobs:
           node-version: '24'
       - name: 检验投稿时间、字段与采集逻辑
         run: npm test
-      - name: 核实官方页面并更新日报和周报
-        run: npm run daily
-      - name: 保存刊期、快照和归档入口
+      - name: 按规则采集，保存待复核初稿
+        if: github.event_name != 'push'
+        run: npm run daily -- --if-needed
+      - name: 保存规则结果和候选证据
+        if: github.event_name != 'push'
         run: |
-          git add -- output reports display/archive.js data/snapshots data/latest.json data/state.json
+          git add -- data/draft.json data/state.json
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "更新赛事日报 $(TZ=Asia/Shanghai date +%F)"
+          git commit -m "赛事规则初稿 $(TZ=Asia/Shanghai date +%F)"
           git push origin HEAD:main
+      - name: 核对复核稿和归档一致
+        if: github.event_name == 'push'
+        run: |
+          node -e "const s=require('./data/latest.json'); if (!s.reviewedAt || !s.collectedAt || s.reviewedAt !== s.asOf) throw Error('请先复核初稿')"
+          npm run render
+          git diff --exit-code -- reports/latest.md reports/weekly/latest.md display/archive.js
       - name: 整理网页、刊期归档和公开数据
+        if: github.event_name == 'push'
         run: |
           mkdir -p "$RUNNER_TEMP/competition-pages/data"
           cp -R index.html display output reports "$RUNNER_TEMP/competition-pages/"
           cp data/latest.json "$RUNNER_TEMP/competition-pages/data/"
       - name: 上传静态网页
+        if: github.event_name == 'push'
         uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b
         with:
           path: ${{ runner.temp }}/competition-pages
       - name: 检查是否已启用 GitHub Pages
+        if: github.event_name == 'push'
         id: pages
         env:
           GH_TOKEN: ${{ github.token }}

@@ -34,7 +34,7 @@ function layoutFrom(html) {
     article: [
       tag(articleTitle, "{{title}}", ' id="{{id}}"'),
       tag(intro, `${tag(children(intro)[0], "简介：")} {{intro}}`),
-      "{{points}}", tag(source, `${tag(sourceLabel, textOf(sourceLabel))} {{source}}`)
+      "{{points}}", tag(source, `${tag(sourceLabel, "来源")}　{{source}}`)
     ].join("\n"),
     point: tag(point, "{{text}}", ' class="report-point"'),
     paragraph: tag(point, "{{text}}"),

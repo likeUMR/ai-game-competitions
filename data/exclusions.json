@@ -1,0 +1,31 @@
+[
+  {
+    "id": "itch:419780",
+    "hideInArchive": true,
+    "url": "https://itch.io/jam/meaningful-games-jam-2026-2-mini-edition",
+    "reason": "本届明确禁止生成式 AI 制作代码、美术或音频。"
+  },
+  {
+    "id": "itch:422438",
+    "hideInArchive": true,
+    "url": "https://itch.io/jam/g4c-student-challenge-game-jam-2026-2027",
+    "reason": "只要求披露 AI 使用情况，未设置 AI 游戏任务。"
+  },
+  {
+    "id": "aicrowd:global-chess-challenge-2025",
+    "hideInArchive": true,
+    "url": "https://www.aicrowd.com/challenges/global-chess-challenge-2025",
+    "reason": "第二轮已于 2026 年 1 月 31 日结束，主办方已公布获奖日程。"
+  },
+  {
+    "id": "kaggle:169879",
+    "hideInArchive": true,
+    "url": "https://www.kaggle.com/competitions/marl-1d-arena-ai",
+    "reason": "2026 年 12 月 9 日已截止，实际提交的是胜率预测。"
+  },
+  {
+    "id": "lead:cac65c2bb68a5f4a987c",
+    "url": "https://hack123.henryht.sh/h/tencent-zaohua-voxel-game-jam-2026",
+    "reason": "目录标注 12 月 15 日已截稿，其后为投票期，暂无官方延期依据。"
+  }
+]

@@ -117,7 +117,7 @@ for (const period of [undefined, week]) {
     assert.match(textOf(section), /报名在 11 月 24 日结束/);
     assert.match(textOf(section), /前 3 名发放实物，价值未标明/);
     assert.match(textOf(section), /具体赛道 未公布/);
-    if (period) assert.match(textOf(section), /2026-11-23 to 2026-11-29 · 截至 2026-11-26 11:00/);
+    if (period) assert.match(textOf(section), /2026-11-23 至 2026-11-29 · 截至 2026-11-26 11:00/);
     assert.equal((markdown.match(/^[123]\. /gm) || []).length, 6);
     assert.ok(markdown.includes(`[官方发布页](<${first.url}>)`));
     assert.ok(markdown.includes("USD <strong>12,500.50</strong>〔1/1〕"));

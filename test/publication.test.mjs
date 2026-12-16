@@ -11,6 +11,7 @@ import {reportDay} from "../lib/catalog.mjs";
 import {isoWeek, publishSnapshot, rebuildPublications} from "../lib/publication.mjs";
 import {renderHtml, renderMarkdown} from "../lib/report.mjs";
 import {runDaily} from "../scripts/daily.mjs";
+import {finalize} from "../scripts/review.mjs";
 
 const renderer = {
   renderHtml: (...args) => JSON.stringify(["html", ...args]),
@@ -233,11 +234,14 @@ test("offline daily collection publishes the verified submission note and falls 
   await put(root, "index.html", "独立首页");
   await put(root, "data/curated.json", JSON.stringify([seed]));
   await put(root, "data/watchlist.json", JSON.stringify([{id: "manual", title: "手工登记线索", url: "https://organizer.test/product", urlRole: "reference"}]));
-  const verified = await runDaily(inputs);
+  await runDaily(inputs);
+  await assert.rejects(read(root, "data/latest.json"), {code: "ENOENT"});
+  const verified = await finalize(inputs);
   assert.equal(verified.open[0].submissionNote, seed.submissionNote);
   assert.deepEqual(verified.leads.map(item => item.id), ["manual"]);
   await put(root, "data/curated.json", JSON.stringify([{...seed, submissionNote: null}]));
-  const fallback = await runDaily(inputs);
+  await runDaily(inputs);
+  const fallback = await finalize(inputs);
   assert.equal(fallback.open[0].submissionNote, discovered.submissionNote);
   assert.deepEqual(JSON.parse(await read(root, "data/latest.json")), fallback);
   assert.equal(await read(root, "reports/weekly/latest.md"), renderMarkdown(fallback, isoWeek(snapshot.date)));

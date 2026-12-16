@@ -219,6 +219,7 @@ test("local track evidence does not borrow AI from other tracks, sponsors, examp
     ["跨学科作品征集", ["所有作品必须使用人工智能", "游戏创作赛道"]],
     ["全球 AI 创作大赛", ["游戏作品类"]], ["全球 AI 创作大赛", ["游戏分赛道：原创互动作品"]],
     ["高校AIGameJam", []], ["文化黑客松", ["专设 AI 游戏赛道"]],
+    ["魔搭 AI 公开赛", ["开放世界智能体、长程通用任务与游戏 Agent"]],
     ["开放创作大赛", ["请使用大模型开发可玩的小游戏"]],
     ["Game Jam", ["AI 工具可选", "AIGC专项赛道：制作原创关卡"]]
   ]) assert.ok(gameScope(heading, body), `${heading}: ${body}`);
@@ -416,7 +417,7 @@ test("Kaiwu skips archived years and closed individual tracks, without mistaking
   assert.ok(!mock.calls.some(call => call.url === `${arena}/old`));
 });
 
-test("AIPlayLab reads each card's labeled submission cutoff and Hack123 only emits domestic, dated, game-AI-specific directory entries", async () => {
+test("AIPlayLab reads the submission cutoff and Hack123 preserves region on dated AI game leads", async () => {
   const card = (slug, date) => `<li class="competition-card"><h2 class="competition-card-title">城市 AI 游戏创作大赛</h2><div class="competition-card-meta">报名中</div>
     <dl class="competition-card-dates"><div><dt>比赛日期</dt><dd>2026年11月1日 – 2027年1月9日</dd></div>
     <div><dt>报名截止</dt><dd>2026.10.01</dd></div><div><dt>投稿截止</dt><dd>${date}</dd></div></dl><a href="/topics/${slug}">查看比赛</a></li>`;
@@ -430,8 +431,10 @@ test("AIPlayLab reads each card's labeled submission cutoff and Hack123 only emi
   const {leads, observations} = await mock.run();
   assert.ok(observations.every(item => item.ok));
   assert.deepEqual(leads.map(item => [item.url, item.official]), [
-    ["https://aiplaylab.cn/topics/winter", true], ["https://hack123.henryht.sh/h/new", false]
+    ["https://aiplaylab.cn/topics/winter", true], ["https://hack123.henryht.sh/h/new", false],
+    ["https://hack123.henryht.sh/h/overseas", false]
   ]);
+  assert.equal(leads[2].region, "国外");
   assert.equal(leads[1].aliases, undefined);
 });
 
