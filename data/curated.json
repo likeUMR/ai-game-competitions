@@ -710,5 +710,92 @@
     "lastVerified": "2026-11-26",
     "status": "open",
     "verification": {"url": "https://itch.io/jam/ultimate-ai-powered-game-jam-8", "requiredText": ["Submissions open from 2026-11-19 12:00:00 to 2026-11-30 12:01:00", "You MUST use Generative AI tools", "Cash / Physical Prizes: **NONE.**"]}
+  },
+  {
+    "id": "itch:423424",
+    "title": "PROMPT & SHOOT",
+    "url": "https://itch.io/jam/the-best-ai-shooter",
+    "organizer": "@maestro_niyazi",
+    "summary": "Your mission is simple: create an awesome shooter game using artificial intelligence.",
+    "tracks": [],
+    "awards": [],
+    "submissionStart": "2026-12-17T08:00:00Z",
+    "submissionEnd": "2026-12-26T21:00:01Z",
+    "prizePool": null,
+    "topPrize": null,
+    "lastVerified": "2026-12-21",
+    "status": "open",
+    "region": "国外",
+    "evidence": [
+      {
+        "url": "https://itch.io/jam/the-best-ai-shooter",
+        "note": "已复核主办方投稿窗口（UTC）及 AI 要求。个人或团队在赛期内用 AI 制作一款射击游戏。不限引擎和视角，投稿时须说明所用的 AI 工具。"
+      }
+    ],
+    "verification": {
+      "url": "https://itch.io/jam/the-best-ai-shooter",
+      "requiredText": [
+        "Submissions open from 2026-12-17 08:00:00 to 2026-12-26 21:00:01",
+        "AI must be used during development"
+      ]
+    }
+  },
+  {
+    "id": "itch:423474",
+    "title": "Ultimate AI-Powered Game Jam #10",
+    "url": "https://itch.io/jam/ultimate-ai-powered-game-jam-10",
+    "organizer": "michyo",
+    "summary": "Gen-AI Usage Required: You MUST use Generative AI tools (LLMs, image generators, music/audio generation, code assistants, etc.) for at least one major component of your project.",
+    "tracks": [],
+    "awards": [],
+    "submissionStart": "2026-12-17T12:00:00Z",
+    "submissionEnd": "2026-12-31T12:00:00Z",
+    "prizePool": null,
+    "topPrize": null,
+    "lastVerified": "2026-12-21",
+    "status": "open",
+    "region": "国外",
+    "evidence": [
+      {
+        "url": "https://itch.io/jam/ultimate-ai-powered-game-jam-10",
+        "note": "已复核主办方投稿窗口（UTC）及 AI 要求。至少一个主要部分须使用生成式 AI，提交能运行的游戏原型、工具或互动体验。可用未参加过其他游戏创作赛的旧项目。"
+      }
+    ],
+    "verification": {
+      "url": "https://itch.io/jam/ultimate-ai-powered-game-jam-10",
+      "requiredText": [
+        "Submissions open from 2026-12-17 12:00:00 to 2026-12-31 12:00:00",
+        "You MUST use Generative AI tools"
+      ]
+    }
+  },
+  {
+    "id": "itch:423238",
+    "title": "Weekly AI Game Jam #6",
+    "url": "https://itch.io/jam/miwale-weekly-ai-game-jam-6",
+    "organizer": "Milchinien, miwale Games",
+    "summary": "Build your game once the jam opens. Yes, please use AI somewhere in your project.",
+    "tracks": [],
+    "awards": [],
+    "submissionStart": "2026-12-18T12:00:00Z",
+    "submissionEnd": "2026-12-23T17:00:00Z",
+    "prizePool": null,
+    "topPrize": null,
+    "lastVerified": "2026-12-21",
+    "status": "open",
+    "region": "国外",
+    "evidence": [
+      {
+        "url": "https://itch.io/jam/miwale-weekly-ai-game-jam-6",
+        "note": "已复核主办方投稿窗口（UTC）及 AI 要求。以「下雪了」为主题，从开赛后开始制作新游戏。至少在一个环节使用 AI，并列出所用工具。游戏和 itch.io 作品页均须使用英文。"
+      }
+    ],
+    "verification": {
+      "url": "https://itch.io/jam/miwale-weekly-ai-game-jam-6",
+      "requiredText": [
+        "Submissions open from 2026-12-18 12:00:00 to 2026-12-23 17:00:00",
+        "Snowing"
+      ]
+    }
   }
 ]
