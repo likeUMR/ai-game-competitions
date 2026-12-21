@@ -2,12 +2,15 @@ name: 每日在投赛事
 on:
   schedule:
     - cron: '17 0 * * *'
+    - cron: '37 6 * * *'
   push:
     branches: [main]
     paths:
       - '.github/workflows/daily.yml'
       - 'data/curated.json'
       - 'data/latest.json'
+      - 'data/snapshots/**'
+      - 'test/**'
       - 'data/translations.json'
       - 'data/exclusions.json'
       - 'output/**'
@@ -33,7 +36,7 @@ jobs:
     permissions:
       contents: write
     outputs:
-      pages_enabled: ${{ steps.pages.outputs.enabled }}
+      release: ${{ steps.release.outputs.sha }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
@@ -47,45 +50,52 @@ jobs:
           node-version: '24'
       - name: 检验投稿时间、字段与采集逻辑
         run: npm test
-      - name: 按规则采集，保存待复核初稿
-        if: github.event_name != 'push'
-        run: npm run daily -- --if-needed
-      - name: 保存规则结果和候选证据
+      - name: 采集初稿，延迟到达时保护已复核的刊期
         if: github.event_name != 'push'
         run: |
-          git add -- data/draft.json data/state.json
+          if [[ "$GITHUB_EVENT_NAME" == schedule && "${{ github.event.schedule }}" == '37 6 * * *' ]]; then
+            node -e "const s=require('./data/latest.json'),d=require('./data/draft.json').snapshot;process.exit([s.date,d.date].includes(process.argv[1])?0:1)" "$(date +%F)" || npm run daily -- --if-needed
+            node scripts/continuity.mjs
+          else
+            npm run daily -- --if-needed
+          fi
+      - name: 保存初稿或延续已经核准的赛事
+        if: github.event_name != 'push'
+        run: |
+          git add -- data/draft.json data/state.json data/latest.json data/snapshots reports output display/archive.js
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "赛事规则初稿 $(TZ=Asia/Shanghai date +%F)"
-          git push origin HEAD:main
-      - name: 核对复核稿和归档一致
-        if: github.event_name == 'push'
+          if git diff --cached --quiet -- data/latest.json; then kind=赛事规则初稿; else kind=临时延续已复核赛事; fi
+          git commit -m "$kind $(date +%F)"
+          for delay in 0 5 15; do
+            sleep "$delay"
+            if git push origin HEAD:main && [[ "$(git ls-remote origin refs/heads/main | cut -f1)" == "$(git rev-parse HEAD)" ]]; then exit 0; fi
+          done
+          echo "::error::推送或 main 校验失败，检查并发提交和仓库写权限"
+          exit 1
+      - name: 核对发布数据、默认刊期和归档
+        if: github.event_name == 'push' || github.event.schedule == '37 6 * * *'
+        id: release
         run: |
-          node -e "const s=require('./data/latest.json'); if (!s.reviewedAt || !s.collectedAt || s.reviewedAt !== s.asOf) throw Error('请先复核初稿')"
+          node -e "const s=require('./data/latest.json'); if (!s.collectedAt || !(s.reviewedAt && s.reviewedAt === s.asOf || s.carriedFrom && !s.reviewedAt)) throw Error('不能发布未经核准的初稿')"
           npm run render
           git diff --exit-code -- reports/latest.md reports/weekly/latest.md display/archive.js
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - name: 整理网页、刊期归档和公开数据
-        if: github.event_name == 'push'
+        if: steps.release.outputs.sha != ''
         run: |
           mkdir -p "$RUNNER_TEMP/competition-pages/data"
           cp -R index.html display output reports "$RUNNER_TEMP/competition-pages/"
           cp data/latest.json "$RUNNER_TEMP/competition-pages/data/"
       - name: 上传静态网页
-        if: github.event_name == 'push'
+        if: steps.release.outputs.sha != ''
         uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b
         with:
           path: ${{ runner.temp }}/competition-pages
-      - name: 检查是否已启用 GitHub Pages
-        if: github.event_name == 'push'
-        id: pages
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api "repos/$GITHUB_REPOSITORY" --jq '"enabled=\(.has_pages)"' >> "$GITHUB_OUTPUT"
-
   deploy:
     needs: publish
-    if: needs.publish.outputs.pages_enabled == 'true'
+    if: needs.publish.outputs.release != ''
     permissions:
       pages: write
       id-token: write
@@ -98,3 +108,20 @@ jobs:
       - name: 发布赛事日报和周报到 GitHub Pages
         id: deployment
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
+
+  verify:
+    needs: [publish, deploy]
+    runs-on: ubuntu-latest
+    timeout-minutes: 16
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ needs.publish.outputs.release }}
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '24'
+      - name: 回读正式入口、日报周报和数据，缺复核或部署未生效均报错
+        run: node scripts/check-pages.mjs --wait ${{ github.event_name == 'schedule' && '--today' || '' }}

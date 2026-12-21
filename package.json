@@ -9,6 +9,9 @@
     "review": "node scripts/review.mjs",
     "finalize": "node scripts/review.mjs --finalize",
     "render": "node scripts/render.mjs",
+    "preflight": "node scripts/ship.mjs --preflight",
+    "ship": "node scripts/ship.mjs",
+    "check:pages": "node scripts/check-pages.mjs --today",
     "test": "node --test"
   }
 }

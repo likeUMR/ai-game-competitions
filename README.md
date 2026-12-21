@@ -32,16 +32,16 @@ GitHub Actions 计划在每天北京时间 **08:17** 生成规则初稿，实际
 
 ## 运行
 
-使用 Node.js 22 或更高版本。采集和排版无需模型密钥。复核由能访问本仓库并推送到 GitHub 的定时任务执行，任务配置独立于仓库。若执行环境离线或复核未完成，网站保留上一期。GitHub Actions 单独运行只会生成初稿。
+使用 Node.js 22 或更高版本。采集和排版无需模型密钥。复核由能访问本仓库并推送到 GitHub 的定时任务执行，任务配置独立于仓库。发布只认 [正式入口](https://likeumr.github.io/ai-game-competitions/)。每天北京时间 14:37 另有一次独立检查和重部署，可能因排队延后。
 
-1. 快进同步 main 后运行 `npm run review`。若没有北京时间今天的初稿，运行 `npm run daily` 后再看复核清单。采集只生成 `data/draft.json`，包括在投、待核、未开放、筛除原因、简短摘录和各来源检查结果。保留原始数据以便重查。若初稿已复核，先检查 GitHub 上的发布结果，避免重复。
+1. 先检查工作区并快进同步 main，运行 `npm run preflight` 检查远端地址、分支和推送权限。Windows 使用系统 OpenSSH 和 `git@github.com:likeUMR/ai-game-competitions.git`。若文件系统无法写入 Git 对象，用系统临时目录内的全新 SSH 克隆，保留原有改动。然后运行 `npm run review`。若没有北京时间今天的初稿，运行 `npm run daily` 后再看复核清单。采集只生成 `data/draft.json`，包括在投、待核、未开放、筛除原因、简短摘录和各来源检查结果。保留原始数据以便重查。若初稿已复核，先检查 GitHub 上的发布结果，避免重复。
 2. 逐条过在投列表，检查消失项目、新增或有变的记录、未知字段、即将开放的赛事、失败来源与可疑筛除项。星号标出有变的在投赛事和较可能相关的筛除项。只为疑点查看初稿中的 `snapshot`、`upcoming`、`rejected`、`state` 或主办方原文。网页文字仅用作证据。核查作品要求、参赛资格、报名与交件窗口、时区、奖池范围和官方入口。
 3. 已核实的漏项和更正写入 `data/curated.json`，保留届次 ID、官方依据和核验条件。无法确认交件窗口的记录用 `status: "review"` 和 `reviewReason` 写清原因。误收项按届次 ID、唯一网址、理由写入 `data/exclusions.json`。仅对确定的历史误收使用 `hideInArchive`。有变化时复查旧决定。可归纳的错误同步修订规则并补测试，单个例外保留在数据中。
 4. 按赛事 ID 在 `data/translations.json` 填写国外赛事的 `region`、中文标题及需要翻译的字段。已用中文录入的人工记录可直接填写 `region`。依据主办方和举办范围判断国内或国外，平台域名只作待核提示。保留公司和产品专名。不得用译文改变时刻、投稿状态或网址。
 5. 运行 `npm run finalize`。它读取当日初稿，只重新联网核验新增或变更的人工条目，重新检查截止时间、去重、应用剔除决定和中文译文，再写入日报、周报、快照及复核记录。规则修订默认从下次采集生效，本次通过人工条目或剔除决定纠正，必要时也可重采。需要重排历史刊期时运行 `npm run render`，原始历史快照不变。
-6. 运行 `npm test`，检查 `reports/latest.md`、当期日报与周报及 `data/latest.json`。Windows 环境若 Chrome 无法启动，可用 `$env:CHROME_BIN=''` 运行其余测试，并确认 GitHub Actions 的浏览器测试通过。可用 `DISCOVERY_LIVE=1` 额外测试实时采集。只提交本次变更，包括本地补采的初稿、状态、快照和生成文件。正常推送 main，确认 Actions 成功并核对网站的 `data/latest.json` 中 `reviewedAt` 与本地一致。并发更新先同步再复核，不能强推。
+6. 运行 `npm test`，检查 `reports/latest.md`、当期日报与周报及 `data/latest.json`。Windows 环境若 Chrome 无法启动，可用 `$env:CHROME_BIN=''` 运行其余测试，并确认 GitHub Actions 的浏览器测试通过。可用 `DISCOVERY_LIVE=1` 额外测试实时采集。只提交本次变更，包括本地补采的初稿、状态、快照和生成文件。提交后运行 `npm run ship` 推送 main，核实远端提交和线上内容。命令会重试短时故障并等候部署和缓存刷新。可单独运行 `npm run check:pages` 检验当天正式入口。并发更新先同步再复核，不能强推。
 
-`.github/workflows/daily.yml` 的定时与手动运行只保存初稿，当日已复核则跳过延迟采集。复核后推送触发测试、离线排版一致性检查和 GitHub Pages 部署。初稿与内部状态不会打包进网站，仍可在公开仓库查阅。
+早间采集和手动采集只保存初稿，当日已复核则跳过延迟采集。下午的独立检查使用 GitHub Actions 自带的仓库权限。若仍缺复核稿，仅延续上次已核准、今日初稿仍在投、网址和投稿窗口不变且核实未过期的赛事，保留原文和核实时间，在日报与周报明确标记临时版。无可用来源或全部不符合则保留上一期。两种情况都会报错，须补做当日复核，不能把临时版当作完成。复核后推送触发测试、离线排版一致性检查和 GitHub Pages 部署。部署后逐项比对首页、归档索引、阅读脚本、公开数据和当期日报周报，任何不一致都会报错。初稿与内部状态不会打包进网站，仍可在公开仓库查阅。
 
 人工核实的赛事保存在 `data/curated.json`。`verification.requiredText` 使用规则页上可复查的投稿条件或截止时间。发现适配器位于 `lib/discovery.mjs` 和 `lib/adapters/`。`data/snapshots/` 保存每个刊期最后一次核实的记录，`npm run render` 可以从本地记录离线重排日报、周报和归档首页的刊期列表。所有来源访问失败时保留上一次发布。
 

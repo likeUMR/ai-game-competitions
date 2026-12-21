@@ -109,6 +109,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     process.exit(0);
   }
   const snapshot = await runDaily();
+  if (snapshot.deferred) process.exitCode = 1;
   console.log(snapshot.deferred ? `${snapshot.date} · 正式赛事复核未成功，保留上一期并保存 ${snapshot.leads.length} 条线索` :
     `初稿 ${snapshot.date} · 可投稿 ${snapshot.open.length} 场 · 待复核 ${snapshot.review.length} 场 · 线索 ${snapshot.leads.length} 条 · 来源检查 ${snapshot.sources.filter(item => item.ok).length}/${snapshot.sources.length}`);
 }
