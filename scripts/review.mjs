@@ -1,3 +1,4 @@
+import {isMain} from "../lib/entry.mjs";
 import {resolve} from "node:path";
 import {fileURLToPath} from "node:url";
 import {boundary, classify, cleanRecord, mergeRecords, reportDay, sameEvent} from "../lib/catalog.mjs";
@@ -82,7 +83,7 @@ export async function finalize({root = project, now = new Date(), fetchImpl = fe
   return result;
 }
 
-if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+if (isMain(import.meta)) {
   if (process.argv.includes("--finalize")) {
     const result = await finalize();
     console.log(result.date + " 复核稿，在投 " + result.open.length + " 场，国外 " +

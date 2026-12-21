@@ -1,3 +1,4 @@
+import {isMain} from "../lib/entry.mjs";
 import {resolve} from "node:path";
 import {fileURLToPath} from "node:url";
 import {eligibility, reportDay} from "../lib/catalog.mjs";
@@ -33,7 +34,7 @@ export function carryForward(latest, draft, exclusions, now) {
     open, review: [], leads: [], sources: snapshot.sources};
 }
 
-if (resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+if (isMain(import.meta)) {
   const data = name => readJson(resolve(root, "data", name + ".json"));
   const next = carryForward(await data("latest"), await data("draft"), await data("exclusions"), new Date());
   if (next) {

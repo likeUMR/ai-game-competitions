@@ -1,3 +1,4 @@
+import {isMain} from "../lib/entry.mjs";
 import {readFile, rename, writeFile} from "node:fs/promises";
 import {resolve} from "node:path";
 import {fileURLToPath} from "node:url";
@@ -102,7 +103,7 @@ export async function runDaily({root = project, now = new Date(), discoverImpl, 
   return snapshot;
 }
 
-if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+if (isMain(import.meta)) {
   const latest = await readJson(resolve(project, "data/latest.json"), {});
   if (process.argv.includes("--if-needed") && latest.reviewedAt && latest.date === reportDay(new Date())) {
     console.log("今日已复核，跳过延迟的采集。");

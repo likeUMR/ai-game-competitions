@@ -1,7 +1,6 @@
+import {isMain} from "../lib/entry.mjs";
 import {readFile} from "node:fs/promises";
 import {setTimeout as wait} from "node:timers/promises";
-import {resolve} from "node:path";
-import {fileURLToPath} from "node:url";
 import {isoWeek} from "../lib/publication.mjs";
 import {reportDay} from "../lib/catalog.mjs";
 
@@ -42,7 +41,7 @@ export async function checkPages(pages, fetchImpl = fetch) {
   if (errors.length) throw Error(errors.join("\n"));
 }
 
-if (resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+if (isMain(import.meta)) {
   const pages = await expectedPages(process.argv.includes("--today") && reportDay(new Date()));
   const latest = JSON.parse(pages.get("data/latest.json"));
   const deadline = Date.now() + (process.argv.includes("--wait") ? 720000 : 0);
