@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-22",
-  "asOf": "2026-12-22T14:30:03.922Z",
-  "collectedAt": "2026-12-22T06:47:15.992Z",
+  "date": "2026-12-23",
+  "asOf": "2026-12-23T14:13:39.588Z",
+  "collectedAt": "2026-12-23T06:05:19.723Z",
   "carriedFrom": "2026-12-21T08:45:51.939Z",
   "open": [
     {
@@ -91,58 +91,6 @@
       "status": "open",
       "reviewReason": null,
       "originalTitle": "IEEE SSCI 2027 MAD Chairs Tournament"
-    },
-    {
-      "id": "chroma-awards-season-2-game-division",
-      "title": "Chroma 大奖第二季 · 游戏组",
-      "url": "https://chromaawards.com/prizes#game",
-      "organizer": "ElevenLabs（The Chroma Awards）",
-      "summary": "使用至少一种 AI 工具制作可在浏览器试玩的游戏，附游戏链接及玩法视频，在五类中择一投稿。实质使用 Meshy 的作品另有机会获年度游戏奖。",
-      "publishedAt": "2026-10-19T12:00:00.000Z",
-      "publishedAtSource": "https://elevenlabs.io/blog/chroma-awards-season-two-announcement",
-      "submissionNote": "游戏分部的五个类别共用交稿窗口，均于太平洋时间 2027 年 1 月 7 日 23:45 截稿。",
-      "tracks": [
-        "街机与派对",
-        "实验与开放形式",
-        "互动叙事",
-        "音乐与节奏",
-        "益智与策略"
-      ],
-      "awards": [
-        "五类均设 2,000、1,000、500 美元名次奖，互动叙事第一名另有 Pickford 奖励",
-        "Meshy 年度游戏奖含颁奖礼邀请、机票、住宿及一年 Meshy 服务"
-      ],
-      "submissionStart": "2026-10-19T12:00:00-07:00",
-      "submissionEnd": "2027-01-07T23:45:00-08:00",
-      "prizePool": "游戏分部官方列出奖品总值 20,500 美元，五类逐项列明的现金合计 17,500 美元，另有服务及旅行奖",
-      "topPrize": "最高单项现金为 2,000 美元，另设 Meshy 年度游戏奖，含最高价值 3,000 美元的不可折现旅行礼包及一年 Meshy 服务",
-      "evidence": [
-        {
-          "url": "https://chromaawards.com/terms",
-          "note": "正式规则第 2 节明确交稿窗口为 10 月 19 日中午 12:00 至 1 月 7 日 23:45 太平洋时间。第 3 节要求作品至少使用一种 AI 工具，并列出游戏分部五类与 Meshy 年度游戏奖。颁奖礼旅行礼包的成本上限为 3,000 美元。"
-        },
-        {
-          "url": "https://submit.chromaawards.com/",
-          "note": "主办方第二季交稿平台有 Submit 入口并显示距截止倒计时。"
-        },
-        {
-          "url": "https://chromaawards.com/prizes#game",
-          "note": "游戏分部单列 20,500 美元。五个类别的奖项页各列 3,500 美元现金。仅统计游戏分部。"
-        },
-        {
-          "url": "https://chromaawards.com/prizes/game-interactive-narrative-presented-by-pickford",
-          "note": "互动叙事分类列出公开可玩、英语或英文字幕及玩法视频要求，第一名另获 Pickford 奖。"
-        },
-        {
-          "url": "https://chromaawards.com/prizes/game-meshy-game-of-the-year-award",
-          "note": "年度游戏奖要求实际使用 Meshy，奖品为旅行、活动邀请与服务。"
-        }
-      ],
-      "lastVerified": "2026-12-21",
-      "status": "open",
-      "reviewReason": null,
-      "region": "国外",
-      "originalTitle": "The Chroma Awards Season 2 · 游戏分部"
     },
     {
       "id": "itch:422305",
@@ -657,7 +605,7 @@
     {
       "source": "Kaggle",
       "ok": true,
-      "detail": "活动列表「chess」检出 0 个待核验项目",
+      "detail": "活动列表「平台精选」检出 5 个待核验项目",
       "url": "https://www.kaggle.com/competitions"
     },
     {
@@ -669,13 +617,13 @@
     {
       "source": "Kaggle",
       "ok": true,
-      "detail": "活动列表「平台精选」检出 5 个待核验项目",
+      "detail": "活动列表「agents」检出 0 个待核验项目",
       "url": "https://www.kaggle.com/competitions"
     },
     {
       "source": "Kaggle",
       "ok": true,
-      "detail": "活动列表「agents」检出 0 个待核验项目",
+      "detail": "活动列表「chess」检出 0 个待核验项目",
       "url": "https://www.kaggle.com/competitions"
     },
     {
@@ -783,13 +731,13 @@
     {
       "source": "itch.io",
       "ok": true,
-      "detail": "官方列表检出 373 个新候选，另复核已知赛事",
+      "detail": "官方列表检出 397 个新候选，另复核已知赛事",
       "url": "https://itch.io/jams"
     },
     {
       "source": "itch.io",
       "ok": true,
-      "detail": "正文核验 16/16 个关键词候选，轮查 12/357 个其他项目",
+      "detail": "正文核验 16/16 个关键词候选，轮查 12/381 个其他项目",
       "url": "https://itch.io/jams"
     },
     {
@@ -1024,6 +972,66 @@
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/if-short-games-showcase-2026"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "赛事已结束或取消（After the jam is over, all participants retain ownership of their work. Feel free to keep working on your game after th…）",
+      "url": "https://itch.io/jam/iguwinterjam2027"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/illinois-state-university-winter-2026-2027-game-jam"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/improve-my-game-jam-48"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/indiepocalypse-issue-86-paying-anthology"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/innocent-goblin-srd-game-jam"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/interactive-fiction-showcase-2026"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/inventors-fair-proxy-jam"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/isometric-zombie-survival-jam"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/italocurso-2026"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
       "url": "https://itch.io/jam/jam-academy-2027-france"
     },
     {
@@ -1031,66 +1039,6 @@
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
       "url": "https://itch.io/jam/jam-academy-2027-tahiti"
-    },
-    {
-      "source": "itch.io",
-      "ok": true,
-      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/jam-for-all-basic-dialects-8"
-    },
-    {
-      "source": "itch.io",
-      "ok": true,
-      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/jame-gam-christmas-edition"
-    },
-    {
-      "source": "itch.io",
-      "ok": true,
-      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/jamidad26"
-    },
-    {
-      "source": "itch.io",
-      "ok": true,
-      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/jbjam"
-    },
-    {
-      "source": "itch.io",
-      "ok": true,
-      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/jingle-jam-2027"
-    },
-    {
-      "source": "itch.io",
-      "ok": true,
-      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/joystix-dtu-winter-game-jam"
-    },
-    {
-      "source": "itch.io",
-      "ok": true,
-      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/judah-jam-5"
-    },
-    {
-      "source": "itch.io",
-      "ok": true,
-      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/k-i-s-s"
-    },
-    {
-      "source": "itch.io",
-      "ok": true,
-      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/kamas-jam"
-    },
-    {
-      "source": "itch.io",
-      "ok": true,
-      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/kart-for-a-cause"
     },
     {
       "source": "AIcrowd",
@@ -1299,8 +1247,8 @@
     {
       "source": "The Chroma Awards Season 2 · 游戏分部",
       "url": "https://chromaawards.com/terms",
-      "ok": true,
-      "detail": "已核对官方条款"
+      "ok": false,
+      "detail": "官方页面内容已变，投稿条款待复核"
     },
     {
       "source": "OpenGame Game Jam #1 · 三项 AI 工具专项",
@@ -1342,7 +1290,7 @@
       "source": "魔搭社区活动目录",
       "url": "https://modelscope.cn/events",
       "ok": true,
-      "detail": "发现 2 条相关公告，目录 21/41，检查第 1、3 页，轮查候选 1/1"
+      "detail": "发现 2 条相关公告，目录 40/42，检查第 1、2 页，轮查候选 1/1"
     },
     {
       "source": "腾讯游点灵官方赛事目录",
