@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-27",
-  "asOf": "2026-12-27T13:51:32.946Z",
-  "collectedAt": "2026-12-27T05:50:47.860Z",
+  "date": "2026-12-29",
+  "asOf": "2026-12-28T17:10:03.402Z",
+  "collectedAt": "2026-12-28T17:09:53.456Z",
   "carriedFrom": "2026-12-21T08:45:51.939Z",
   "open": [
     {
@@ -46,58 +46,6 @@
       "reviewReason": null,
       "region": "国外",
       "originalTitle": "The Pokémon Company · PTCG AI Battle Challenge Playground"
-    },
-    {
-      "id": "itch:422305",
-      "title": "2026 AI 游戏创作赛（LaptopperTheGOAT）",
-      "url": "https://itch.io/jam/ai-game-jam-2026-yes-sir",
-      "organizer": "LaptopperTheGOAT",
-      "summary": "自选主题制作一款新游戏，在代码、图形或模型中使用 AI，并提交可运行的 EXE 文件。",
-      "tracks": [
-        "自选主题 AI 游戏创作"
-      ],
-      "awards": [
-        "社群排名与公开荣誉"
-      ],
-      "submissionStart": "2026-11-15T18:43:16Z",
-      "submissionEnd": "2026-12-31T18:43:39Z",
-      "prizePool": null,
-      "topPrize": null,
-      "evidence": [
-        {
-          "url": "https://itch.io/jam/ai-game-jam-2026-yes-sir",
-          "note": "AI 要求：Must use any amount of AI"
-        },
-        {
-          "url": "https://itch.io/jam/ai-game-jam-2026-yes-sir",
-          "note": "游戏任务：Welcome to the Ai game jam of 2026!"
-        },
-        {
-          "url": "https://itch.io/jam/ai-game-jam-2026-yes-sir",
-          "note": "投稿开始 2026-11-15T18:43:16Z；itch.io 投稿窗口起点 2026-11-15T18:43:16Z"
-        },
-        {
-          "url": "https://itch.io/jam/ai-game-jam-2026-yes-sir",
-          "note": "投稿截止 2026-12-31T18:43:39Z；itch.io 投稿窗口终点 2026-12-31T18:43:39Z"
-        },
-        {
-          "url": "https://itch.io/jam/ai-game-jam-2026-yes-sir",
-          "note": "主办条款要求实际使用 AI、制作新游戏并提交 EXE，奖项只写社群荣誉。itch.io 组件显示实际投稿起止及截止倒计时。"
-        },
-        {
-          "url": "https://itch.io/jams/in-progress?page=5",
-          "note": "查验当日平台在投列表标明此 Jam 为排名赛，含已收作品数和 UTC 截止 2026-12-31T18:43:39Z。"
-        },
-        {
-          "url": "https://itch.io/jam/ai-game-jam-2026-yes-sir/entries",
-          "note": "公开作品页可复查本届已提交的游戏。"
-        }
-      ],
-      "lastVerified": "2026-12-21T05:44:46.064Z",
-      "status": "open",
-      "reviewReason": null,
-      "region": "国外",
-      "originalTitle": "AI Game jam 2026"
     },
     {
       "id": "pwr-global-build-challenge-season-1",
@@ -424,13 +372,13 @@
     {
       "source": "Kaggle",
       "ok": true,
-      "detail": "活动列表「agents」检出 0 个待核验项目",
+      "detail": "活动列表「chess」检出 0 个待核验项目",
       "url": "https://www.kaggle.com/competitions"
     },
     {
       "source": "Kaggle",
       "ok": true,
-      "detail": "活动列表「chess」检出 0 个待核验项目",
+      "detail": "活动列表「agents」检出 0 个待核验项目",
       "url": "https://www.kaggle.com/competitions"
     },
     {
@@ -550,13 +498,13 @@
     {
       "source": "itch.io",
       "ok": true,
-      "detail": "官方列表检出 377 个新候选，另复核已知赛事",
+      "detail": "官方列表检出 383 个新候选，另复核已知赛事",
       "url": "https://itch.io/jams"
     },
     {
       "source": "itch.io",
       "ok": true,
-      "detail": "正文核验 14/14 个关键词候选，轮查 12/363 个其他项目",
+      "detail": "正文核验 19/19 个关键词候选，轮查 12/364 个其他项目",
       "url": "https://itch.io/jams"
     },
     {
@@ -694,18 +642,6 @@
     {
       "source": "itch.io",
       "ok": true,
-      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/howljam"
-    },
-    {
-      "source": "itch.io",
-      "ok": true,
-      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/play-talk-jam"
-    },
-    {
-      "source": "itch.io",
-      "ok": true,
       "detail": "已发现 Weekly AI Game Jam #7（open）",
       "url": "https://itch.io/jam/weekly-ai-game-jam-5"
     },
@@ -723,6 +659,18 @@
     },
     {
       "source": "itch.io",
+      "ok": false,
+      "detail": "赛事详情读取失败（HTTP 429）",
+      "url": "https://itch.io/jam/the-travelling-agent-2"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/compositors-vs-ai-villancicos"
+    },
+    {
+      "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
       "url": "https://itch.io/jam/janhacks-2027"
@@ -731,13 +679,31 @@
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/the-travelling-agent-2"
+      "url": "https://itch.io/jam/usecases-on-artificial-intelligence"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/usecases-on-artificial-intelligence"
+      "url": "https://itch.io/jam/howljam"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/super-free-ai-game-jam-3"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "已发现 Jamference 8: Deserts and Desserts（upcoming）",
+      "url": "https://itch.io/jam/jamference-ai-game-jam-hack-8"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "已发现 AITH Game Jam（upcoming）",
+      "url": "https://itch.io/jam/aith-game-jam"
     },
     {
       "source": "itch.io",
@@ -754,8 +720,20 @@
     {
       "source": "itch.io",
       "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/vibe-indie-roulette-jam-2026"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
       "detail": "已发现 AI GAME JAM（open）",
       "url": "https://itch.io/jam/aigamejam"
+    },
+    {
+      "source": "itch.io",
+      "ok": true,
+      "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
+      "url": "https://itch.io/jam/promptjam"
     },
     {
       "source": "itch.io",
@@ -779,73 +757,73 @@
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/all-in-pixel-jam-3"
+      "url": "https://itch.io/jam/denpa-narratives-jam"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/amare-games-festival-2027"
+      "url": "https://itch.io/jam/dis-monthly-progress-feedback-jam-dec-2026"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/amigamejam"
+      "url": "https://itch.io/jam/dogeased-strange-game-jam-2027"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/angeldustjdr-la-jam-des-10-ans"
+      "url": "https://itch.io/jam/drunk-yeti-arcade-jam-1"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/anime-game-dev-jam-3-"
+      "url": "https://itch.io/jam/ds-homebrew-jam-2"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/appedu-obo-2026"
+      "url": "https://itch.io/jam/dtj-ggj-2027"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/arcadium-nexus-open-showcase-challenge"
+      "url": "https://itch.io/jam/dtj36-34"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/architect-10-an-iterative-development-framework"
+      "url": "https://itch.io/jam/dtj36-35"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/ashen-isle-cozy-jam"
+      "url": "https://itch.io/jam/dutch-game-jam-8-winter-2026-2027"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/axmeds-winter-jam"
+      "url": "https://itch.io/jam/dwarf-jam-continued"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/bad-art-visual-novel-jam"
+      "url": "https://itch.io/jam/ebhs-winter-game-jam-2026"
     },
     {
       "source": "itch.io",
       "ok": true,
       "detail": "候选正文未同时证实游戏任务及核心 AI 要求或专门赛道",
-      "url": "https://itch.io/jam/bc-compliant-primitive-jam"
+      "url": "https://itch.io/jam/ecoknowgames-jam-"
     },
     {
       "source": "AIcrowd",
@@ -928,8 +906,8 @@
     {
       "source": "Tripothon 第 1.5 季全球游戏创作赛「第零章」",
       "url": "https://itch.io/jam/tripo-game-jam-chapter-zero",
-      "ok": true,
-      "detail": "已核对官方条款"
+      "ok": false,
+      "detail": "官方页面内容已变，投稿条款待复核"
     },
     {
       "source": "Fortify.is AI 游戏挑战赛",
@@ -1066,8 +1044,8 @@
     {
       "source": "AI Game jam 2026（LaptopperTheGOAT）",
       "url": "https://itch.io/jam/ai-game-jam-2026-yes-sir",
-      "ok": true,
-      "detail": "已核对官方条款"
+      "ok": false,
+      "detail": "官方页面内容已变，投稿条款待复核"
     },
     {
       "source": "Ultimate AI-Powered Game Jam #8",
