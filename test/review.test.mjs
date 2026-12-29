@@ -32,6 +32,14 @@ test("negations and compulsory disclosures are not AI creation requirements", ()
   assert.ok(relevance(["Prepare by training agentic AI to win this 3 vs 3 game."]));
 });
 
+test("required AI-generated game assets qualify, optional use and disclosure alone do not", () => {
+  const rule = "Your game's code, visuals, and audio must 100% be AI-generated.";
+  assert.ok(relevance([rule, "Submit a playable game."]));
+  assert.equal(relevance(["Audio must be entirely AI-generated.", "Submit a song."]), null);
+  assert.equal(relevance(["Submit a playable game.", "AI is optional.", rule]), null);
+  assert.equal(relevance(["Submit a playable game.", "Code must be AI-generated only if you choose the tutorial."]), null);
+});
+
 test("only explicit opt-in can verify terms from an official description tag", async () => {
   const fetchImpl = async () => new Response('<meta content="AI 游戏 12 月征集" name="description"><main>主页</main>');
   for (const enabled of [false, true]) {
@@ -78,9 +86,12 @@ test("collect, inspect changes, edit only one source, finalize, and suppress rep
   await assert.rejects(read("latest"), {code: "ENOENT"});
   await put("translations", translations);
   const added = {...seed, id: "added", title: "补回赛事", url: fail.url};
+  draft.snapshot.sources.push({url: added.url, source: added.title, ok: false, detail: "条款变更"});
+  await put("draft", draft);
   await put("curated", [seed, added]);
   const reviewed = await finalize({root, now: new Date(+now + 120000), fetchImpl});
   assert.deepEqual(calls, [seed.url, added.url]);
+  assert.deepEqual(reviewed.sources.filter(item => item.url === added.url).map(item => item.ok), [true]);
   assert.deepEqual(reviewed.open.map(item => item.id).sort(), ["added", "itch:12", "local"]);
   assert.doesNotMatch(reviewText({...options, previous: await read("state")}), /疑似漏收/);
   for (const week of [undefined, {key: "2026-W51", start: "2026-12-14", end: "2026-12-20"}]) {

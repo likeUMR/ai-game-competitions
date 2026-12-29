@@ -40,7 +40,7 @@ export function reviewText({draft, latest, previous, translations, exclusions, c
     const detail = known(item) ? "" : "\n  " + [item.url, item.summary, item.prizePool, item.topPrize].filter(Boolean).join(" · ");
     return (known(item) ? "" : "★ ") + brief(entry) + (missing.length ? " 缺 " + missing.join("/") : "") + detail;
   });
-  group("较上期移出", (latest.open || []).filter(old => !open.some(item => sameEvent(old, item))));
+  group("较上期复核稿移出", (latest.open || []).filter(old => !open.some(item => sameEvent(old, item))));
   group("待核及线索", [...snapshot.review, ...snapshot.leads].filter(item => !excluded(item)),
     item => brief(item) + " " + item.url);
   group("将开放或有变", upcoming.filter(item => !excluded(item) && (!known(item) ||
@@ -71,7 +71,10 @@ export async function finalize({root = project, now = new Date(), fetchImpl = fe
   const records = mergeRecords(visible.filter(kept), changed.filter(item => !exclusionFor(item, exclusions)));
   const {open, review} = classify(records, now);
   const translate = item => localize(item, translations, true);
-  const sources = [...snapshot.sources, ...fresh.observations];
+  // Keep draft failures in draft.json, but show the final result of each rechecked rule.
+  const sources = snapshot.sources.filter(old => !fresh.observations.some(entry =>
+    entry.source === old.source && entry.url === old.url));
+  sources.push(...fresh.observations);
   const reviewedAt = now.toISOString();
   const result = {
     date: snapshot.date, asOf: reviewedAt, collectedAt: snapshot.asOf, reviewedAt,
@@ -90,6 +93,12 @@ if (isMain(import.meta)) {
       result.open.filter(item => item.region === "国外").length + " 场，待核 " + (result.review.length + result.leads.length) + " 条");
     for (const item of result.open) console.log(brief(item));
   } else {
-    console.log(reviewText(await load(project, new Date())));
+    const options = await load(project, new Date());
+    if (options.latest.carriedFrom) {
+      const day = reportDay(new Date(options.latest.carriedFrom));
+      const approved = await readJson(resolve(project, "data/snapshots", day + ".json"), null);
+      if (approved?.reviewedAt === options.latest.carriedFrom) options.latest = approved;
+    }
+    console.log(reviewText(options));
   }
 }

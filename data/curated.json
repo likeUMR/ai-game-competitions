@@ -1,5 +1,115 @@
 [
   {
+    "id": "lead:362a2ea0ea66a299bb5c",
+    "region": "国外",
+    "title": "Starfield Labs 终极 AI 游戏黑客松",
+    "url": "https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon",
+    "aliases": ["https://hack123.henryht.sh/h/starfield-ultimate-ai-game-hackathon-2027"],
+    "organizer": "Starfield Labs",
+    "summary": "年满 18 岁即可个人参赛或组成最多 6 人的团队，用 AI 辅助开发可玩游戏，平台与类型不限。提交评委可免费试玩的链接、公开 GitHub 仓库、PDF 介绍和不超过 5 分钟的演示视频，在 README 中说明运行方法及 AI 用法。",
+    "submissionStart": null,
+    "submissionEnd": "2027-01-31T23:59:00+01:00",
+    "submissionNote": "开发期从 2026 年 11 月 30 日开始，现已可提交和修改。报名与交稿均于北京时间 2027 年 2 月 1 日 06:59 截止。",
+    "tracks": ["开放游戏创作", "ElevenLabs 最佳应用特别奖"],
+    "prizePool": "实物及服务奖励，总值未公布",
+    "topPrize": "冠军每人获 PS5 Pro、GTA VI 和 3 个月 ElevenLabs Pro 服务",
+    "awards": ["冠军队每人获一份主奖，ElevenLabs 特别奖团队每人另获 3 个月 Scale 服务"],
+    "evidence": [
+      {"url": "https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon", "note": "主办方列出参赛年龄、组队上限、AI 制作要求、交付清单和分奖方式，投稿与编辑截至 2027 年 1 月 31 日 22:59 UTC。"}
+    ],
+    "lastVerified": "2026-12-29",
+    "status": "open",
+    "verification": {
+      "requiredText": ["A playable game, made with the help of AI", "You can edit your submission until then", "31 Jan 2027, 22:59 UTC", "PS5 Pro + GTA VI"]
+    }
+  },
+  {
+    "id": "kaggle:17592",
+    "region": "国外",
+    "title": "Connect X 四子连棋智能体对战赛",
+    "url": "https://www.kaggle.com/competitions/connectx",
+    "organizer": "Kaggle",
+    "summary": "用 Python 编写智能体，根据棋盘状态选择落子列。默认规则下，率先横向、纵向或斜向连成四子的一方获胜。",
+    "submissionStart": "2020-01-03T21:25:59Z",
+    "submissionEnd": "2030-01-01T00:00:00Z",
+    "submissionNote": "起止时间取自平台启用与截止字段。榜单滚动更新，超过两个月的提交退出排名，每天最多提交两次。",
+    "tracks": ["四子连棋程序对抗"],
+    "prizePool": null,
+    "topPrize": null,
+    "awards": ["Kaggle 标注为知识型练习赛，按智能体对局表现滚动排名"],
+    "evidence": [
+      {"url": "https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=connectx", "note": "平台编号 17592，核对启用、截止、每日提交上限及模拟对战状态。"},
+      {"url": "https://www.kaggle.com/competitions/connectx/rules", "note": "规则列明滚动榜单和两个月的成绩有效期。"},
+      {"url": "https://www.kaggle.com/api/i/competitions.PageService/ListPages?competitionId=17592", "note": "平台规则及任务页明确要求提交能选择落子列的智能体。"}
+    ],
+    "lastVerified": "2026-12-29",
+    "status": "open",
+    "verification": {
+      "url": "https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=connectx",
+      "requiredText": ["\"id\":17592", "\"dateEnabled\":\"2020-01-03T21:25:59Z\"", "\"deadline\":\"2030-01-01T00:00:00Z\"", "\"launched\":true", "\"simulation\":true"],
+      "closedText": ["\"disableSubmissions\":true", "\"launched\":false"]
+    }
+  },
+  {
+    "id": "itch:422853",
+    "region": "国外",
+    "title": "第 4 期 Slapjam · 48 小时 AI 游戏创作赛",
+    "url": "https://itch.io/jam/slapjam-ai-4",
+    "aliases": ["https://hack123.henryht.sh/h/slapjam-4-2026"],
+    "organizer": "Slapjam",
+    "summary": "48 小时内使用 AI 制作手机竖屏网页游戏，提交可直接触控试玩的 HTML5 版本。",
+    "submissionStart": "2026-12-29T15:00:00Z",
+    "submissionEnd": "2026-12-31T15:00:00Z",
+    "tracks": ["手机竖屏网页游戏"],
+    "prizePool": "500 美元现金",
+    "topPrize": "150 美元现金",
+    "evidence": [{"url": "https://itch.io/jam/slapjam-ai-4", "note": "主办方投稿组件及奖金表，核对届次、48 小时窗口、AI 与移动端要求。"}],
+    "lastVerified": "2026-12-29",
+    "status": "upcoming",
+    "verification": {
+      "openDuringWindow": true,
+      "requiredText": ["2026-12-29 15:00:00", "2026-12-31 15:00:00", "build a mobile-portrait browser game with AI tools"]
+    }
+  },
+  {
+    "id": "lead:b5c7a854f2650b828147",
+    "region": "国外",
+    "title": "Meshy × Higgsfield 斯坦福游戏创作赛",
+    "url": "https://luma.com/ce7cv0hl",
+    "aliases": ["https://hack123.henryht.sh/h/meshy-higgsfield-stanford-game-jam-2027"],
+    "organizer": "Meshy IRL、Higgsfield、Stanford Entrepreneurs",
+    "summary": "斯坦福校内线下赛，1 至 4 人组队，须分别报名。现场用 Meshy 做游戏、用 Higgsfield 做 15 秒宣传片，提交可玩链接、宣传片、名单和推广说明。",
+    "submissionStart": "2027-01-31T09:45:00-08:00",
+    "submissionEnd": "2027-01-31T18:30:00-08:00",
+    "submissionNote": "当地时间 09:30 签到，09:45 开始制作，可随时发布，18:30 停止收件，之后演示及颁奖。",
+    "tracks": ["综合大奖", "最佳游戏", "最佳发布推广"],
+    "prizePool": "2,500 美元现金，另有会员和服务额度",
+    "topPrize": "2,500 美元现金（团队）",
+    "awards": ["综合大奖团队获现金，另有 Meshy 会员和 Higgsfield 服务额度"],
+    "evidence": [{"url": "https://luma.com/ce7cv0hl", "note": "主办方日程和报名页核对太平洋时间、现场要求和交件截止。"}],
+    "lastVerified": "2026-12-29",
+    "status": "upcoming",
+    "verification": {
+      "openDuringWindow": true,
+      "requiredText": ["January 31, 2027", "9:45 AM", "6:30 PM", "Submissions close", "Use Meshy", "$2,500 cash"]
+    }
+  },
+  {
+    "id": "lead:838bed3fb85838c47cad",
+    "region": "国内",
+    "title": "AI 闹奇想黑客松游戏特别赛",
+    "url": "https://lianpu.com/event/ai-nao-qixiang-hackathon-game",
+    "aliases": ["https://hack123.henryht.sh/h/ai-nao-qixiang-game-hackathon-beijing-2027"],
+    "organizer": "AI 闹",
+    "submissionStart": null,
+    "submissionEnd": null,
+    "evidence": [{"url": "https://lianpu.com/event/ai-nao-qixiang-hackathon-game", "note": "联谱页面提供活动日期、地点和报名二维码。"}],
+    "lastVerified": "2026-12-29",
+    "status": "review",
+    "reviewReason": "北京海淀线下活动定于 2027 年 1 月 21 至 24 日，报名页尚缺作品提交窗口和具体 AI 使用规则。",
+    "verification": {"requiredText": ["AI 闹奇想黑客松游戏特别赛", "2027-01-21", "2027-01-24"]}
+  },
+  {
     "id": "meshy-z-axis-awards-gaming-2027",
     "region": "国外",
     "title": "Meshy「Z 轴奖」· AI 三维游戏赛道",
@@ -61,7 +171,7 @@
     "reviewReason": "1 至 3 人组队，2027 年 1 月 10 日 18:00（北京时间）报名截止。须参加 9 款游戏评测，作品交付与代码冻结日期待定。",
     "verification": {
       "url": "https://modelscope.cn/api/v1/competitions/455/detail",
-      "requiredText": ["魔搭 AI 公开赛2027", "长程通用任务与游戏 Agent", "滚动初筛", "2027 年 1 月 10 日 18:00"]
+      "requiredText": ["魔搭 AI 公开赛2027", "长程通用任务与游戏 Agent", "初筛结果将于 2027 年 1 月中下旬公布", "2027 年 1 月 10 日 18:00"]
     }
   },
   {
@@ -76,8 +186,8 @@
     "organizer": "Tripo AI（全球线上赛）",
     "summary": "单人或 2 至 5 人组队，用 Tripo Studio 或 Tripo API 制作新游戏或已有项目的全新独立关卡，附使用证明。建议开篇体验 3 至 5 分钟，最长 15 分钟。须交可玩版本、开发日志、实机视频和下一章预告，并完成指定互评。",
     "submissionStart": "2027-01-01T00:00:01+08:00",
-    "submissionEnd": "2027-01-31T23:59:00+08:00",
-    "submissionNote": "开交时刻取自 itch.io 投稿组件，截止按主办方公布的北京时间 1 月 31 日 23:59。须由队长在 Tripo Studio 活动页提交最终版本，仅在 itch.io 上传无效。",
+    "submissionEnd": "2027-01-31T23:59:59+08:00",
+    "submissionNote": "投稿组件显示北京时间 1 月 31 日 23:59:59 关闭，对应赛程所列太平洋时间 07:59。须由队长在 Tripo Studio 活动页提交最终版本，仅在 itch.io 上传无效。",
     "tracks": ["动作与冒险", "解谜与策略", "休闲与模拟", "叙事与沉浸（每件作品限选一个主赛道）"],
     "prizePool": "最高 74,200 美元现金",
     "topPrize": "10,000 美元现金（全球冠军）",
@@ -98,8 +208,8 @@
       "requiredText": [
         "Tripothon S1.5 Game Jam: Chapter Zero",
         "2026-12-31 16:00:01",
-        "January 31, 2027, at 23:59 (UTC+8)",
-        "You must actually use Tripo Studio or the Tripo API",
+        "2027-01-31 15:59:59",
+        "Actually use Tripo Studio or the Tripo API",
         "up to 20 awards"
       ]
     }
@@ -630,15 +740,15 @@
     "url": "https://chromaawards.com/prizes#game",
     "organizer": "ElevenLabs（The Chroma Awards）",
     "summary": "使用至少一种 AI 工具制作可在浏览器试玩的游戏，附游戏链接及玩法视频，在五类中择一投稿。实质使用 Meshy 的作品另有机会获年度游戏奖。",
-    "submissionNote": "游戏分部的五个类别共用交稿窗口，均于太平洋时间 2027 年 1 月 7 日 23:45 截稿。",
+    "submissionNote": "游戏组五个类别延期至太平洋时间 2027 年 1 月 10 日 23:59 截稿，即北京时间 1 月 11 日 15:59。",
     "tracks": ["街机与派对", "实验与开放形式", "互动叙事", "音乐与节奏", "益智与策略"],
     "awards": ["五类均设 2,000、1,000、500 美元名次奖，互动叙事第一名另有 Pickford 奖励", "Meshy 年度游戏奖含颁奖礼邀请、机票、住宿及一年 Meshy 服务"],
     "submissionStart": "2026-10-19T12:00:00-07:00",
-    "submissionEnd": "2027-01-07T23:45:00-08:00",
+    "submissionEnd": "2027-01-10T23:59:00-08:00",
     "prizePool": "游戏分部官方列出奖品总值 20,500 美元，五类逐项列明的现金合计 17,500 美元，另有服务及旅行奖",
     "topPrize": "最高单项现金为 2,000 美元，另设 Meshy 年度游戏奖，含最高价值 3,000 美元的不可折现旅行礼包及一年 Meshy 服务",
     "evidence": [
-      {"url": "https://chromaawards.com/terms", "note": "正式规则第 2 节明确交稿窗口为 10 月 19 日中午 12:00 至 1 月 7 日 23:45 太平洋时间。第 3 节要求作品至少使用一种 AI 工具，并列出游戏分部五类与 Meshy 年度游戏奖。颁奖礼旅行礼包的成本上限为 3,000 美元。"},
+      {"url": "https://chromaawards.com/terms", "note": "正式条款将交稿截止时间更新为太平洋时间 2027 年 1 月 10 日 23:59。至少使用一种 AI 工具，游戏组设五类与 Meshy 年度游戏奖。"},
       {"url": "https://submit.chromaawards.com/", "note": "主办方第二季交稿平台有 Submit 入口并显示距截止倒计时。"},
       {"url": "https://chromaawards.com/prizes#game", "note": "游戏分部单列 20,500 美元。五个类别的奖项页各列 3,500 美元现金。仅统计游戏分部。"},
       {"url": "https://chromaawards.com/prizes/game-interactive-narrative-presented-by-pickford", "note": "互动叙事分类列出公开可玩、英语或英文字幕及玩法视频要求，第一名另获 Pickford 奖。"},
@@ -646,7 +756,7 @@
     ],
     "lastVerified": "2026-11-26",
     "status": "open",
-    "verification": {"url": "https://chromaawards.com/terms", "requiredText": ["January 7th, 2027 (11:45 pm Pacific Time)", "Submission using at least one AI Tool"]}
+    "verification": {"url": "https://chromaawards.com/terms", "requiredText": ["October 19th, 2026 (12:00pm Pacific Time) – January 10th, 2027 (11:59 pm Pacific Time)", "Submission using at least one AI Tool", "Game Division: The Arcade & Party Category"]}
   },
   {
     "id": "opengame-jam-1-ai-sponsor-tracks",
@@ -676,21 +786,20 @@
     "title": "AI Game jam 2026（LaptopperTheGOAT）",
     "url": "https://itch.io/jam/ai-game-jam-2026-yes-sir",
     "organizer": "LaptopperTheGOAT（itch.io 社群主办）",
-    "summary": "自选主题制作一款新游戏，在代码、图形或模型中使用 AI，并提交可运行的 EXE 文件。",
+    "summary": "自选主题制作一款新游戏，在代码、图形或模型中使用 AI。可提交 EXE、HTML 或 APK 格式的作品。",
     "tracks": ["自选主题 AI 游戏创作"],
     "awards": ["社群排名与公开荣誉"],
     "submissionStart": "2026-11-15T18:43:16Z",
-    "submissionEnd": "2026-12-31T18:43:39Z",
+    "submissionEnd": "2026-12-30T18:43:39Z",
     "prizePool": null,
     "topPrize": null,
     "evidence": [
-      {"url": "https://itch.io/jam/ai-game-jam-2026-yes-sir", "note": "主办条款要求实际使用 AI、制作新游戏并提交 EXE，奖项只写社群荣誉。itch.io 组件显示实际投稿起止及截止倒计时。"},
-      {"url": "https://itch.io/jams/in-progress?page=5", "note": "查验当日平台在投列表标明此 Jam 为排名赛，含已收作品数和 UTC 截止 2026-12-31T18:43:39Z。"},
+      {"url": "https://itch.io/jam/ai-game-jam-2026-yes-sir", "note": "主办方要求用 AI 制作新游戏，支持 EXE、HTML 和 APK。投稿组件已将截止时间提前至 2026 年 12 月 30 日 18:43:39 UTC。"},
       {"url": "https://itch.io/jam/ai-game-jam-2026-yes-sir/entries", "note": "公开作品页可复查本届已提交的游戏。"}
     ],
     "lastVerified": "2026-11-26",
     "status": "open",
-    "verification": {"url": "https://itch.io/jam/ai-game-jam-2026-yes-sir", "requiredText": ["Must use any amount of AI", "Submissions open from 2026-11-15 18:43:16 to 2026-12-31 18:43:39", "Submissions due in"]}
+    "verification": {"url": "https://itch.io/jam/ai-game-jam-2026-yes-sir", "requiredText": ["Must use any amount of AI", "Submissions open from 2026-11-15 18:43:16 to 2026-12-30 18:43:39", "EXE, html, or apk"]}
   },
   {
     "id": "itch:422670",

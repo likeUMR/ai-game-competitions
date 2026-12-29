@@ -28,9 +28,30 @@
     "title": "2026 AI 游戏创作赛（LaptopperTheGOAT）"
   },
   "itch:422305": {
-    "summary": "自选主题制作一款新游戏，在代码、图形或模型中使用 AI，并提交可运行的 EXE 文件。",
+    "summary": "自选主题制作一款新游戏，在代码、图形或模型中使用 AI。可提交 EXE、HTML 或 APK 格式的作品。",
     "region": "国外",
     "title": "2026 AI 游戏创作赛（LaptopperTheGOAT）"
+  },
+  "itch:423445": {
+    "region": "国外",
+    "title": "MTM6617 AI 网页游戏创作赛",
+    "summary": "用 AI 完成创作中的主要环节，可结合手工制作的内容。须提交能在浏览器运行的 HTML5 游戏，题材自选，面向大众，禁用成人内容和以恋爱为主的题材。",
+    "tracks": ["HTML5 游戏创作，综合评选创意、可玩性及 AI 运用"]
+  },
+  "itch:423484": {
+    "region": "国外",
+    "title": "第 7 期 AI 游戏周赛 · 烟花",
+    "summary": "个人或团队围绕“烟花”制作新游戏，至少在一个环节使用 AI。游戏和作品页须使用英文。投稿者赛后随机互评。",
+    "tracks": ["烟花主题游戏，类型与引擎不限"],
+    "awards": ["冠军获得赛事 Discord 社群专属身份"],
+    "prizePool": "0（无现金奖金）",
+    "topPrize": "0（社群荣誉）"
+  },
+  "itch:423663": {
+    "region": "国外",
+    "title": "PromptJam 第 1 届 · 全 AI 素材游戏创作赛",
+    "summary": "故事与核心创意须由作者原创，代码、画面和音频全部由 AI 生成。提交 Windows、安卓或网页可玩版本，并附工程文件或对话记录。",
+    "tracks": ["原创构思与 AI 游戏制作"]
   },
   "pwr-global-build-challenge-season-1": {
     "region": "国外",
