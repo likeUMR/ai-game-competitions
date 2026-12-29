@@ -263,6 +263,20 @@ test("ambiguous or missing evidence stays unknown, including old rounds, practic
   assert.deepEqual(rewards(["No cash prizes. Our sponsors provide USD 20,000 in software to all attendees."]), {awards: [], prizePool: null, topPrize: null});
 });
 
+test("named jam awards retain individual payouts without counting sponsor credits as the overall prize", () => {
+  const result = rewards([
+    "Community Choice Award", "$100 to the top entry",
+    "Publisher's Choice Award", "$100 each to 3 games",
+    "Best use of the theme: $125", "Best physics game: $500 in credits",
+    "Free tools", "$100 to each participant"
+  ]);
+  assert.deepEqual(result, {
+    awards: ["Community Choice Award — $100 to the top entry", "Publisher's Choice Award — $100 each to 3 games",
+      "Best use of the theme: $125", "Best physics game: $500 in credits"],
+    prizePool: null, topPrize: null
+  });
+});
+
 test("daily exploration reaches AI tracks hidden in ordinary listings within a bounded budget", async () => {
   const entries = Array.from({length: 20}, (_, index) => slot(500 + index, `festival-${index}`, "Autumn festival"));
   const {calls, fetchImpl} = mock(url => {

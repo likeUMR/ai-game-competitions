@@ -1,5 +1,18 @@
 # AI 与游戏赛事核验记录
 
+## 2026 年 12 月 30 日
+
+| 赛事 | 本期核对结果 |
+| --- | --- |
+| [Slapjam 第 4 期](https://itch.io/jam/slapjam-ai-4) | 已公布主题「10 秒」。48 小时内新做竖屏触控游戏，须在 itch.io 直接试玩。现金 500 美元包括可叠加的 125 美元主题奖，另列工具额度和会员。 |
+| [Focaccai 第六届](https://itch.io/jam/ai-jam-6) | 奖表依次列出社区奖 100 美元、发行商奖 3 份各 100 美元、在线多人奖 100 美元，合计 500 美元。 |
+| [Jamference 第七届](https://itch.io/jam/jamference-ai-game-jam-hack-7) | 玩法操作限方向控制和两个动作键。菜单及联机设置例外。可投多款作品，每款须单独建页。 |
+| [Meshy Z 轴奖](https://www.meshy.ai/z-axis-awards/official-rules) | 采集请求返回 403。另行查阅主办方规则第 2 至 6、9、10 节，确认游戏赛道仍收件，截止为北京时间 2027 年 1 月 25 日 07:59。 |
+| [Chroma 游戏组](https://chromaawards.com/terms) | 第 2 节已将截止延至北京时间 2027 年 1 月 11 日 15:59。旧作须未投过往届 Chroma 或 Project Odyssey。可投实质不同的多款游戏，每款限一类。 |
+| [圣诞编程智能体对决](https://itch.io/jam/ai-agent-battle-christmas-jam) | 北京时间 12 月 30 日 02:00 已停止收件，页面进入投票期。 |
+| [OpenGame Fest 第一期](https://opengame.io/fest/1) | 北京时间 2027 年 1 月 5 日 01:00 才公布完整规则并开放收件。现有公告仅列 AI 工具赞助方，待核是否有指定任务。 |
+| [Super Free AI 第三届](https://itch.io/jam/super-free-ai-game-jam-3) 和 [VibeGame 第一期](https://itch.io/jam/vibegame-ai-game-jam-1) | 主办方仅允许或鼓励使用 AI，未列入在投或即将开放名单。 |
+
 ## 2026 年 11 月 27 日漏收复盘
 
 11 月 26 日的人工待核清单里已有腾讯游点灵、松江规则所指的星匣合作赛和爱奇艺游戏类。日报当时只读取人工确认名单和此前由平台发现的赛事，三条线索都未参与复核。魔搭和 Games for Change 的新线索只在发现当天展示。原去重程序还把共享证据页视为同一赛事，并去掉地址里的全部查询参数。这两项会造成其他赛事漏收，游点灵此次可直接追溯到待核清单没有接入日报。

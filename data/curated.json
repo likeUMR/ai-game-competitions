@@ -57,18 +57,18 @@
     "url": "https://itch.io/jam/slapjam-ai-4",
     "aliases": ["https://hack123.henryht.sh/h/slapjam-4-2026"],
     "organizer": "Slapjam",
-    "summary": "48 小时内使用 AI 制作手机竖屏网页游戏，提交可直接触控试玩的 HTML5 版本。",
+    "summary": "围绕「10 秒」用 AI 制作手机竖屏触控游戏。可让一局持续 10 秒，或每 10 秒触发一次事件。游戏须在赛期内新做，个人、团队和自主 AI 智能体均可多投。",
+    "submissionNote": "北京时间 12 月 31 日 23:00 截止。将 index.html 放在压缩包根目录，上传至 itch.io 并启用浏览器试玩。评审期锁定版本。",
     "submissionStart": "2026-12-29T15:00:00Z",
     "submissionEnd": "2026-12-31T15:00:00Z",
     "tracks": ["手机竖屏网页游戏"],
     "prizePool": "500 美元现金",
     "topPrize": "150 美元现金",
-    "evidence": [{"url": "https://itch.io/jam/slapjam-ai-4", "note": "主办方投稿组件及奖金表，核对届次、48 小时窗口、AI 与移动端要求。"}],
-    "lastVerified": "2026-12-29",
-    "status": "upcoming",
+    "evidence": [{"url": "https://itch.io/jam/slapjam-ai-4", "note": "开赛后公布主题「10 秒」。趣味性、画面和主题契合度各占三分之一。主题奖可与名次奖兼得，赞助商额度另计。"}],
+    "lastVerified": "2026-12-30",
+    "status": "open",
     "verification": {
-      "openDuringWindow": true,
-      "requiredText": ["2026-12-29 15:00:00", "2026-12-31 15:00:00", "build a mobile-portrait browser game with AI tools"]
+      "requiredText": ["2026-12-29 15:00:00", "2026-12-31 15:00:00", "build a mobile-portrait browser game with AI tools", "$500 USD cash prize pool", "Best FinalForge Game"]
     }
   },
   {
@@ -125,13 +125,13 @@
     "topPrize": "5,000 美元现金（游戏赛道金奖）",
     "awards": [
       "游戏金、银、铜奖各一名，分别获 5,000、3,000、1,000 美元，第 4 至 10 名各获 300 美元。主办方可视作品质量减少获奖名额",
-      "前三名另获年费会员、奖杯及出席颁奖典礼的差旅补助，按实际费用报销，每件作品上限 1,000 美元。工具奖和社交平台推广奖励另计"
+      "前三名另获 Meshy Ultra 年费会员、奖杯和最高 1,000 美元的颁奖礼差旅报销，第 4 至 10 名获 Meshy Premium 年费会员。工具奖和社交平台推广奖励另计"
     ],
     "evidence": [
-      {"url": "https://www.meshy.ai/z-axis-awards/official-rules", "note": "官方规则第 2 至 6 节列明参赛资格、世界协调时投稿窗口及三维内容要求。第 9、10 节给出每赛道名额、现金和附加奖励。仅汇总游戏赛道名次奖现金。"},
+      {"url": "https://www.meshy.ai/z-axis-awards/official-rules", "note": "12 月 30 日人工核对官方规则第 2 至 6、9、10 节。游戏赛道要求 AI 参与关键三维资产制作，2027 年 1 月 24 日 23:59 UTC 截止。名次奖现金合计最高 11,100 美元。"},
       {"url": "https://www.meshy.ai/z-axis-awards/submit", "note": "Meshy 官方作品提交入口。"}
     ],
-    "lastVerified": "2026-12-16",
+    "lastVerified": "2026-12-30",
     "status": "open",
     "verification": {
       "url": "https://www.meshy.ai/z-axis-awards/official-rules",
@@ -739,7 +739,7 @@
     "title": "The Chroma Awards Season 2 · 游戏分部",
     "url": "https://chromaawards.com/prizes#game",
     "organizer": "ElevenLabs（The Chroma Awards）",
-    "summary": "使用至少一种 AI 工具制作可在浏览器试玩的游戏，附游戏链接及玩法视频，在五类中择一投稿。实质使用 Meshy 的作品另有机会获年度游戏奖。",
+    "summary": "个人或团队成员须年满 18 岁并符合地区限制。至少使用一种 AI 工具，提交公开可玩的网页游戏、玩法视频下载链接及缩略图。文字和对白须有英文或英文字幕。每件限报一类，可投多款实质不同的作品。",
     "submissionNote": "游戏组五个类别延期至太平洋时间 2027 年 1 月 10 日 23:59 截稿，即北京时间 1 月 11 日 15:59。",
     "tracks": ["街机与派对", "实验与开放形式", "互动叙事", "音乐与节奏", "益智与策略"],
     "awards": ["五类均设 2,000、1,000、500 美元名次奖，互动叙事第一名另有 Pickford 奖励", "Meshy 年度游戏奖含颁奖礼邀请、机票、住宿及一年 Meshy 服务"],
@@ -788,18 +788,18 @@
     "organizer": "LaptopperTheGOAT（itch.io 社群主办）",
     "summary": "自选主题制作一款新游戏，在代码、图形或模型中使用 AI。可提交 EXE、HTML 或 APK 格式的作品。",
     "tracks": ["自选主题 AI 游戏创作"],
-    "awards": ["社群排名与公开荣誉"],
+    "awards": ["主办方仅列出荣誉奖励，参赛者互评"],
     "submissionStart": "2026-11-15T18:43:16Z",
     "submissionEnd": "2026-12-30T18:43:39Z",
-    "prizePool": null,
-    "topPrize": null,
+    "prizePool": "0（仅设荣誉奖励）",
+    "topPrize": "0（社群荣誉）",
     "evidence": [
       {"url": "https://itch.io/jam/ai-game-jam-2026-yes-sir", "note": "主办方要求用 AI 制作新游戏，支持 EXE、HTML 和 APK。投稿组件已将截止时间提前至 2026 年 12 月 30 日 18:43:39 UTC。"},
       {"url": "https://itch.io/jam/ai-game-jam-2026-yes-sir/entries", "note": "公开作品页可复查本届已提交的游戏。"}
     ],
-    "lastVerified": "2026-11-26",
+    "lastVerified": "2026-12-30",
     "status": "open",
-    "verification": {"url": "https://itch.io/jam/ai-game-jam-2026-yes-sir", "requiredText": ["Must use any amount of AI", "Submissions open from 2026-11-15 18:43:16 to 2026-12-30 18:43:39", "EXE, html, or apk"]}
+    "verification": {"url": "https://itch.io/jam/ai-game-jam-2026-yes-sir", "requiredText": ["Must use any amount of AI", "Submissions open from 2026-11-15 18:43:16 to 2026-12-30 18:43:39", "EXE, html, or apk", "The reward is fame"]}
   },
   {
     "id": "itch:422670",
