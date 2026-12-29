@@ -1,8 +1,5 @@
 name: 每日在投赛事
 on:
-  schedule:
-    - cron: '17 0 * * *'
-    - cron: '37 6 * * *'
   push:
     branches: [main]
     paths:
@@ -50,24 +47,17 @@ jobs:
           node-version: '24'
       - name: 检验投稿时间、字段与采集逻辑
         run: npm test
-      - name: 采集初稿，延迟到达时保护已复核的刊期
-        if: github.event_name != 'push'
+      - name: 手动补采初稿，当日已复核则跳过
+        if: github.event_name == 'workflow_dispatch'
+        run: npm run daily -- --if-needed
+      - name: 保存手动补采的初稿
+        if: github.event_name == 'workflow_dispatch'
         run: |
-          if [[ "$GITHUB_EVENT_NAME" == schedule && "${{ github.event.schedule }}" == '37 6 * * *' ]]; then
-            node -e "const s=require('./data/latest.json'),d=require('./data/draft.json').snapshot;process.exit([s.date,d.date].includes(process.argv[1])?0:1)" "$(date +%F)" || npm run daily -- --if-needed
-            node scripts/continuity.mjs
-          else
-            npm run daily -- --if-needed
-          fi
-      - name: 保存初稿或延续已经核准的赛事
-        if: github.event_name != 'push'
-        run: |
-          git add -- data/draft.json data/state.json data/latest.json data/snapshots reports output display/archive.js
+          git add -- data/draft.json data/state.json
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --cached --quiet -- data/latest.json; then kind=赛事规则初稿; else kind=临时延续已复核赛事; fi
-          git commit -m "$kind $(date +%F)"
+          git commit -m "赛事规则初稿 $(date +%F)"
           for delay in 0 5 15; do
             sleep "$delay"
             if git push origin HEAD:main && [[ "$(git ls-remote origin refs/heads/main | cut -f1)" == "$(git rev-parse HEAD)" ]]; then exit 0; fi
@@ -75,10 +65,10 @@ jobs:
           echo "::error::推送或 main 校验失败，检查并发提交和仓库写权限"
           exit 1
       - name: 核对发布数据、默认刊期和归档
-        if: github.event_name == 'push' || github.event.schedule == '37 6 * * *'
+        if: github.event_name == 'push'
         id: release
         run: |
-          node -e "const s=require('./data/latest.json'); if (!s.collectedAt || !(s.reviewedAt && s.reviewedAt === s.asOf || s.carriedFrom && !s.reviewedAt)) throw Error('不能发布未经核准的初稿')"
+          node -e "const s=require('./data/latest.json'); if (!s.collectedAt || !s.reviewedAt || s.reviewedAt !== s.asOf || s.carriedFrom) throw Error('仅部署正式复核稿')"
           npm run render
           git diff --exit-code -- reports/latest.md reports/weekly/latest.md display/archive.js
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
@@ -123,5 +113,5 @@ jobs:
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
         with:
           node-version: '24'
-      - name: 回读正式入口、日报周报和数据，缺复核或部署未生效均报错
-        run: node scripts/check-pages.mjs --wait ${{ github.event_name == 'schedule' && '--today' || '' }}
+      - name: 回读正式入口、日报周报和数据
+        run: node scripts/check-pages.mjs --wait
