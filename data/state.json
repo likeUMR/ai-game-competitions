@@ -3,31 +3,31 @@
   "checks": {
     "lead:362a2ea0ea66a299bb5c": {
       "signature": "b57049be27640c5dc77acd2b0570017d687a145792bb89198f704b0fafbe03e4",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "open",
       "reason": null
     },
     "kaggle:17592": {
       "signature": "60aa115072e710df632e41002cd0c70dcce865351850b51fe0c16cd26c8b0356",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "open",
       "reason": null
     },
     "itch:422853": {
       "signature": "5f900b9b00e7fdeb0ab1c654b9206a209756599bf4fa9264c5e97ef898d6c50e",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "open",
       "reason": null
     },
     "lead:b5c7a854f2650b828147": {
       "signature": "a2742f44cbf35106e367a6a018e15d40b7e71f593b3ba211658b03a7f2b3b398",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "upcoming",
       "reason": null
     },
     "lead:838bed3fb85838c47cad": {
       "signature": "da2b0e2e1a23e83415262d7524a7b113c325586c37372b7ec5bd2ef8610dc45b",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "review",
       "reason": null
     },
@@ -37,7 +37,7 @@
     },
     "modelscope:455": {
       "signature": "be0618c59d1110bc2614205e64029887c6d2dd77cc82237acf9b7ad9063685f9",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "review",
       "reason": null,
       "publishedAt": "2026-12-11T08:31:13Z",
@@ -45,25 +45,25 @@
     },
     "lead:3c78b4d7b26059223018": {
       "signature": "f8f81092dbb5a40334408a868997693514078d48a5e7010d741bebff5ad7ed22",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "upcoming",
       "reason": null
     },
     "kaggle:186471": {
       "signature": "b830dc0be0682aade9f31e01dbdeff86f42a8f540daaa39f8df6ca2369d86189",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "open",
       "reason": null
     },
     "kaggle:144194": {
       "signature": "54d8b7ae7905d08294e32643a78b87dc2b285370675014d0a8bb36b1d06148c3",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "open",
       "reason": null
     },
     "lead:a1d374c450cfece92c8e": {
       "signature": "82a4b6bfdaa7277e50847aa0502122294e3bc72ba7e3af00c94eb6aedd4be476",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "open",
       "reason": null,
       "publishedAt": "2026-11-24",
@@ -71,25 +71,25 @@
     },
     "lead:0ff995fba6619730c95c": {
       "signature": "3d8153d571da4e0d1e4046f1d404d70316acce32462ff6f85b9ad3ad2ebfdfe4",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "open",
       "reason": null
     },
     "iqiyi-ai-creation-contest-games-2026": {
       "signature": "9fc8bc4421361fc3cb1c78318a10480fb79bacc3b81e79e8d5227bde05af4041",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "open",
       "reason": null
     },
     "starbox-simulation-game-jam-5008": {
       "signature": "aa96d1e88d2353bbae6cec0a898bfee48fdd94fe7e51b652bc14ecdbfe0ab203",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "open",
       "reason": null
     },
     "starbox-autumn-3007": {
       "signature": "c0a1876fe67ca8f43e552c07c3183809a46196b9f1fe01e4b31ce0862510b088",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "closed",
       "reason": null
     },
@@ -101,7 +101,7 @@
     },
     "jinyi-wenmai-game-hackathon-2026": {
       "signature": "e4ac842eeaa2d6dbc7cf4580626c437e47f7ad1bf9d131a79e34bdce8c399e3c",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "open",
       "reason": null,
       "publishedAt": "2026-11-23",
@@ -109,7 +109,7 @@
     },
     "tencent-craftbuddy-national-ai-game-contest-2026": {
       "signature": "feed9fb12068bf643f7c9bd84d84101b3919614d1b55dc04e7b601cd5b310187",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "open",
       "reason": null,
       "publishedAt": "2026-11-24T01:55:12Z",
@@ -123,7 +123,7 @@
     },
     "modelscope-ai-infinity-game-creation-2026": {
       "signature": "84ee6e471e6347496953e89099825246881a8660078316248c8ffa215be7f56b",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "open",
       "reason": null,
       "publishedAt": "2026-11-02T08:21:51Z",
@@ -153,13 +153,13 @@
     },
     "codecup-tumbleweed-2027": {
       "signature": "1970e311b4848c4d9b8a7a1aa31df19e87764c15f43f832eed02e7aa66408671",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "open",
       "reason": null
     },
     "garc-generalist-gaming-agent-2026": {
       "signature": "c51523c14519829c3cf112cff96233584dfff9e90b31f1da27b5821f50dd560e",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "open",
       "reason": null,
       "publishedAt": "2026-11-23",
@@ -167,7 +167,7 @@
     },
     "pokemon-tcg-ai-battle-playground-2026": {
       "signature": "441a36ce7ba2ee59e3d02f84ef3241715ef909c2827fbe58b1e560700f642117",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "open",
       "reason": null,
       "publishedAt": "2026-09-04T03:32:25.264757200Z",
@@ -181,7 +181,7 @@
     },
     "pwr-global-build-challenge-season-1": {
       "signature": "7772918f3ec3e305ff2989bc0535a30fe5a1ccece61892c78eb31776d600739c",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "open",
       "reason": null,
       "publishedAt": "2026-11-12",
@@ -189,13 +189,15 @@
     },
     "chroma-awards-season-2-game-division": {
       "signature": "d2d0f50f571d7b60c21f427b1594e3e1be06da355a0f085854fbb799413e3d8e",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "open",
-      "reason": null
+      "reason": null,
+      "publishedAt": "2026-10-19T12:00:00.000Z",
+      "publishedAtSource": "https://elevenlabs.io/blog/chroma-awards-season-two-announcement"
     },
     "opengame-jam-1-ai-sponsor-tracks": {
       "signature": "4db1c8ab87c7502fc325fe849c38ba8e5f16bcc7a109eed230b892573c77ab28",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "open",
       "reason": null,
       "publishedAt": "2026-11-18T17:02:31.000Z",
@@ -203,7 +205,7 @@
     },
     "itch-laptopper-ai-game-jam-2026": {
       "signature": "d65545bfac91261921550547c97bed34603c7f9d2577dd00ba35f14d8234399f",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "open",
       "reason": null
     },
@@ -215,13 +217,13 @@
     },
     "itch:423424": {
       "signature": "ce7c7ae0d7e8470cbc50473b9505fe027a2721180b8d5423d73762206a6227e3",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "open",
       "reason": null
     },
     "itch:423474": {
       "signature": "4189a0dcc84a52714d44d79ecb163a2bfb14715c097b9684a960197807760183",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "open",
       "reason": null
     },
@@ -273,7 +275,7 @@
           "note": "官方奖项：USD 50,000 / 1st Place - $16,000 / 1st Place - $16,000"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "open",
       "reviewReason": null
     },
@@ -311,7 +313,7 @@
           "note": "官方状态：itch.io 投稿组件已关闭正式投稿"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "ended",
       "reviewReason": null
     },
@@ -327,7 +329,9 @@
         "2nd place: $100",
         "3rd place: $60",
         "4th place: $40",
-        "5th place: $25"
+        "5th place: $25",
+        "Best use of the theme: $125, for the highest Theme Following score. It can be won alongside a placement prize.",
+        "Best Post-Jam Release, by Flockbay: $100 for the Godot entry that goes furthest in the two weeks after the jam, with an updated build, a devlog or a Steam page made in Flockbay."
       ],
       "submissionStart": "2026-11-28T15:00:00Z",
       "submissionEnd": "2026-11-30T15:00:00Z",
@@ -359,7 +363,7 @@
           "note": "官方状态：itch.io 投稿组件已关闭正式投稿"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "ended",
       "reviewReason": null
     },
@@ -403,7 +407,7 @@
           "note": "官方状态：itch.io 投稿组件已关闭正式投稿"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "ended",
       "reviewReason": null
     },
@@ -441,7 +445,7 @@
           "note": "官方状态：itch.io 投稿组件已关闭正式投稿"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "ended",
       "reviewReason": null
     },
@@ -483,7 +487,7 @@
           "note": "官方状态：itch.io 投稿组件已关闭正式投稿"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "ended",
       "reviewReason": null
     },
@@ -494,7 +498,11 @@
       "organizer": "Focaccai",
       "summary": "Development must be heavily AI-assisted, majority of the game was AI generated.",
       "tracks": [],
-      "awards": [],
+      "awards": [
+        "Robutler Community Choice Award — $100 to the #1 game overall as voted by the community, provided by the team at Robutler",
+        "Xiolabs Publisher's Choice Award — $100 each to 3 games picked by the team at Xiolabs",
+        "IRT Multiplayer Award — $100 to the top online multiplayer game, courtesy of IRT"
+      ],
       "submissionStart": "2026-12-19T04:00:00Z",
       "submissionEnd": "2027-01-04T04:00:00Z",
       "prizePool": null,
@@ -515,9 +523,13 @@
         {
           "url": "https://itch.io/jam/ai-jam-6",
           "note": "投稿截止 2027-01-04T04:00:00Z；itch.io 投稿窗口终点 2027-01-04T04:00:00Z"
+        },
+        {
+          "url": "https://itch.io/jam/ai-jam-6",
+          "note": "官方奖项：Robutler Community Choice Award — $100 to the #1 game overall as voted by the community, provided by the team at Robutler"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "open",
       "reviewReason": null
     },
@@ -555,7 +567,7 @@
           "note": "官方状态：itch.io 投稿组件已关闭正式投稿"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "ended",
       "reviewReason": null
     },
@@ -597,7 +609,7 @@
           "note": "官方状态：itch.io 投稿组件已关闭正式投稿"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "ended",
       "reviewReason": null
     },
@@ -631,7 +643,7 @@
           "note": "官方状态：Kaggle 已过本届截止日期 2026-12-09T18:30:00Z"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "ended",
       "reviewReason": null
     },
@@ -657,7 +669,7 @@
           "note": "The Global Chess Challenge uses chess as a clean, rigorous testbed for studying reasoning in language models."
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "review",
       "reviewReason": "候选缺少明确的投稿起始或截止日期"
     },
@@ -695,7 +707,7 @@
           "note": "官方状态：itch.io 投稿组件已关闭正式投稿"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "ended",
       "reviewReason": null
     },
@@ -745,7 +757,7 @@
           "note": "官方状态：itch.io 投稿组件已关闭正式投稿"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "ended",
       "reviewReason": null
     },
@@ -783,7 +795,7 @@
           "note": "官方状态：itch.io 投稿组件已关闭正式投稿"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "ended",
       "reviewReason": null
     },
@@ -799,7 +811,10 @@
         "2nd place: $100",
         "3rd place: $60",
         "4th place: $40",
-        "5th place: $25"
+        "5th place: $25",
+        "Best use of the theme: $125, for the highest Theme Following score. It can be won alongside a placement prize.",
+        "Best Nimble Fox Game: $500 in Nimble Fox credits plus a place in their Game Partners program, for the best game made with Nimble Fox. Nimble Fox picks the winner.",
+        "Best FinalForge Game: FinalForge picks the winner and awards $100 in FinalForge credits, not cash. Tick FinalForge on the tools checklist when you submit."
       ],
       "submissionStart": "2026-12-29T15:00:00Z",
       "submissionEnd": "2026-12-31T15:00:00Z",
@@ -827,7 +842,7 @@
           "note": "官方奖项：$500 USD cash prize pool / 1st place: $150 / 1st place: $150"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "open",
       "reviewReason": null
     },
@@ -865,7 +880,7 @@
           "note": "官方状态：itch.io 投稿组件已关闭正式投稿"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "ended",
       "reviewReason": null
     },
@@ -881,7 +896,8 @@
         "2nd place: $100",
         "3rd place: $60",
         "4th place: $40",
-        "5th place: $25"
+        "5th place: $25",
+        "Best use of the theme: $125, for the highest Theme Following score. It can be won alongside a placement prize."
       ],
       "submissionStart": "2027-01-29T15:00:00Z",
       "submissionEnd": "2027-01-31T15:00:00Z",
@@ -909,7 +925,7 @@
           "note": "官方奖项：$500 USD cash prize pool / 1st place: $150 / 1st place: $150"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -947,7 +963,7 @@
           "note": "官方状态：itch.io 投稿组件已关闭正式投稿"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "ended",
       "reviewReason": null
     },
@@ -981,7 +997,7 @@
           "note": "投稿截止 2027-01-01T08:00:00Z；itch.io 投稿窗口终点 2027-01-01T08:00:00Z"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "open",
       "reviewReason": null
     },
@@ -1039,7 +1055,7 @@
           "note": "官方状态：itch.io 投稿组件已关闭正式投稿"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "ended",
       "reviewReason": null
     },
@@ -1077,7 +1093,7 @@
           "note": "官方状态：itch.io 投稿组件已关闭正式投稿"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "ended",
       "reviewReason": null
     },
@@ -1123,7 +1139,7 @@
           "note": "官方状态：itch.io 投稿组件已关闭正式投稿"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "ended",
       "reviewReason": null
     },
@@ -1161,7 +1177,7 @@
           "note": "官方状态：itch.io 投稿组件已关闭正式投稿"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "ended",
       "reviewReason": null
     },
@@ -1197,10 +1213,14 @@
         {
           "url": "https://itch.io/jam/ai-game-jam-2026-yes-sir",
           "note": "投稿截止 2026-12-30T18:43:39Z；itch.io 投稿窗口终点 2026-12-30T18:43:39Z"
+        },
+        {
+          "url": "https://itch.io/jam/ai-game-jam-2026-yes-sir",
+          "note": "官方状态：itch.io 投稿组件已关闭正式投稿"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
-      "status": "open",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
+      "status": "ended",
       "reviewReason": null
     },
     {
@@ -1233,7 +1253,7 @@
           "note": "投稿截止 2027-01-31T10:45:51Z；itch.io 投稿窗口终点 2027-01-31T10:45:51Z"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -1255,7 +1275,7 @@
           "note": "Build an AI agent that can coordinate with other agents and win ranked 3v3 battles."
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "review",
       "reviewReason": "候选缺少明确的投稿起始或截止日期"
     },
@@ -1303,7 +1323,7 @@
           "note": "官方奖项：1st Place - Certificate awarded at IEEE SSCI 2027, registration fee donated by SciStarter"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "ended",
       "reviewReason": null
     },
@@ -1335,10 +1355,14 @@
         {
           "url": "https://itch.io/jam/weekly-ai-game-jam-5",
           "note": "投稿截止 2026-12-30T17:00:00Z；itch.io 投稿窗口终点 2026-12-30T17:00:00Z"
+        },
+        {
+          "url": "https://itch.io/jam/weekly-ai-game-jam-5",
+          "note": "官方状态：itch.io 投稿组件已关闭正式投稿"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
-      "status": "open",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
+      "status": "ended",
       "reviewReason": null
     },
     {
@@ -1371,7 +1395,7 @@
           "note": "投稿截止 2026-12-31T12:00:00Z；itch.io 投稿窗口终点 2026-12-31T12:00:00Z"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "open",
       "reviewReason": null
     },
@@ -1405,7 +1429,7 @@
           "note": "投稿截止 2027-01-06T17:00:00Z；itch.io 投稿窗口终点 2027-01-06T17:00:00Z"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -1439,7 +1463,7 @@
           "note": "投稿截止 2027-01-15T08:00:00Z；itch.io 投稿窗口终点 2027-01-15T08:00:00Z"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -1473,7 +1497,7 @@
           "note": "投稿截止 2027-01-10T20:59:00Z；itch.io 投稿窗口终点 2027-01-10T20:59:00Z"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "upcoming",
       "reviewReason": null
     },
@@ -1507,7 +1531,7 @@
           "note": "投稿截止 2027-01-18T23:00:00Z；itch.io 投稿窗口终点 2027-01-18T23:00:00Z"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "open",
       "reviewReason": null
     },
@@ -1547,7 +1571,7 @@
           "note": "官方奖项：Grand Prize (1st Place): )$50 USD to cover the Steam Direct publishing fee, so the winning developer can release their game on Steam! / Grand Prize (1st Place): )$50 USD to cover the Steam Direct publishing fee, so the winning developer can release their game on Steam!"
         }
       ],
-      "lastVerified": "2026-12-29T23:27:47.034Z",
+      "lastVerified": "2026-12-30T23:33:39.225Z",
       "status": "upcoming",
       "reviewReason": null
     }
@@ -1569,28 +1593,26 @@
         }
       ],
       "firstSeen": "2026-11-27",
-      "checkedAt": "2026-12-29T23:27:47.034Z",
+      "checkedAt": "2026-12-30T23:33:39.225Z",
       "reason": "已检查线索出处，待取得本届主办方的投稿规则或作品表。"
     }
   ],
-  "leadsCheckedAt": "2026-12-29T23:27:47.034Z",
+  "leadsCheckedAt": "2026-12-30T23:33:39.225Z",
   "reviewed": [
     "367d869443f92d2a9ba6",
     "91aafd2cace1b87f2169",
-    "ca17a9c0e988be379cb2",
-    "ed98fb7fb0a3caaaa0a8",
+    "cf05958d7114b2e9e0eb",
     "29c06c283cb3934ec2d4",
-    "c17078839a6218167b6d",
+    "1aed2d8e994092ec4ccb",
     "51191689b00e6d92b2da",
     "9ec60516b44fe0bb291a",
     "e326d91795a62e755c49",
     "03b3122f020c6d114335",
     "d1f9591b597a60198476",
-    "82bbeaf1b132d6aa5216",
+    "f994706a4822dd4396b5",
     "6ae2d3730cd1ee835e6a",
     "c19e2e98f89dd44e24be",
-    "9df2e1d875e83b06c0b4",
-    "add0517ee6a95d241a85",
+    "9e82730a1b87407b8c5a",
     "a3d672c4821907456707",
     "286e59d5a6c1ce492468",
     "e028b99b169729e8936c",
@@ -1602,7 +1624,7 @@
     "26f4b45f08fb2a4f4945",
     "99a417d0e635e72696d7",
     "4a8dd95beef50669e859",
-    "86034108147dd966afb1",
+    "1e064f732d05a0aa5dae",
     "916361a9c48df62deee9",
     "a0fab697af1b20f77ac4",
     "f51a6e909974044a94f7",
@@ -1612,15 +1634,14 @@
     "ca048b96781749d67448",
     "c31847e23d70681b3da1",
     "30fc13b0c850aab8e957",
-    "8e45133b59cb3cc58d18",
     "02e0b3688339307a9257",
     "cf3bae19a40e72daa893",
     "44adb0359749f1a87b54",
     "08eb4d0b455187f8099b",
     "727eab42bcb354dcdea3",
     "29e5edc8bec40adee55e",
-    "ebc6dd7689aa60fb297f",
     "9873f2a49a4c90181a64",
+    "ebc6dd7689aa60fb297f",
     "49228c345c7e26486ca8",
     "9e97bc0b26c8c49872f9",
     "db21d0fbce84ad031a09",
@@ -1630,18 +1651,18 @@
     "a220dea5048dd6e36bbc",
     "6f97ea02ef0bdd955281",
     "9c9673f990867889a5d8",
-    "2db9ec8f025d54b37ade",
-    "4b9042b3301a1a8afd2c",
-    "db6160c5b09fe01654a8",
-    "82296ac3dd14fe73ed06",
-    "ee5f3ca65ae6847f104a",
-    "e96445ce87d534f13468",
-    "e80a8420ea6d60f69103",
-    "97cb7ddaa32f62d97b7c",
-    "c00c9eb57a16465662ae",
-    "57504f667e0c34b4a5e2",
-    "b0f4989dd6660b9c1de0",
-    "ff4ff32fdecab14f3281",
+    "c60465fafb85547bce06",
+    "629fe724a0e34c8dbf89",
+    "b255e17fc1d6f8adc18c",
+    "c64eb810811ee09cdb8a",
+    "8195925b4582e4f069ca",
+    "618ba9b35e684b540fe7",
+    "430eb091790fec2a4f8e",
+    "424122fc654c7ade984e",
+    "eb163f0e85fe97f8be60",
+    "f88eec30c6722709e886",
+    "5ca668154a7431b34e1c",
+    "ec326d9d1f6d477584bf",
     "be904587824926991cd8",
     "b11d42c0f6c8779afbb5",
     "ffa0147ebf1e85b1e841",
@@ -1654,9 +1675,11 @@
     "6001df91529a622d9019",
     "b76b3c5b7285208fb7f1",
     "af746d4221768b0070ed",
+    "957f8db90a89294188be",
     "e21ae4a06aa82413049d",
     "a6f924de5b8f81237e13",
     "85fbc097cee62ff5e7c9",
+    "9ff7e96bfa39f288772c",
     "c627517230a9b880c234",
     "706cd79b0b48b7bf1dc6",
     "b31d71d63a7213d3f5cb",
@@ -1664,7 +1687,6 @@
     "a6b19dac89d561920b20",
     "47510115cc24460aaaf6",
     "1cf6e291b1217a092699",
-    "097153735e3c603f9125",
-    "9ff7e96bfa39f288772c"
+    "097153735e3c603f9125"
   ]
 }
