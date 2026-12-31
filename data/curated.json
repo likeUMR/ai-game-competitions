@@ -119,7 +119,7 @@
     "summary": "提交 2026 年 2 月 1 日后完成的原创可玩游戏、试玩版、模组或扩展内容。三维内容须是作品核心，至少一项关键模型、贴图、绑定或动画须使用 AI 辅助，工具不限。个人或团队成员均须年满 18 岁并达到当地成年年龄，不接受以公司或机构名义参赛。",
     "submissionStart": "2026-11-17T00:00:00Z",
     "submissionEnd": "2027-01-24T23:59:00Z",
-    "submissionNote": "须提供公开演示视频或图片、创作流程及工具清单，试玩链接可选。每件作品限报一个赛道。",
+    "submissionNote": "须提供公开演示视频或图片、创作流程及工具清单，试玩链接可选。可提交多款不同作品，每件限报一个赛道。",
     "tracks": ["游戏（可玩游戏、试玩版、模组与可下载扩展内容）"],
     "prizePool": "游戏赛道最高 11,100 美元现金",
     "topPrize": "5,000 美元现金（游戏赛道金奖）",
@@ -128,10 +128,10 @@
       "前三名另获 Meshy Ultra 年费会员、奖杯和最高 1,000 美元的颁奖礼差旅报销，第 4 至 10 名获 Meshy Premium 年费会员。工具奖和社交平台推广奖励另计"
     ],
     "evidence": [
-      {"url": "https://www.meshy.ai/z-axis-awards/official-rules", "note": "12 月 30 日人工核对官方规则第 2 至 6、9、10 节。游戏赛道要求 AI 参与关键三维资产制作，2027 年 1 月 24 日 23:59 UTC 截止。名次奖现金合计最高 11,100 美元。"},
+      {"url": "https://www.meshy.ai/z-axis-awards/official-rules", "note": "2027 年 1 月 1 日人工核对官方规则第 2 至 6、9、10 节。游戏赛道要求 AI 参与关键三维资产制作，2027 年 1 月 24 日 23:59 UTC 截止。名次奖现金合计最高 11,100 美元。"},
       {"url": "https://www.meshy.ai/z-axis-awards/submit", "note": "Meshy 官方作品提交入口。"}
     ],
-    "lastVerified": "2026-12-30",
+    "lastVerified": "2027-01-01",
     "status": "open",
     "verification": {
       "url": "https://www.meshy.ai/z-axis-awards/official-rules",
@@ -184,12 +184,12 @@
       "https://itch.io/jam/tripo-game-jam-chapter-zero"
     ],
     "organizer": "Tripo AI（全球线上赛）",
-    "summary": "单人或 2 至 5 人组队，用 Tripo Studio 或 Tripo API 制作新游戏或已有项目的全新独立关卡，附使用证明。建议开篇体验 3 至 5 分钟，最长 15 分钟。须交可玩版本、开发日志、实机视频和下一章预告，并完成指定互评。",
+    "summary": "个人或 2 至 5 人团队用 Tripo Studio 或 API 制作新游戏，或为已有项目新做独立关卡、模式或章节，声明复用内容并附工具使用证明。体验最长 15 分钟，交网页、Windows 或 macOS 可玩压缩包、开发日志、实机视频（最多 100 MB）及 30 至 90 秒后续预告。须完成指定互评。",
     "submissionStart": "2027-01-01T00:00:01+08:00",
     "submissionEnd": "2027-01-31T23:59:59+08:00",
     "submissionNote": "投稿组件显示北京时间 1 月 31 日 23:59:59 关闭，对应赛程所列太平洋时间 07:59。须由队长在 Tripo Studio 活动页提交最终版本，仅在 itch.io 上传无效。",
     "tracks": ["动作与冒险", "解谜与策略", "休闲与模拟", "叙事与沉浸（每件作品限选一个主赛道）"],
-    "prizePool": "最高 74,200 美元现金",
+    "prizePool": "游戏评选奖项明细合计最高 74,200 美元现金",
     "topPrize": "10,000 美元现金（全球冠军）",
     "awards": [
       "全球前三名分别获 10,000、8,000、5,000 美元，四个赛道各设 2,000、1,800、1,500 美元前三名奖",
@@ -197,14 +197,13 @@
       "兼得多个奖项须符合主办方的组合规则，发行合作及游戏开发者大会展示机会另行遴选"
     ],
     "evidence": [
-      {"url": "https://itch.io/jam/tripo-game-jam-chapter-zero", "note": "Tripo AI 官方赛页列明时间、工具使用证明、作品要求与四类奖项。总奖金按优秀游戏奖全部发放时计算，不能直接提交已完成的旧游戏。"},
+      {"url": "https://itch.io/jam/tripo-game-jam-chapter-zero", "note": "主办方标题宣传现金超过 10 万美元。按游戏评选奖表，全球前三名 23,000 美元、四赛道 21,200 美元、优秀游戏奖最多 20,000 美元、特别奖 10,000 美元。仅计入这四类有明细的奖金。已有项目只评本届新增内容。"},
       {"url": "https://studio.tripo3d.ai/event/gamejam-2027", "note": "官方报名及最终投稿入口。报名先于作品提交，评奖采用截止前在此提交的版本。"}
     ],
-    "lastVerified": "2026-12-16",
-    "status": "upcoming",
+    "lastVerified": "2027-01-01",
+    "status": "open",
     "verification": {
       "url": "https://itch.io/jam/tripo-game-jam-chapter-zero",
-      "openDuringWindow": true,
       "requiredText": [
         "Tripothon S1.5 Game Jam: Chapter Zero",
         "2026-12-31 16:00:01",
@@ -451,7 +450,7 @@
     ],
     "lastVerified": "2026-11-27",
     "status": "upcoming",
-    "verification": {"openDuringWindow": true, "requiredText": ["上传作品并勾选高校 GameJam 活动", "11 月 27 日 18:00，扫码预约开题直播", "数据来自星匣活动 1007200"]}
+    "verification": {"openDuringWindow": true, "closedText": ["按获奖名单顺序展示"], "requiredText": ["上传作品并勾选高校 GameJam 活动", "11 月 27 日 18:00，扫码预约开题直播", "数据来自星匣活动 1007200"]}
   },
   {
     "id": "jinyi-wenmai-game-hackathon-2026",
@@ -568,7 +567,7 @@
     ],
     "lastVerified": "2026-11-26",
     "status": "open",
-    "verification": {"url": "https://itch.io/jam/jamference-ai-game-jam-hack-5", "requiredText": ["Submissions open from 2026-11-18 08:00:00 to 2026-12-04 08:00:00", "Submissions due in"]}
+    "verification": {"url": "https://itch.io/jam/jamference-ai-game-jam-hack-5", "closedText": ["This jam is now over. It ran from 2026-11-18 08:00:00"], "requiredText": ["Submissions open from 2026-11-18 08:00:00 to 2026-12-04 08:00:00", "Submissions due in"]}
   },
   {
     "id": "games-for-change-playground-game-makers-2026",
@@ -592,7 +591,7 @@
     ],
     "lastVerified": "2026-11-26",
     "status": "open",
-    "verification": {"url": "https://www.gamesforchange.org/professional_service/playground-game-makers-challenge/", "requiredText": ["Official Entry Form by December 6, 2026, 11:59 PM PT", "submit your game"]}
+    "verification": {"url": "https://www.gamesforchange.org/professional_service/playground-game-makers-challenge/", "closedText": ["We have our winners!"], "requiredText": ["Official Entry Form by December 6, 2026, 11:59 PM PT", "submit your game"]}
   },
   {
     "id": "songjiang-ai-genesis-2026",
@@ -616,7 +615,7 @@
     ],
     "lastVerified": "2026-11-26",
     "status": "open",
-    "verification": {"url": "https://aiplaylab.cn/topics/songjiang-ai-genesis-2026", "requiredText": ["投稿截止时间 2026.12.06 23:59", "请在创作者工作台选择或创建作品后再报名"]}
+    "verification": {"url": "https://aiplaylab.cn/topics/songjiang-ai-genesis-2026", "closedText": ["当前不可新报名"], "requiredText": ["投稿截止时间 2026.12.06 23:59", "请在创作者工作台选择或创建作品后再报名"]}
   },
   {
     "id": "codecup-tumbleweed-2027",
@@ -818,7 +817,7 @@
     ],
     "lastVerified": "2026-11-26",
     "status": "open",
-    "verification": {"url": "https://itch.io/jam/ultimate-ai-powered-game-jam-8", "requiredText": ["Submissions open from 2026-11-19 12:00:00 to 2026-11-30 12:01:00", "You MUST use Generative AI tools", "Cash / Physical Prizes: **NONE.**"]}
+    "verification": {"url": "https://itch.io/jam/ultimate-ai-powered-game-jam-8", "closedText": ["This jam is now over. It ran from 2026-11-19 12:00:00"], "requiredText": ["Submissions open from 2026-11-19 12:00:00 to 2026-11-30 12:01:00", "You MUST use Generative AI tools", "Cash / Physical Prizes: **NONE.**"]}
   },
   {
     "id": "itch:423424",
@@ -843,6 +842,7 @@
     ],
     "verification": {
       "url": "https://itch.io/jam/the-best-ai-shooter",
+      "closedText": ["This jam is now over. It ran from 2026-12-17 08:00:00"],
       "requiredText": [
         "Submissions open from 2026-12-17 08:00:00 to 2026-12-26 21:00:01",
         "AI must be used during development"
@@ -901,6 +901,7 @@
     ],
     "verification": {
       "url": "https://itch.io/jam/miwale-weekly-ai-game-jam-6",
+      "closedText": ["This jam is now over. It ran from 2026-12-18 12:00:00"],
       "requiredText": [
         "Submissions open from 2026-12-18 12:00:00 to 2026-12-23 17:00:00",
         "Snowing"

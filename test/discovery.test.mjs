@@ -101,6 +101,15 @@ test("title, sidebar, tool permission, declaration, or registration dates alone 
   assert.equal(observations.filter(item => item.url?.startsWith(`${itchBase}/`)).length, cases.length);
 });
 
+test("a direct instruction to use AI meaningfully requires a game task and excludes optional use", () => {
+  const brief = "You have ten days to build a new browser game with the help of AI.";
+  const rule = "Use generative AI meaningfully.";
+  assert.deepEqual(relevance([brief, rule]), {ai: rule, game: brief, tracks: []});
+  assert.equal(relevance([rule, "Make an offline chatbot."]), null);
+  assert.equal(relevance([brief, "If you participate with AI, use generative AI meaningfully."]), null);
+  assert.equal(relevance([brief, rule, "AI is optional."]), null);
+});
+
 test("dedicated tracks qualify a game jam while disjoint tracks and mere AI resources do not", () => {
   const accepted = relevance(["A game jam. Submit a playable game.", "AI is optional.", "Game AI Track: Build an opponent that adapts to players."]);
   assert.deepEqual(accepted.tracks, ["Game AI Track"]);

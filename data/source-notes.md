@@ -1,5 +1,15 @@
 # AI 与游戏赛事核验记录
 
+## 2027 年 1 月 1 日
+
+| 赛事 | 本期核对结果 |
+| --- | --- |
+| [Tripothon 第 1.5 季](https://itch.io/jam/tripo-game-jam-chapter-zero) | 已开放，1 月 31 日 23:59:59（北京时间）截止。以队长在 [Tripo Studio](https://studio.tripo3d.ai/event/gamejam-2027) 提交的版本评奖。按四类奖项明细计算，游戏评选现金最高 74,200 美元。 |
+| [一条怪规则第 1 届](https://itch.io/jam/ai-game-jam-one-odd-rule-1) | 资格条款要求实质使用生成式 AI，仅生成宣传图或商店介绍无法参评。北京时间 1 月 16 日 02:00 至 1 月 26 日 02:00 收件。每人或每队限一款新作，禁止跨赛投稿。 |
+| [Meshy Z 轴奖](https://www.meshy.ai/z-axis-awards/official-rules) | 自动采集返回 403，人工核实第 2 至 6、9、10 节。可投多款不同作品，每款限一个赛道。北京时间 1 月 25 日 07:59 截止。 |
+| [松江创世纪](https://aiplaylab.cn/topics/songjiang-ai-genesis-2026/rules) | 专题页已关闭新报名。规则第三版所列 1 月 8 日是入围团队完善原项目的期限。星匣独立赛仍待确认。 |
+| [battle.training](https://battle.training/cup) | 11 月杯入口已换成 12 月杯，后者在 12 月 10 日结束。两届均已截止。 |
+
 ## 2026 年 12 月 30 日
 
 | 赛事 | 本期核对结果 |
