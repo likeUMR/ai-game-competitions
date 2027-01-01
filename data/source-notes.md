@@ -1,5 +1,16 @@
 # AI 与游戏赛事核验记录
 
+## 2027 年 1 月 2 日
+
+| 赛事 | 本期核对结果 |
+| --- | --- |
+| [PromptJam 1.00](https://itch.io/jam/promptjamv1) | Yazorius 主办，每人限一款，主题「每次都不同」。须公开单条提示词，作品为单文件 HTML。与 1 月 28 日开放的 [PromptJam 第 1 届](https://itch.io/jam/promptjam) 分别收件。 |
+| [第 8 期 AI 游戏周赛](https://itch.io/jam/miwale-weekly-ai-game-jam-8) | 主题「全新开始」。须在开赛后新作，英文网页免费试玩，冠军获社群身份。北京时间 1 月 7 日 01:00 截止。[第 9 期](https://itch.io/jam/miwale-weekly-ai-game-jam-9) 和 [Laptopper 夏季篇](https://itch.io/jam/ai-game-jam-2027-yes-sir123) 均于北京时间 1 月 8 日开放。 |
+| [宝可梦卡牌公开赛](https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground/overview/timeline) | 接受规则、组队截至北京时间 1 月 2 日 07:59:59，已报名队伍交件截至 1 月 9 日 07:59:59。 |
+| [一条怪规则第 1 届](https://itch.io/jam/ai-game-jam-one-odd-rule-1) | 冠军独享 100 欧元，并列按作品平分。主办方鼓励互评，评奖资格与互评完成情况无关。 |
+| [Meshy Z 轴奖](https://www.meshy.ai/z-axis-awards/official-rules) | 采集返回 403，另行核对正式条款。游戏赛道名次奖最高合计 11,100 美元，收件至北京时间 1 月 25 日 07:59。 |
+| [FlagOS 第二季](https://modelscope.cn/events/342) | 「游戏可视化策略」指算子挑战的赛况地图，参赛者交付算子代码，排除。 |
+
 ## 2027 年 1 月 1 日
 
 | 赛事 | 本期核对结果 |

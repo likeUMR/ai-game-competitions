@@ -128,10 +128,10 @@
       "前三名另获 Meshy Ultra 年费会员、奖杯和最高 1,000 美元的颁奖礼差旅报销，第 4 至 10 名获 Meshy Premium 年费会员。工具奖和社交平台推广奖励另计"
     ],
     "evidence": [
-      {"url": "https://www.meshy.ai/z-axis-awards/official-rules", "note": "2027 年 1 月 1 日人工核对官方规则第 2 至 6、9、10 节。游戏赛道要求 AI 参与关键三维资产制作，2027 年 1 月 24 日 23:59 UTC 截止。名次奖现金合计最高 11,100 美元。"},
+      {"url": "https://www.meshy.ai/z-axis-awards/official-rules", "note": "2027 年 1 月 2 日人工核对官方规则第 2 至 6、9、10 节。游戏赛道要求 AI 参与关键三维资产制作，2027 年 1 月 24 日 23:59 UTC 截止。名次奖现金合计最高 11,100 美元。"},
       {"url": "https://www.meshy.ai/z-axis-awards/submit", "note": "Meshy 官方作品提交入口。"}
     ],
-    "lastVerified": "2027-01-01",
+    "lastVerified": "2027-01-02",
     "status": "open",
     "verification": {
       "url": "https://www.meshy.ai/z-axis-awards/official-rules",
@@ -671,7 +671,7 @@
     "url": "https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground",
     "organizer": "The Pokémon Company（PTCGABC Team），Kaggle 承办",
     "summary": "编写能在宝可梦集换式卡牌游戏中对战的 AI 牌手。每队每天最多提交 5 个智能体，最终名次由锦标赛对局决定。",
-    "submissionNote": "本届 Playground 接受规则截至 2027 年 1 月 1 日 23:59:59，提交牌手程序截至 1 月 8 日 23:59:59（均为 UTC）。赛后评测持续至 1 月 22 日。",
+    "submissionNote": "北京时间 2027 年 1 月 2 日 07:59:59 截止接受规则和组队，每队最多 5 人。已报名队伍可提交牌手程序至北京时间 1 月 9 日 07:59:59。赛后评测持续至 1 月 22 日（UTC）。",
     "tracks": ["宝可梦卡牌 AI 牌手模拟对战"],
     "awards": ["第 1 至第 5 名队伍的每位队员可选择 Kaggle 周边实物，官方未标价值"],
     "submissionStart": "2026-09-29",
@@ -680,7 +680,7 @@
     "topPrize": null,
     "evidence": [
       {"url": "https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground/overview/timeline", "note": "Playground 本届赛程明定 9 月 29 日开始，分别标注接受规则、最终提交、赛后评测三个节点。"},
-      {"url": "https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=the-pokemon-company-ptcg-ai-battle-challenge-playground", "note": "Kaggle 公共数据确认赛事编号 168019，已有真实提交。最终提交为 2027-01-08T23:59:59Z，接受规则为 2027-01-01T23:59:59Z，奖励类型为周边。"},
+      {"url": "https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=the-pokemon-company-ptcg-ai-battle-challenge-playground", "note": "赛事编号 168019，每队最多 5 人。接受规则与合并队伍均截至 2027-01-01T23:59:59Z，最终提交截至 2027-01-08T23:59:59Z，奖励类型为周边。"},
       {"url": "https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground/overview/prizes", "note": "本期奖项页逐项列出前五支队伍的奖励。原 Featured 赛的赛程与本期分别管理。"},
       {"url": "https://www.kaggle.com/api/i/competitions.PageService/ListPages?competitionId=168019", "note": "官方赛页的公开正文数据含已发布的 Evaluation、Timeline 和 Prizes。Evaluation 说明每队的日提交额度，赛后继续对局并以锦标赛确定名次。"}
     ],
@@ -739,7 +739,7 @@
     "url": "https://chromaawards.com/prizes#game",
     "organizer": "ElevenLabs（The Chroma Awards）",
     "summary": "个人或团队成员须年满 18 岁并符合地区限制。至少使用一种 AI 工具，提交公开可玩的网页游戏、玩法视频下载链接及缩略图。文字和对白须有英文或英文字幕。每件限报一类，可投多款实质不同的作品。",
-    "submissionNote": "游戏组五个类别延期至太平洋时间 2027 年 1 月 10 日 23:59 截稿，即北京时间 1 月 11 日 15:59。",
+    "submissionNote": "游戏组五个类别延期至太平洋时间 2027 年 1 月 10 日 23:59 截稿，即北京时间 1 月 11 日 15:59。征集开始前已有的项目，须从未投过往届 Chroma 大奖或 Project Odyssey。",
     "tracks": ["街机与派对", "实验与开放形式", "互动叙事", "音乐与节奏", "益智与策略"],
     "awards": ["五类均设 2,000、1,000、500 美元名次奖，互动叙事第一名另有 Pickford 奖励", "Meshy 年度游戏奖含颁奖礼邀请、机票、住宿及一年 Meshy 服务"],
     "submissionStart": "2026-10-19T12:00:00-07:00",
@@ -747,7 +747,7 @@
     "prizePool": "游戏分部官方列出奖品总值 20,500 美元，五类逐项列明的现金合计 17,500 美元，另有服务及旅行奖",
     "topPrize": "最高单项现金为 2,000 美元，另设 Meshy 年度游戏奖，含最高价值 3,000 美元的不可折现旅行礼包及一年 Meshy 服务",
     "evidence": [
-      {"url": "https://chromaawards.com/terms", "note": "正式条款将交稿截止时间更新为太平洋时间 2027 年 1 月 10 日 23:59。至少使用一种 AI 工具，游戏组设五类与 Meshy 年度游戏奖。"},
+      {"url": "https://chromaawards.com/terms", "note": "正式条款将交稿截止时间更新为太平洋时间 2027 年 1 月 10 日 23:59。至少使用一种 AI 工具，游戏组设五类与 Meshy 年度游戏奖。旧作须满足往届投稿限制，多件投稿须有实质差异。"},
       {"url": "https://submit.chromaawards.com/", "note": "主办方第二季交稿平台有 Submit 入口并显示距截止倒计时。"},
       {"url": "https://chromaawards.com/prizes#game", "note": "游戏分部单列 20,500 美元。五个类别的奖项页各列 3,500 美元现金。仅统计游戏分部。"},
       {"url": "https://chromaawards.com/prizes/game-interactive-narrative-presented-by-pickford", "note": "互动叙事分类列出公开可玩、英语或英文字幕及玩法视频要求，第一名另获 Pickford 奖。"},
